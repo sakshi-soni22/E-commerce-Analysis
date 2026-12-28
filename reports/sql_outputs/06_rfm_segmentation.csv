@@ -1,0 +1,4740 @@
+customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
+C05192,730,1,29.6,1,1,1,Lost / Hibernating
+C01547,730,1,135.96,1,2,3,Lost / Hibernating
+C00931,729,1,27.94,1,1,1,Lost / Hibernating
+C00708,728,1,38.82,1,1,1,Lost / Hibernating
+C04025,726,1,165.42,1,2,3,Lost / Hibernating
+C03202,726,1,582.64,1,3,5,Needs Attention
+C02295,723,1,52.35,1,1,1,Lost / Hibernating
+C05752,723,1,134.66,1,2,3,Lost / Hibernating
+C05134,720,1,31.16,1,1,1,Lost / Hibernating
+C03149,720,1,33.6,1,1,1,Lost / Hibernating
+C04676,717,1,211.32,1,2,3,Lost / Hibernating
+C05304,716,1,178.91,1,2,3,Lost / Hibernating
+C05335,716,1,269.13,1,3,4,Needs Attention
+C00476,715,1,16.58,1,1,1,Lost / Hibernating
+C01621,715,1,269.13,1,3,4,Needs Attention
+C05723,714,1,546.86,1,3,5,Needs Attention
+C05015,713,1,9.27,1,1,1,Lost / Hibernating
+C02590,713,1,21.1,1,1,1,Lost / Hibernating
+C04893,713,1,65.64,1,2,2,Lost / Hibernating
+C00105,712,1,147.02,1,2,3,Lost / Hibernating
+C04938,712,1,344.77,1,3,4,Needs Attention
+C02928,711,1,14.11,1,1,1,Lost / Hibernating
+C01733,711,1,58.5,1,1,2,Lost / Hibernating
+C05671,709,1,16.05,1,1,1,Lost / Hibernating
+C04128,709,1,59.08,1,1,2,Lost / Hibernating
+C03932,709,1,95.54,1,2,2,Lost / Hibernating
+C02094,709,2,55.19,1,3,1,Needs Attention
+C00229,708,1,65.0,1,2,2,Lost / Hibernating
+C02668,708,1,161.79,1,2,3,Lost / Hibernating
+C05250,708,2,52.45,1,3,1,Needs Attention
+C04526,707,1,103.26,1,2,2,Lost / Hibernating
+C03511,707,1,147.02,1,2,3,Lost / Hibernating
+C01662,707,1,185.62,1,2,3,Lost / Hibernating
+C02781,706,1,230.75,1,2,3,Lost / Hibernating
+C00522,705,1,127.42,1,2,2,Lost / Hibernating
+C02249,704,1,43.19,1,1,1,Lost / Hibernating
+C02244,703,1,490.2,1,3,5,Needs Attention
+C01762,702,1,99.45,1,2,2,Lost / Hibernating
+C00485,702,1,246.09,1,3,4,Needs Attention
+C00536,701,1,89.74,1,2,2,Lost / Hibernating
+C00507,700,1,60.22,1,1,2,Lost / Hibernating
+C04113,700,1,201.31,1,2,3,Lost / Hibernating
+C03589,698,1,64.32,1,2,2,Lost / Hibernating
+C05563,695,1,69.71,1,2,2,Lost / Hibernating
+C02597,695,1,178.26,1,2,3,Lost / Hibernating
+C00582,695,1,229.68,1,2,3,Lost / Hibernating
+C03031,694,1,76.56,1,2,2,Lost / Hibernating
+C02291,693,1,84.66,1,2,2,Lost / Hibernating
+C04740,693,1,170.78,1,2,3,Lost / Hibernating
+C05191,693,1,954.44,1,3,5,Needs Attention
+C01278,693,2,119.66,1,3,2,Needs Attention
+C04813,691,1,16.93,1,1,1,Lost / Hibernating
+C04701,691,1,105.54,1,2,2,Lost / Hibernating
+C05869,691,2,259.44,1,4,4,At Risk (high value)
+C05765,690,1,15.88,1,1,1,Lost / Hibernating
+C03572,689,1,87.96,1,2,2,Lost / Hibernating
+C01028,689,1,289.64,1,3,4,Needs Attention
+C03043,689,1,383.89,1,3,4,Needs Attention
+C04483,689,2,496.96,1,4,5,At Risk (high value)
+C03316,689,2,743.39,1,4,5,At Risk (high value)
+C01453,688,1,38.93,1,1,1,Lost / Hibernating
+C00125,687,1,15.74,1,1,1,Lost / Hibernating
+C04048,687,2,210.04,1,4,3,At Risk (high value)
+C02583,686,1,27.48,1,1,1,Lost / Hibernating
+C04269,686,1,48.45,1,1,1,Lost / Hibernating
+C03958,686,1,316.58,1,3,4,Needs Attention
+C02525,685,1,233.74,1,2,3,Lost / Hibernating
+C03104,684,1,14.45,1,1,1,Lost / Hibernating
+C00360,684,1,289.6,1,3,4,Needs Attention
+C00682,683,1,78.2,1,2,2,Lost / Hibernating
+C04140,682,1,144.68,1,2,3,Lost / Hibernating
+C05792,681,1,50.53,1,1,1,Lost / Hibernating
+C02211,681,1,122.46,1,2,2,Lost / Hibernating
+C04679,681,1,154.43,1,2,3,Lost / Hibernating
+C03706,681,2,205.96,1,4,3,At Risk (high value)
+C01066,681,2,437.94,1,4,4,At Risk (high value)
+C05572,680,1,48.47,1,1,1,Lost / Hibernating
+C04090,679,2,1125.65,1,5,5,At Risk (high value)
+C05980,678,1,24.73,1,1,1,Lost / Hibernating
+C00433,678,1,30.7,1,1,1,Lost / Hibernating
+C03082,677,1,13.43,1,1,1,Lost / Hibernating
+C02580,677,1,104.99,1,2,2,Lost / Hibernating
+C04456,677,1,130.09,1,2,2,Lost / Hibernating
+C01986,677,1,565.0,1,3,5,Needs Attention
+C00132,676,1,83.23,1,2,2,Lost / Hibernating
+C04548,676,2,178.66,1,4,3,At Risk (high value)
+C05891,675,1,19.7,1,1,1,Lost / Hibernating
+C05766,675,1,138.72,1,2,3,Lost / Hibernating
+C01741,675,2,90.58,1,3,2,Needs Attention
+C03644,674,1,225.29,1,2,3,Lost / Hibernating
+C03942,674,2,407.14,1,4,4,At Risk (high value)
+C05985,672,1,15.87,1,1,1,Lost / Hibernating
+C00436,671,1,47.43,1,1,1,Lost / Hibernating
+C04836,670,1,24.73,1,1,1,Lost / Hibernating
+C05027,670,1,39.95,1,1,1,Lost / Hibernating
+C01756,669,1,42.69,1,1,1,Lost / Hibernating
+C02524,669,1,216.7,1,2,3,Lost / Hibernating
+C04848,669,1,439.24,1,3,4,Needs Attention
+C05868,668,1,199.49,1,2,3,Lost / Hibernating
+C01870,667,1,310.15,1,3,4,Needs Attention
+C05083,667,1,313.92,1,3,4,Needs Attention
+C02886,667,1,547.49,1,3,5,Needs Attention
+C03846,666,2,152.44,1,4,3,At Risk (high value)
+C01650,665,1,9.33,1,1,1,Lost / Hibernating
+C02844,665,1,53.62,1,1,1,Lost / Hibernating
+C04184,665,1,355.08,1,3,4,Needs Attention
+C05605,665,2,651.74,1,4,5,At Risk (high value)
+C03986,664,1,42.99,1,1,1,Lost / Hibernating
+C05565,663,1,5.94,1,1,1,Lost / Hibernating
+C05640,663,1,16.94,1,1,1,Lost / Hibernating
+C04392,663,1,44.3,1,1,1,Lost / Hibernating
+C02008,663,1,621.21,1,3,5,Needs Attention
+C02277,662,1,200.93,1,2,3,Lost / Hibernating
+C04884,661,1,199.52,1,2,3,Lost / Hibernating
+C02806,660,1,15.24,1,1,1,Lost / Hibernating
+C02157,660,1,15.87,1,1,1,Lost / Hibernating
+C03408,660,1,91.46,1,2,2,Lost / Hibernating
+C03241,660,1,213.43,1,2,3,Lost / Hibernating
+C04886,660,1,214.73,1,2,3,Lost / Hibernating
+C05830,659,2,190.85,1,4,3,At Risk (high value)
+C00916,658,1,27.62,1,1,1,Lost / Hibernating
+C05321,657,1,131.6,1,2,3,Lost / Hibernating
+C05161,657,1,165.02,1,2,3,Lost / Hibernating
+C01019,657,1,510.06,1,3,5,Needs Attention
+C00300,656,3,180.24,1,5,3,At Risk (high value)
+C03018,655,1,26.81,1,1,1,Lost / Hibernating
+C02533,655,1,57.88,1,1,2,Lost / Hibernating
+C01442,655,1,62.28,1,1,2,Lost / Hibernating
+C03687,654,1,76.3,1,2,2,Lost / Hibernating
+C03503,654,3,134.74,1,5,3,At Risk (high value)
+C05831,653,1,246.84,1,3,4,Needs Attention
+C00868,653,2,749.79,1,4,5,At Risk (high value)
+C00451,652,2,131.86,1,3,3,Needs Attention
+C03370,651,1,14.95,1,1,1,Lost / Hibernating
+C04895,651,1,227.58,1,2,3,Lost / Hibernating
+C05317,651,1,413.46,1,3,4,Needs Attention
+C03124,650,1,1108.98,1,3,5,Needs Attention
+C01969,649,1,26.76,1,1,1,Lost / Hibernating
+C02895,649,1,59.41,1,1,2,Lost / Hibernating
+C01436,648,1,36.68,1,1,1,Lost / Hibernating
+C05726,648,1,136.32,1,2,3,Lost / Hibernating
+C05782,648,1,168.68,1,2,3,Lost / Hibernating
+C00442,648,1,225.62,1,2,3,Lost / Hibernating
+C03153,648,2,498.16,1,4,5,At Risk (high value)
+C00139,647,1,74.83,1,2,2,Lost / Hibernating
+C05657,647,1,254.21,1,3,4,Needs Attention
+C01104,646,1,148.42,1,2,3,Lost / Hibernating
+C02203,646,1,152.11,1,2,3,Lost / Hibernating
+C02635,645,1,109.73,1,2,2,Lost / Hibernating
+C05519,645,1,419.38,1,3,4,Needs Attention
+C04829,644,1,15.99,1,1,1,Lost / Hibernating
+C03010,643,1,82.94,1,2,2,Lost / Hibernating
+C05170,643,1,91.9,1,2,2,Lost / Hibernating
+C02558,643,1,162.29,1,2,3,Lost / Hibernating
+C05262,643,1,242.47,1,3,4,Needs Attention
+C01939,643,3,251.66,1,5,4,At Risk (high value)
+C02854,641,1,12.5,1,1,1,Lost / Hibernating
+C02742,641,1,32.37,1,1,1,Lost / Hibernating
+C03524,641,1,160.76,1,2,3,Lost / Hibernating
+C05715,641,1,160.98,1,2,3,Lost / Hibernating
+C05990,641,1,467.91,1,3,5,Needs Attention
+C00438,641,1,478.95,1,3,5,Needs Attention
+C02618,641,2,809.9,1,5,5,At Risk (high value)
+C02056,640,1,236.98,1,2,3,Lost / Hibernating
+C01024,640,3,444.39,1,5,5,At Risk (high value)
+C05175,639,1,18.92,1,1,1,Lost / Hibernating
+C05410,639,2,221.62,1,4,3,At Risk (high value)
+C05456,638,1,60.44,1,1,2,Lost / Hibernating
+C03587,638,3,307.36,1,5,4,At Risk (high value)
+C05419,637,1,21.83,1,1,1,Lost / Hibernating
+C05801,637,1,59.71,1,1,2,Lost / Hibernating
+C01907,637,1,137.19,1,2,3,Lost / Hibernating
+C00755,637,2,199.51,1,4,3,At Risk (high value)
+C00826,636,1,65.71,1,2,2,Lost / Hibernating
+C01609,636,1,97.09,1,2,2,Lost / Hibernating
+C01476,635,1,9.82,1,1,1,Lost / Hibernating
+C02378,635,1,74.35,1,2,2,Lost / Hibernating
+C03945,634,1,28.28,1,1,1,Lost / Hibernating
+C02867,634,1,130.0,1,2,2,Lost / Hibernating
+C00627,634,1,335.71,1,3,4,Needs Attention
+C02973,633,1,5.98,1,1,1,Lost / Hibernating
+C01938,633,1,48.53,1,1,1,Lost / Hibernating
+C04062,632,1,48.25,1,1,1,Lost / Hibernating
+C05344,632,1,897.09,1,3,5,Needs Attention
+C01612,632,2,118.17,1,3,2,Needs Attention
+C04251,632,2,363.61,1,4,4,At Risk (high value)
+C03534,632,3,97.99,1,5,2,At Risk (high value)
+C04435,630,1,9.82,1,1,1,Lost / Hibernating
+C05807,630,2,395.38,1,4,4,At Risk (high value)
+C03305,630,3,301.28,1,5,4,At Risk (high value)
+C01201,629,2,503.08,1,4,5,At Risk (high value)
+C04486,628,1,44.3,1,1,1,Lost / Hibernating
+C04547,628,1,413.46,1,3,4,Needs Attention
+C03213,628,3,909.78,1,5,5,At Risk (high value)
+C04919,627,1,637.37,1,3,5,Needs Attention
+C03857,627,2,204.35,1,4,3,At Risk (high value)
+C05979,627,2,230.19,1,4,3,At Risk (high value)
+C02022,626,1,26.81,1,1,1,Lost / Hibernating
+C03651,626,1,287.65,1,3,4,Needs Attention
+C03966,626,2,179.49,1,4,3,At Risk (high value)
+C02918,626,2,189.7,1,4,3,At Risk (high value)
+C01604,626,2,410.75,1,4,4,At Risk (high value)
+C04352,625,2,223.17,1,4,3,At Risk (high value)
+C01770,624,2,611.27,1,4,5,At Risk (high value)
+C05471,623,1,29.13,1,1,1,Lost / Hibernating
+C04488,623,1,146.4,1,2,3,Lost / Hibernating
+C01138,623,1,312.92,1,3,4,Needs Attention
+C03696,623,2,457.38,1,4,5,At Risk (high value)
+C03242,623,3,703.74,1,5,5,At Risk (high value)
+C05358,621,1,47.77,1,1,1,Lost / Hibernating
+C04374,621,1,104.96,1,2,2,Lost / Hibernating
+C02098,621,2,299.07,1,4,4,At Risk (high value)
+C00049,620,1,125.26,1,2,2,Lost / Hibernating
+C02848,620,2,174.22,1,4,3,At Risk (high value)
+C03366,619,1,15.99,1,1,1,Lost / Hibernating
+C04920,619,1,108.6,1,2,2,Lost / Hibernating
+C02719,619,1,336.81,1,3,4,Needs Attention
+C04288,619,1,484.94,1,3,5,Needs Attention
+C03491,618,1,18.08,1,1,1,Lost / Hibernating
+C03137,618,1,21.3,1,1,1,Lost / Hibernating
+C05097,617,1,38.77,1,1,1,Lost / Hibernating
+C03304,617,1,231.06,1,2,3,Lost / Hibernating
+C00374,617,1,342.79,1,3,4,Needs Attention
+C05821,616,1,69.97,1,2,2,Lost / Hibernating
+C05031,616,1,178.23,1,2,3,Lost / Hibernating
+C05470,616,2,347.47,1,4,4,At Risk (high value)
+C01926,615,1,151.37,1,2,3,Lost / Hibernating
+C01520,614,1,30.06,1,1,1,Lost / Hibernating
+C02606,613,1,45.96,1,1,1,Lost / Hibernating
+C00165,612,1,190.9,1,2,3,Lost / Hibernating
+C01974,611,1,55.71,1,1,1,Lost / Hibernating
+C05282,611,4,563.76,1,5,5,At Risk (high value)
+C03455,610,1,21.59,1,1,1,Lost / Hibernating
+C02715,610,2,474.49,1,4,5,At Risk (high value)
+C05052,610,3,877.12,1,5,5,At Risk (high value)
+C03473,609,1,12.09,1,1,1,Lost / Hibernating
+C01417,609,1,30.9,1,1,1,Lost / Hibernating
+C04046,609,2,101.05,1,3,2,Needs Attention
+C00047,608,1,51.05,1,1,1,Lost / Hibernating
+C00751,608,1,111.77,1,2,2,Lost / Hibernating
+C01790,608,2,845.13,1,5,5,At Risk (high value)
+C05655,607,1,141.68,1,2,3,Lost / Hibernating
+C02877,606,1,32.65,1,1,1,Lost / Hibernating
+C01546,606,1,130.06,1,2,2,Lost / Hibernating
+C00880,606,1,598.06,1,3,5,Needs Attention
+C02270,606,2,248.8,1,4,4,At Risk (high value)
+C00357,606,3,1071.68,1,5,5,At Risk (high value)
+C04169,605,2,1144.51,1,5,5,At Risk (high value)
+C00946,604,1,15.01,1,1,1,Lost / Hibernating
+C04246,604,1,48.95,1,1,1,Lost / Hibernating
+C05758,603,1,105.24,1,2,2,Lost / Hibernating
+C01051,602,1,55.26,1,1,1,Lost / Hibernating
+C01081,602,1,60.22,1,1,2,Lost / Hibernating
+C05429,602,1,440.19,1,3,4,Needs Attention
+C04455,602,2,264.01,1,4,4,At Risk (high value)
+C01439,602,2,622.69,1,4,5,At Risk (high value)
+C00161,602,3,133.42,1,5,3,At Risk (high value)
+C02673,601,1,465.57,1,3,5,Needs Attention
+C02762,600,1,138.57,1,2,3,Lost / Hibernating
+C05432,600,1,280.99,1,3,4,Needs Attention
+C03707,600,1,475.52,1,3,5,Needs Attention
+C03785,599,2,191.65,1,4,3,At Risk (high value)
+C00435,598,1,42.17,1,1,1,Lost / Hibernating
+C05559,598,1,52.54,1,1,1,Lost / Hibernating
+C02967,598,1,79.76,1,2,2,Lost / Hibernating
+C02216,598,3,109.91,1,5,2,At Risk (high value)
+C00604,597,1,6.66,1,1,1,Lost / Hibernating
+C02441,597,1,15.74,1,1,1,Lost / Hibernating
+C03650,597,1,33.04,1,1,1,Lost / Hibernating
+C04934,597,1,60.86,1,1,2,Lost / Hibernating
+C02168,597,1,383.55,1,3,4,Needs Attention
+C05430,597,1,475.09,1,3,5,Needs Attention
+C05668,597,2,93.85,1,3,2,Needs Attention
+C03868,596,2,202.8,1,4,3,At Risk (high value)
+C05465,596,2,270.68,1,4,4,At Risk (high value)
+C02902,596,2,412.37,1,4,4,At Risk (high value)
+C04368,595,1,152.85,1,2,3,Lost / Hibernating
+C02193,595,1,507.74,1,3,5,Needs Attention
+C01100,595,2,85.95,1,3,2,Needs Attention
+C01551,595,3,429.14,1,5,4,At Risk (high value)
+C00711,594,1,20.06,1,1,1,Lost / Hibernating
+C02492,594,1,125.66,1,2,2,Lost / Hibernating
+C02944,594,2,109.13,1,3,2,Needs Attention
+C02061,594,2,169.19,1,4,3,At Risk (high value)
+C02728,594,2,412.01,1,4,4,At Risk (high value)
+C00428,593,1,10.27,1,1,1,Lost / Hibernating
+C03237,593,1,44.3,1,1,1,Lost / Hibernating
+C02990,593,1,133.24,1,2,3,Lost / Hibernating
+C05425,593,1,155.19,1,2,3,Lost / Hibernating
+C04597,593,1,160.39,1,2,3,Lost / Hibernating
+C05209,593,2,101.41,1,3,2,Needs Attention
+C02521,593,2,777.5,1,5,5,At Risk (high value)
+C04319,592,1,40.6,1,1,1,Lost / Hibernating
+C00915,592,2,84.66,1,3,2,Needs Attention
+C00454,592,2,1242.32,1,5,5,At Risk (high value)
+C03233,591,1,47.75,1,1,1,Lost / Hibernating
+C03799,590,1,12.25,1,1,1,Lost / Hibernating
+C04151,590,1,13.43,1,1,1,Lost / Hibernating
+C04155,590,1,165.46,1,2,3,Lost / Hibernating
+C00221,590,2,246.96,1,4,4,At Risk (high value)
+C05936,589,1,88.96,1,2,2,Lost / Hibernating
+C04122,588,2,42.18,1,3,1,Needs Attention
+C03415,588,3,142.37,1,5,3,At Risk (high value)
+C04513,588,3,984.75,1,5,5,At Risk (high value)
+C01901,587,1,228.61,1,2,3,Lost / Hibernating
+C01112,586,1,6.25,1,1,1,Lost / Hibernating
+C02473,586,1,35.5,1,1,1,Lost / Hibernating
+C05840,586,1,63.44,1,2,2,Lost / Hibernating
+C02955,585,1,39.39,1,1,1,Lost / Hibernating
+C03062,585,1,143.94,1,2,3,Lost / Hibernating
+C02408,585,2,421.59,1,4,4,At Risk (high value)
+C03259,584,1,40.42,1,1,1,Lost / Hibernating
+C01911,584,1,51.46,1,1,1,Lost / Hibernating
+C00618,584,1,76.56,1,2,2,Lost / Hibernating
+C00318,584,1,79.74,1,2,2,Lost / Hibernating
+C04576,584,1,251.33,1,3,4,Needs Attention
+C01474,584,1,731.19,1,3,5,Needs Attention
+C03548,584,2,145.31,1,4,3,At Risk (high value)
+C01721,583,1,46.03,1,1,1,Lost / Hibernating
+C04082,583,1,129.13,1,2,2,Lost / Hibernating
+C05738,583,1,224.23,1,2,3,Lost / Hibernating
+C02992,581,2,258.26,1,4,4,At Risk (high value)
+C04354,581,3,116.48,1,5,2,At Risk (high value)
+C00235,580,1,56.97,1,1,2,Lost / Hibernating
+C01732,580,1,74.35,1,2,2,Lost / Hibernating
+C04224,580,1,137.0,1,2,3,Lost / Hibernating
+C04621,580,1,202.22,1,2,3,Lost / Hibernating
+C01715,580,1,346.88,1,3,4,Needs Attention
+C00892,579,1,685.48,1,3,5,Needs Attention
+C00478,579,2,58.63,1,3,2,Needs Attention
+C02574,579,2,239.54,1,4,3,At Risk (high value)
+C02650,579,5,900.65,1,5,5,At Risk (high value)
+C02864,576,1,20.78,1,1,1,Lost / Hibernating
+C02131,575,1,16.72,1,1,1,Lost / Hibernating
+C02576,575,1,23.51,1,1,1,Lost / Hibernating
+C04618,575,1,50.78,1,1,1,Lost / Hibernating
+C04363,575,1,492.97,1,3,5,Needs Attention
+C00004,575,2,168.87,1,4,3,At Risk (high value)
+C01379,574,3,701.34,1,5,5,At Risk (high value)
+C00330,574,3,792.84,1,5,5,At Risk (high value)
+C05407,573,1,40.32,1,1,1,Lost / Hibernating
+C05286,572,1,139.86,1,2,3,Lost / Hibernating
+C04231,572,2,572.22,1,4,5,At Risk (high value)
+C01976,571,1,27.25,1,1,1,Lost / Hibernating
+C00985,571,1,130.0,1,2,2,Lost / Hibernating
+C05818,571,1,210.71,1,2,3,Lost / Hibernating
+C02908,571,2,381.09,1,4,4,At Risk (high value)
+C00443,571,2,578.03,1,4,5,At Risk (high value)
+C00729,571,3,127.17,1,5,2,At Risk (high value)
+C01769,570,1,99.32,1,2,2,Lost / Hibernating
+C01060,570,1,193.48,1,2,3,Lost / Hibernating
+C05579,570,1,712.52,1,3,5,Needs Attention
+C05369,569,1,15.6,1,1,1,Lost / Hibernating
+C04016,569,1,28.68,1,1,1,Lost / Hibernating
+C03910,569,1,93.01,1,2,2,Lost / Hibernating
+C00183,568,1,225.62,1,2,3,Lost / Hibernating
+C05374,567,1,6.98,1,1,1,Lost / Hibernating
+C00598,567,1,149.84,1,2,3,Lost / Hibernating
+C02490,567,1,229.47,1,2,3,Lost / Hibernating
+C05733,566,1,201.28,1,2,3,Lost / Hibernating
+C02946,566,1,384.46,1,3,4,Needs Attention
+C05744,566,2,55.85,1,3,1,Needs Attention
+C00445,566,3,444.84,1,5,5,At Risk (high value)
+C05056,566,4,607.87,1,5,5,At Risk (high value)
+C05902,565,1,29.36,1,1,1,Lost / Hibernating
+C05503,565,1,30.06,1,1,1,Lost / Hibernating
+C05701,565,2,232.42,1,4,3,At Risk (high value)
+C03061,565,2,419.06,1,4,4,At Risk (high value)
+C00988,565,2,619.64,1,4,5,At Risk (high value)
+C02006,565,4,729.65,1,5,5,At Risk (high value)
+C02072,564,2,66.59,1,3,2,Needs Attention
+C03639,563,1,69.08,1,2,2,Lost / Hibernating
+C03101,563,1,87.86,1,2,2,Lost / Hibernating
+C02267,563,1,195.39,1,2,3,Lost / Hibernating
+C04327,563,1,201.37,1,2,3,Lost / Hibernating
+C00329,563,2,338.23,1,4,4,At Risk (high value)
+C01364,562,1,101.2,1,2,2,Lost / Hibernating
+C03866,562,2,460.74,1,4,5,At Risk (high value)
+C01723,561,1,16.86,1,1,1,Lost / Hibernating
+C00764,561,1,93.01,1,2,2,Lost / Hibernating
+C03522,561,1,326.43,1,3,4,Needs Attention
+C00762,559,1,376.1,1,3,4,Needs Attention
+C01245,559,2,316.03,1,4,4,At Risk (high value)
+C05789,559,2,426.19,1,4,4,At Risk (high value)
+C00293,559,2,459.34,1,4,5,At Risk (high value)
+C05225,558,1,6.66,1,1,1,Lost / Hibernating
+C05697,558,2,169.98,1,4,3,At Risk (high value)
+C04346,558,3,89.21,1,5,2,At Risk (high value)
+C00012,557,1,48.79,1,1,1,Lost / Hibernating
+C00172,557,1,118.98,1,2,2,Lost / Hibernating
+C00750,557,2,607.32,1,4,5,At Risk (high value)
+C00127,555,1,41.25,1,1,1,Lost / Hibernating
+C05036,555,1,133.24,1,2,3,Lost / Hibernating
+C05934,555,1,155.19,1,2,3,Lost / Hibernating
+C05110,555,2,1061.94,1,5,5,At Risk (high value)
+C05664,555,3,234.36,1,5,3,At Risk (high value)
+C02438,554,1,11.16,1,1,1,Lost / Hibernating
+C00673,554,2,419.14,1,4,4,At Risk (high value)
+C02697,554,3,1078.0,1,5,5,At Risk (high value)
+C04774,553,1,43.92,1,1,1,Lost / Hibernating
+C05810,553,1,61.03,1,1,2,Lost / Hibernating
+C04448,553,3,77.31,1,5,2,At Risk (high value)
+C01625,552,1,17.09,1,1,1,Lost / Hibernating
+C03775,552,1,22.73,1,1,1,Lost / Hibernating
+C02089,552,1,119.42,1,2,2,Lost / Hibernating
+C00875,552,1,124.92,1,2,2,Lost / Hibernating
+C01239,552,1,232.87,1,2,3,Lost / Hibernating
+C03745,552,2,258.14,1,4,4,At Risk (high value)
+C02663,551,1,390.56,1,3,4,Needs Attention
+C03962,551,1,421.96,1,3,4,Needs Attention
+C03897,551,3,492.36,1,5,5,At Risk (high value)
+C00262,550,1,13.59,1,1,1,Lost / Hibernating
+C05270,550,1,53.68,1,1,1,Lost / Hibernating
+C04124,550,1,594.64,1,3,5,Needs Attention
+C00827,549,1,91.9,1,2,2,Lost / Hibernating
+C02613,549,1,192.92,1,2,3,Lost / Hibernating
+C04335,549,2,60.23,1,3,2,Needs Attention
+C05919,549,2,174.55,1,4,3,At Risk (high value)
+C02424,548,2,210.12,1,4,3,At Risk (high value)
+C05972,547,1,51.22,1,1,1,Lost / Hibernating
+C02086,547,1,112.28,1,2,2,Lost / Hibernating
+C03724,547,1,225.62,1,2,3,Lost / Hibernating
+C05725,547,2,1465.86,1,5,5,At Risk (high value)
+C05773,546,1,204.68,1,2,3,Lost / Hibernating
+C05349,546,2,320.27,1,4,4,At Risk (high value)
+C01884,545,1,19.93,1,1,1,Lost / Hibernating
+C00152,545,1,41.5,1,1,1,Lost / Hibernating
+C04109,545,1,45.07,1,1,1,Lost / Hibernating
+C00516,545,1,54.68,1,1,1,Lost / Hibernating
+C02909,545,1,152.72,1,2,3,Lost / Hibernating
+C04973,545,1,637.45,1,3,5,Needs Attention
+C02971,545,3,322.0,1,5,4,At Risk (high value)
+C03249,544,1,92.27,1,2,2,Lost / Hibernating
+C03729,544,2,96.3,1,3,2,Needs Attention
+C02341,544,3,603.08,1,5,5,At Risk (high value)
+C04976,544,3,658.79,1,5,5,At Risk (high value)
+C04550,542,1,7.52,1,1,1,Lost / Hibernating
+C04671,542,1,130.09,1,2,2,Lost / Hibernating
+C03282,542,2,273.51,1,4,4,At Risk (high value)
+C03685,542,3,122.68,1,5,2,At Risk (high value)
+C03678,541,1,247.1,1,3,4,Needs Attention
+C01919,541,1,280.51,1,3,4,Needs Attention
+C03682,541,2,155.86,1,4,3,At Risk (high value)
+C04138,541,2,187.22,1,4,3,At Risk (high value)
+C05908,541,2,257.26,1,4,4,At Risk (high value)
+C01943,541,3,900.04,1,5,5,At Risk (high value)
+C03789,540,1,17.5,1,1,1,Lost / Hibernating
+C01614,540,1,27.87,1,1,1,Lost / Hibernating
+C02699,540,1,55.71,1,1,1,Lost / Hibernating
+C03996,540,1,108.44,1,2,2,Lost / Hibernating
+C02633,540,1,240.0,1,3,3,Needs Attention
+C05973,539,1,37.0,1,1,1,Lost / Hibernating
+C01820,539,1,88.89,1,2,2,Lost / Hibernating
+C01229,539,1,800.03,1,3,5,Needs Attention
+C04386,539,2,70.03,1,3,2,Needs Attention
+C00965,539,2,107.62,1,3,2,Needs Attention
+C02831,538,1,484.51,1,3,5,Needs Attention
+C00521,538,2,74.74,1,3,2,Needs Attention
+C01118,538,2,151.15,1,4,3,At Risk (high value)
+C03129,538,3,529.21,1,5,5,At Risk (high value)
+C04652,537,1,218.28,1,2,3,Lost / Hibernating
+C05445,537,1,256.13,1,3,4,Needs Attention
+C01371,537,1,266.95,1,3,4,Needs Attention
+C01070,536,1,69.64,1,2,2,Lost / Hibernating
+C05461,536,2,421.07,1,4,4,At Risk (high value)
+C02827,535,1,28.68,1,1,1,Lost / Hibernating
+C04120,535,1,58.9,1,1,2,Lost / Hibernating
+C01718,535,1,59.41,1,1,2,Lost / Hibernating
+C03120,535,1,344.43,1,3,4,Needs Attention
+C00249,535,1,668.87,1,3,5,Needs Attention
+C02236,535,1,1031.86,1,3,5,Needs Attention
+C03352,535,2,727.67,1,4,5,At Risk (high value)
+C00954,535,3,133.85,1,5,3,At Risk (high value)
+C00678,534,1,69.66,1,2,2,Lost / Hibernating
+C01008,534,1,152.22,1,2,3,Lost / Hibernating
+C01659,534,2,62.48,1,3,2,Needs Attention
+C04225,534,3,193.02,1,5,3,At Risk (high value)
+C05585,533,1,57.85,1,1,2,Lost / Hibernating
+C02304,533,2,357.41,1,4,4,At Risk (high value)
+C03570,533,3,177.19,1,5,3,At Risk (high value)
+C00810,532,1,26.74,1,1,1,Lost / Hibernating
+C02520,532,1,111.73,1,2,2,Lost / Hibernating
+C04086,532,1,147.32,1,2,3,Lost / Hibernating
+C01180,532,1,258.0,1,3,4,Needs Attention
+C01300,532,1,264.57,1,3,4,Needs Attention
+C00508,532,1,484.94,1,3,5,Needs Attention
+C01395,532,2,243.16,1,4,4,At Risk (high value)
+C02693,532,3,150.21,1,5,3,At Risk (high value)
+C05044,531,1,308.57,1,3,4,Needs Attention
+C05866,531,2,228.16,1,4,3,At Risk (high value)
+C03378,531,2,297.77,1,4,4,At Risk (high value)
+C05396,531,3,88.77,1,5,2,At Risk (high value)
+C05689,529,1,99.94,1,2,2,Lost / Hibernating
+C00613,529,3,1023.17,1,5,5,At Risk (high value)
+C05727,528,1,29.45,1,1,1,Lost / Hibernating
+C05600,528,3,534.28,1,5,5,At Risk (high value)
+C02591,527,2,196.52,1,4,3,At Risk (high value)
+C04913,526,1,23.44,1,1,1,Lost / Hibernating
+C05636,526,1,63.11,1,2,2,Lost / Hibernating
+C02258,526,1,81.51,1,2,2,Lost / Hibernating
+C03084,525,1,68.69,1,2,2,Lost / Hibernating
+C01685,525,1,157.83,1,2,3,Lost / Hibernating
+C05164,525,1,444.0,1,3,4,Needs Attention
+C05653,525,2,218.04,1,4,3,At Risk (high value)
+C05211,524,1,12.76,1,1,1,Lost / Hibernating
+C00474,524,2,166.93,1,4,3,At Risk (high value)
+C00815,524,2,489.58,1,4,5,At Risk (high value)
+C01654,523,1,838.76,1,3,5,Needs Attention
+C01719,523,2,164.96,1,4,3,At Risk (high value)
+C00650,523,2,349.5,1,4,4,At Risk (high value)
+C02293,523,4,398.12,1,5,4,At Risk (high value)
+C01606,521,1,14.16,1,1,1,Lost / Hibernating
+C02051,521,1,31.98,1,1,1,Lost / Hibernating
+C01544,521,1,42.99,1,1,1,Lost / Hibernating
+C04694,521,1,453.67,1,3,5,Needs Attention
+C01794,520,1,29.36,1,1,1,Lost / Hibernating
+C04204,520,1,101.2,1,2,2,Lost / Hibernating
+C03409,520,2,62.67,1,3,2,Needs Attention
+C03722,519,1,31.62,1,1,1,Lost / Hibernating
+C05737,518,1,18.42,1,1,1,Lost / Hibernating
+C03780,518,1,230.02,1,2,3,Lost / Hibernating
+C00635,518,2,338.6,1,4,4,At Risk (high value)
+C02896,518,2,497.28,1,4,5,At Risk (high value)
+C00895,517,1,7.47,1,1,1,Lost / Hibernating
+C01553,517,2,261.99,1,4,4,At Risk (high value)
+C03111,517,3,727.69,1,5,5,At Risk (high value)
+C01254,516,1,309.32,1,3,4,Needs Attention
+C04825,516,2,36.17,1,3,1,Needs Attention
+C00821,516,2,472.23,1,4,5,At Risk (high value)
+C01622,516,2,1949.81,1,5,5,At Risk (high value)
+C02231,515,1,179.77,1,2,3,Lost / Hibernating
+C04175,515,1,190.09,1,2,3,Lost / Hibernating
+C03963,515,1,254.18,1,3,4,Needs Attention
+C03173,515,2,59.03,1,3,2,Needs Attention
+C04842,515,2,234.78,1,4,3,At Risk (high value)
+C01277,515,3,242.15,1,5,3,At Risk (high value)
+C02032,515,3,467.72,1,5,5,At Risk (high value)
+C04261,515,3,747.39,1,5,5,At Risk (high value)
+C00020,515,3,751.68,1,5,5,At Risk (high value)
+C01992,514,1,76.56,1,2,2,Lost / Hibernating
+C04569,514,4,271.85,1,5,4,At Risk (high value)
+C03395,513,1,178.8,1,2,3,Lost / Hibernating
+C01598,513,1,415.22,1,3,4,Needs Attention
+C03017,513,4,755.64,1,5,5,At Risk (high value)
+C04698,512,1,14.33,1,1,1,Lost / Hibernating
+C03452,512,1,50.35,1,1,1,Lost / Hibernating
+C03804,512,1,77.05,1,2,2,Lost / Hibernating
+C01894,512,2,207.75,1,4,3,At Risk (high value)
+C03274,511,1,40.42,1,1,1,Lost / Hibernating
+C02977,511,1,44.06,1,1,1,Lost / Hibernating
+C05791,510,1,93.82,1,2,2,Lost / Hibernating
+C02919,510,3,844.09,1,5,5,At Risk (high value)
+C03917,509,1,17.75,1,1,1,Lost / Hibernating
+C02778,509,1,47.43,1,1,1,Lost / Hibernating
+C04415,509,2,81.72,1,3,2,Needs Attention
+C00713,509,3,319.29,1,5,4,At Risk (high value)
+C00477,508,1,367.56,1,3,4,Needs Attention
+C04426,508,1,1023.91,1,3,5,Needs Attention
+C02865,507,1,24.73,1,1,1,Lost / Hibernating
+C00943,507,1,101.62,1,2,2,Lost / Hibernating
+C00473,506,2,166.38,1,4,3,At Risk (high value)
+C01327,505,2,166.86,1,4,3,At Risk (high value)
+C05946,505,2,211.56,1,4,3,At Risk (high value)
+C05795,504,1,25.58,1,1,1,Lost / Hibernating
+C02938,504,1,38.4,1,1,1,Lost / Hibernating
+C05228,504,1,177.92,1,2,3,Lost / Hibernating
+C03934,504,1,218.22,1,2,3,Lost / Hibernating
+C00595,504,1,249.21,1,3,4,Needs Attention
+C02289,504,1,327.73,1,3,4,Needs Attention
+C03684,504,1,459.19,1,3,5,Needs Attention
+C01074,504,2,147.69,1,4,3,At Risk (high value)
+C05849,504,2,149.45,1,4,3,At Risk (high value)
+C03396,504,3,528.48,1,5,5,At Risk (high value)
+C01302,503,2,70.99,1,3,2,Needs Attention
+C01494,503,2,111.36,1,3,2,Needs Attention
+C03918,503,2,388.08,1,4,4,At Risk (high value)
+C00051,503,2,406.24,1,4,4,At Risk (high value)
+C00472,503,2,418.99,1,4,4,At Risk (high value)
+C04286,502,1,174.92,1,2,3,Lost / Hibernating
+C03346,502,3,406.97,1,5,4,At Risk (high value)
+C01166,502,3,1851.86,1,5,5,At Risk (high value)
+C05112,501,1,12.14,1,1,1,Lost / Hibernating
+C00987,501,1,393.95,1,3,4,Needs Attention
+C02683,501,2,255.83,1,4,4,At Risk (high value)
+C03515,501,2,385.56,1,4,4,At Risk (high value)
+C04915,501,2,413.35,1,4,4,At Risk (high value)
+C03601,501,2,900.99,1,5,5,At Risk (high value)
+C00392,500,1,166.81,1,2,3,Lost / Hibernating
+C03773,500,2,49.08,1,3,1,Needs Attention
+C05198,500,2,90.4,1,3,2,Needs Attention
+C01996,500,2,134.96,1,3,3,Needs Attention
+C02453,500,2,207.42,1,4,3,At Risk (high value)
+C00297,500,2,318.86,1,4,4,At Risk (high value)
+C03582,499,1,44.3,1,1,1,Lost / Hibernating
+C01407,499,1,66.62,1,2,2,Lost / Hibernating
+C03095,499,1,123.47,1,2,2,Lost / Hibernating
+C05035,499,1,130.09,1,2,2,Lost / Hibernating
+C04561,499,1,269.56,1,3,4,Needs Attention
+C00575,499,2,191.06,1,4,3,At Risk (high value)
+C04383,499,3,609.18,1,5,5,At Risk (high value)
+C05914,498,1,91.9,1,2,2,Lost / Hibernating
+C05366,498,1,183.78,1,2,3,Lost / Hibernating
+C00940,498,2,330.05,1,4,4,At Risk (high value)
+C03498,498,2,392.89,1,4,4,At Risk (high value)
+C02710,498,4,709.97,1,5,5,At Risk (high value)
+C00757,497,1,7.1,1,1,1,Lost / Hibernating
+C02457,497,1,34.4,1,1,1,Lost / Hibernating
+C03911,497,1,34.43,1,1,1,Lost / Hibernating
+C01956,497,1,40.09,1,1,1,Lost / Hibernating
+C04129,497,2,136.65,1,3,3,Needs Attention
+C04339,496,1,60.62,1,1,2,Lost / Hibernating
+C05148,496,1,160.76,1,2,3,Lost / Hibernating
+C02464,496,2,84.64,1,3,2,Needs Attention
+C00683,496,2,370.61,1,4,4,At Risk (high value)
+C04084,496,2,543.11,1,4,5,At Risk (high value)
+C04512,495,1,55.24,1,1,1,Lost / Hibernating
+C03870,495,1,373.37,1,3,4,Needs Attention
+C05375,494,1,14.14,1,1,1,Lost / Hibernating
+C02153,494,1,220.77,1,2,3,Lost / Hibernating
+C03610,494,2,103.39,1,3,2,Needs Attention
+C04847,494,3,176.55,1,5,3,At Risk (high value)
+C03657,493,1,14.33,1,1,1,Lost / Hibernating
+C02608,493,1,183.78,1,2,3,Lost / Hibernating
+C04451,493,1,269.61,1,3,4,Needs Attention
+C01788,493,2,201.06,1,4,3,At Risk (high value)
+C03512,492,1,310.38,1,3,4,Needs Attention
+C00447,492,1,604.59,1,3,5,Needs Attention
+C02718,492,2,943.16,1,5,5,At Risk (high value)
+C02797,491,1,475.52,1,3,5,Needs Attention
+C05182,491,2,410.84,1,4,4,At Risk (high value)
+C05229,491,2,1015.76,1,5,5,At Risk (high value)
+C01927,491,4,454.82,1,5,5,At Risk (high value)
+C01804,490,1,69.97,1,2,2,Lost / Hibernating
+C03371,490,1,74.35,1,2,2,Lost / Hibernating
+C03319,490,1,430.05,1,3,4,Needs Attention
+C02093,490,2,59.49,1,3,2,Needs Attention
+C00628,490,2,168.92,1,4,3,At Risk (high value)
+C04034,490,3,143.57,1,5,3,At Risk (high value)
+C05522,490,5,1278.07,1,5,5,At Risk (high value)
+C01690,489,1,71.31,1,2,2,Lost / Hibernating
+C05426,489,1,108.4,1,2,2,Lost / Hibernating
+C03959,489,2,126.02,1,3,2,Needs Attention
+C00002,489,2,378.28,1,4,4,At Risk (high value)
+C01182,489,2,431.28,1,4,4,At Risk (high value)
+C00945,488,1,220.99,1,2,3,Lost / Hibernating
+C00518,488,2,90.54,1,3,2,Needs Attention
+C05073,488,2,162.42,1,4,3,At Risk (high value)
+C01988,487,1,143.31,1,2,3,Lost / Hibernating
+C00233,487,1,180.49,1,2,3,Lost / Hibernating
+C05962,487,2,242.45,1,4,3,At Risk (high value)
+C00899,487,2,365.29,1,4,4,At Risk (high value)
+C04308,487,2,833.08,1,5,5,At Risk (high value)
+C01242,487,3,738.6,1,5,5,At Risk (high value)
+C04637,486,1,11.64,1,1,1,Lost / Hibernating
+C03784,486,1,34.43,1,1,1,Lost / Hibernating
+C04358,486,1,66.71,1,2,2,Lost / Hibernating
+C01326,486,1,88.96,1,2,2,Lost / Hibernating
+C03998,486,1,310.69,1,3,4,Needs Attention
+C02495,486,1,414.92,1,3,4,Needs Attention
+C01478,486,2,145.48,1,4,3,At Risk (high value)
+C05129,486,2,710.37,1,4,5,At Risk (high value)
+C03348,485,1,144.51,1,2,3,Lost / Hibernating
+C01745,485,2,314.88,1,4,4,At Risk (high value)
+C00832,485,2,316.8,1,4,4,At Risk (high value)
+C04864,484,1,29.45,1,1,1,Lost / Hibernating
+C03341,484,2,1104.84,1,5,5,At Risk (high value)
+C04331,483,1,7.47,1,1,1,Lost / Hibernating
+C04838,483,1,21.87,1,1,1,Lost / Hibernating
+C05686,483,1,63.95,1,2,2,Lost / Hibernating
+C03901,483,2,892.95,1,5,5,At Risk (high value)
+C01651,482,1,66.62,1,2,2,Lost / Hibernating
+C01521,482,1,174.3,1,2,3,Lost / Hibernating
+C04043,482,1,481.12,1,3,5,Needs Attention
+C02810,482,2,202.59,1,4,3,At Risk (high value)
+C04607,481,1,152.18,1,2,3,Lost / Hibernating
+C03938,481,2,571.06,1,4,5,At Risk (high value)
+C05184,481,2,578.75,1,4,5,At Risk (high value)
+C01839,481,4,717.16,1,5,5,At Risk (high value)
+C01145,480,1,225.72,1,2,3,Lost / Hibernating
+C05072,480,3,160.32,1,5,3,At Risk (high value)
+C05281,480,3,530.26,1,5,5,At Risk (high value)
+C05743,480,4,576.65,1,5,5,At Risk (high value)
+C02538,479,1,58.93,1,1,2,Lost / Hibernating
+C04388,479,1,109.93,1,2,2,Lost / Hibernating
+C04761,479,1,129.29,1,2,2,Lost / Hibernating
+C00198,479,1,612.83,1,3,5,Needs Attention
+C01312,479,2,216.9,1,4,3,At Risk (high value)
+C02227,479,2,369.69,1,4,4,At Risk (high value)
+C05944,478,1,105.68,1,2,2,Lost / Hibernating
+C01601,478,1,171.21,1,2,3,Lost / Hibernating
+C04661,478,1,276.6,1,3,4,Needs Attention
+C05146,478,3,820.05,1,5,5,At Risk (high value)
+C03931,478,3,1314.97,1,5,5,At Risk (high value)
+C02460,478,5,631.57,1,5,5,At Risk (high value)
+C03314,477,1,14.44,1,1,1,Lost / Hibernating
+C01194,477,1,42.95,1,1,1,Lost / Hibernating
+C05749,477,1,65.64,1,2,2,Lost / Hibernating
+C04601,477,1,173.93,1,2,3,Lost / Hibernating
+C01545,477,1,487.7,1,3,5,Needs Attention
+C05780,477,2,345.56,1,4,4,At Risk (high value)
+C00695,477,2,516.66,1,4,5,At Risk (high value)
+C05345,477,2,743.42,1,4,5,At Risk (high value)
+C02945,477,3,355.37,1,5,4,At Risk (high value)
+C01106,476,2,326.46,1,4,4,At Risk (high value)
+C02835,476,2,327.57,1,4,4,At Risk (high value)
+C04304,476,2,759.45,1,4,5,At Risk (high value)
+C04507,476,2,813.07,1,5,5,At Risk (high value)
+C02484,476,3,277.04,1,5,4,At Risk (high value)
+C01167,475,1,7.8,1,1,1,Lost / Hibernating
+C01286,475,1,221.5,1,2,3,Lost / Hibernating
+C04176,475,3,351.19,1,5,4,At Risk (high value)
+C05326,474,1,426.95,1,3,4,Needs Attention
+C05217,473,2,132.95,1,3,3,Needs Attention
+C03985,472,1,112.88,1,2,2,Lost / Hibernating
+C04849,472,1,168.14,1,2,3,Lost / Hibernating
+C02878,472,2,111.9,1,3,2,Needs Attention
+C04275,472,2,1855.67,1,5,5,At Risk (high value)
+C04107,472,3,69.68,1,5,2,At Risk (high value)
+C03126,471,1,6.33,1,1,1,Lost / Hibernating
+C01040,471,1,16.04,1,1,1,Lost / Hibernating
+C02318,471,1,89.95,1,2,2,Lost / Hibernating
+C02920,471,2,222.06,1,4,3,At Risk (high value)
+C01834,471,2,348.12,1,4,4,At Risk (high value)
+C04001,471,3,383.47,1,5,4,At Risk (high value)
+C03719,470,2,57.09,1,3,2,Needs Attention
+C02298,470,2,190.32,1,4,3,At Risk (high value)
+C00538,469,1,21.38,1,1,1,Lost / Hibernating
+C02152,469,2,251.18,1,4,4,At Risk (high value)
+C04052,468,3,250.0,1,5,4,At Risk (high value)
+C05764,467,1,53.86,1,1,1,Lost / Hibernating
+C01252,467,1,205.3,1,2,3,Lost / Hibernating
+C00389,467,2,170.58,1,4,3,At Risk (high value)
+C03716,467,2,220.58,1,4,3,At Risk (high value)
+C01920,467,2,230.38,1,4,3,At Risk (high value)
+C02461,466,1,32.71,1,1,1,Lost / Hibernating
+C04272,466,1,60.53,1,1,2,Lost / Hibernating
+C04444,466,1,79.04,1,2,2,Lost / Hibernating
+C05926,466,1,584.55,1,3,5,Needs Attention
+C04499,466,2,73.39,1,3,2,Needs Attention
+C05714,466,3,683.48,1,5,5,At Risk (high value)
+C02063,465,1,227.97,1,2,3,Lost / Hibernating
+C04071,465,1,327.73,1,3,4,Needs Attention
+C04668,465,1,356.47,1,3,4,Needs Attention
+C00278,465,2,188.56,1,4,3,At Risk (high value)
+C05008,464,1,13.32,1,1,1,Lost / Hibernating
+C02894,464,1,61.5,1,1,2,Lost / Hibernating
+C04692,464,1,234.52,1,2,3,Lost / Hibernating
+C03044,464,1,813.81,1,3,5,Needs Attention
+C03924,464,2,77.55,1,3,2,Needs Attention
+C00147,464,3,172.01,1,5,3,At Risk (high value)
+C03994,463,1,330.41,1,3,4,Needs Attention
+C04389,463,2,123.23,1,3,2,Needs Attention
+C01219,463,2,491.36,1,4,5,At Risk (high value)
+C05043,462,1,76.56,1,2,2,Lost / Hibernating
+C04578,462,1,143.22,1,2,3,Lost / Hibernating
+C00364,462,1,216.94,1,2,3,Lost / Hibernating
+C05712,462,2,354.98,1,4,4,At Risk (high value)
+C05956,462,3,277.21,1,5,4,At Risk (high value)
+C01649,461,1,49.61,1,1,1,Lost / Hibernating
+C01115,461,1,58.5,1,1,2,Lost / Hibernating
+C03412,461,1,127.92,1,2,2,Lost / Hibernating
+C02374,461,1,197.99,1,2,3,Lost / Hibernating
+C05187,461,1,413.46,1,3,4,Needs Attention
+C05802,461,2,69.95,1,3,2,Needs Attention
+C04755,460,1,128.01,1,2,2,Lost / Hibernating
+C01257,460,1,412.17,1,3,4,Needs Attention
+C04349,460,2,20.14,1,3,1,Needs Attention
+C00580,460,2,297.49,1,4,4,At Risk (high value)
+C05794,460,3,356.02,1,5,4,At Risk (high value)
+C02632,460,3,536.51,1,5,5,At Risk (high value)
+C05483,459,1,109.39,1,2,2,Lost / Hibernating
+C03457,459,1,266.67,1,3,4,Needs Attention
+C04417,459,2,37.91,1,3,1,Needs Attention
+C01860,459,2,289.13,1,4,4,At Risk (high value)
+C03118,458,1,46.03,1,1,1,Lost / Hibernating
+C00619,458,1,147.22,1,2,3,Lost / Hibernating
+C04167,458,2,778.53,1,5,5,At Risk (high value)
+C04047,458,3,136.16,1,5,3,At Risk (high value)
+C03514,458,3,362.56,1,5,4,At Risk (high value)
+C00930,458,3,412.59,1,5,4,At Risk (high value)
+C04370,458,4,1123.0,1,5,5,At Risk (high value)
+C04644,457,1,37.66,1,1,1,Lost / Hibernating
+C02584,457,1,367.56,1,3,4,Needs Attention
+C04937,457,2,433.56,1,4,4,At Risk (high value)
+C04674,456,1,6.25,1,1,1,Lost / Hibernating
+C00681,456,1,16.72,1,1,1,Lost / Hibernating
+C03899,456,1,21.83,1,1,1,Lost / Hibernating
+C01954,456,1,33.66,1,1,1,Lost / Hibernating
+C01151,456,1,60.22,1,1,2,Lost / Hibernating
+C01315,456,2,98.25,1,3,2,Needs Attention
+C04650,456,2,238.15,1,4,3,At Risk (high value)
+C04725,456,3,118.04,1,5,2,At Risk (high value)
+C02743,455,1,55.13,1,1,1,Lost / Hibernating
+C03727,455,1,100.34,1,2,2,Lost / Hibernating
+C02399,455,1,199.48,1,2,3,Lost / Hibernating
+C01491,455,2,50.44,1,3,1,Needs Attention
+C03705,455,2,346.26,1,4,4,At Risk (high value)
+C01882,454,1,49.15,1,1,1,Lost / Hibernating
+C02675,454,1,56.78,1,1,2,Lost / Hibernating
+C00773,454,1,176.94,1,2,3,Lost / Hibernating
+C01308,454,2,170.24,1,4,3,At Risk (high value)
+C00437,454,2,172.6,1,4,3,At Risk (high value)
+C04707,454,2,257.6,1,4,4,At Risk (high value)
+C03680,454,2,619.87,1,4,5,At Risk (high value)
+C01694,453,1,8.03,1,1,1,Lost / Hibernating
+C04125,453,1,106.22,1,2,2,Lost / Hibernating
+C01578,453,2,1065.54,1,5,5,At Risk (high value)
+C00245,453,3,334.32,1,5,4,At Risk (high value)
+C02107,452,1,21.83,1,1,1,Lost / Hibernating
+C03652,452,2,128.07,1,3,2,Needs Attention
+C01472,451,1,14.29,1,1,1,Lost / Hibernating
+C02489,451,1,15.24,1,1,1,Lost / Hibernating
+C04438,451,1,16.19,1,1,1,Lost / Hibernating
+C02822,451,1,69.79,1,2,2,Lost / Hibernating
+C01909,451,1,437.0,1,3,4,Needs Attention
+C01567,451,2,839.97,1,5,5,At Risk (high value)
+C00391,450,1,148.5,1,2,3,Lost / Hibernating
+C05955,450,2,229.45,1,4,3,At Risk (high value)
+C04843,449,1,264.08,1,3,4,Needs Attention
+C05844,449,1,269.61,1,3,4,Needs Attention
+C00704,449,2,50.27,1,3,1,Needs Attention
+C05597,448,1,69.87,1,2,2,Lost / Hibernating
+C05173,448,1,244.0,1,3,4,Needs Attention
+C05823,448,1,515.9,1,3,5,Needs Attention
+C00949,448,3,124.27,1,5,2,At Risk (high value)
+C01872,447,1,37.0,1,1,1,Lost / Hibernating
+C03721,447,1,780.69,1,3,5,Needs Attention
+C02586,447,2,66.43,1,3,2,Needs Attention
+C03658,447,3,231.92,1,5,3,At Risk (high value)
+C04743,447,3,311.87,1,5,4,At Risk (high value)
+C00562,446,1,51.98,1,1,1,Lost / Hibernating
+C02737,446,1,99.94,1,2,2,Lost / Hibernating
+C05009,446,1,193.76,1,2,3,Lost / Hibernating
+C00491,446,1,197.6,1,2,3,Lost / Hibernating
+C05203,446,2,108.38,1,3,2,Needs Attention
+C00353,446,2,439.33,1,4,4,At Risk (high value)
+C04258,446,2,889.1,1,5,5,At Risk (high value)
+C05342,446,3,797.59,1,5,5,At Risk (high value)
+C01321,445,1,7.8,1,1,1,Lost / Hibernating
+C03151,445,1,62.64,1,2,2,Lost / Hibernating
+C05227,445,2,114.13,1,3,2,Needs Attention
+C00137,445,2,231.36,1,4,3,At Risk (high value)
+C05759,444,1,70.11,1,2,2,Lost / Hibernating
+C01876,444,1,75.03,1,2,2,Lost / Hibernating
+C01587,444,1,89.3,1,2,2,Lost / Hibernating
+C01444,444,1,117.04,1,2,2,Lost / Hibernating
+C00393,444,1,482.67,1,3,5,Needs Attention
+C05121,444,1,500.35,1,3,5,Needs Attention
+C00958,444,2,109.99,1,3,2,Needs Attention
+C03244,444,2,227.75,1,4,3,At Risk (high value)
+C03836,444,2,280.52,1,4,4,At Risk (high value)
+C05094,444,2,809.26,1,5,5,At Risk (high value)
+C00925,443,1,39.3,1,1,1,Lost / Hibernating
+C02980,443,1,80.79,1,2,2,Lost / Hibernating
+C03063,443,1,364.15,1,3,4,Needs Attention
+C03928,443,2,62.73,1,3,2,Needs Attention
+C02652,443,2,125.43,1,3,2,Needs Attention
+C03940,443,2,406.15,1,4,4,At Risk (high value)
+C03340,443,2,623.68,1,4,5,At Risk (high value)
+C01827,442,1,122.06,1,2,2,Lost / Hibernating
+C04205,442,1,390.56,1,3,4,Needs Attention
+C01570,441,1,23.44,1,1,1,Lost / Hibernating
+C00956,441,1,88.96,1,2,2,Lost / Hibernating
+C02730,441,2,436.55,1,4,4,At Risk (high value)
+C03653,441,3,773.79,1,5,5,At Risk (high value)
+C05538,440,1,30.06,1,1,1,Lost / Hibernating
+C04766,440,1,155.19,1,2,3,Lost / Hibernating
+C05994,440,3,238.88,1,5,3,At Risk (high value)
+C01039,439,1,19.46,1,1,1,Lost / Hibernating
+C04256,439,1,21.83,1,1,1,Lost / Hibernating
+C04672,439,2,80.27,1,3,2,Needs Attention
+C02809,439,2,145.24,1,4,3,At Risk (high value)
+C03144,439,2,667.01,1,4,5,At Risk (high value)
+C02768,439,3,126.82,1,5,2,At Risk (high value)
+C02792,439,3,204.54,1,5,3,At Risk (high value)
+C01137,439,3,240.22,1,5,3,At Risk (high value)
+C05397,439,3,443.71,1,5,4,At Risk (high value)
+C04252,439,3,553.23,1,5,5,At Risk (high value)
+C00272,439,3,614.28,1,5,5,At Risk (high value)
+C02931,438,1,39.81,1,1,1,Lost / Hibernating
+C00185,438,1,67.2,1,2,2,Lost / Hibernating
+C00019,438,1,91.9,1,2,2,Lost / Hibernating
+C00763,438,1,278.95,1,3,4,Needs Attention
+C03758,438,2,126.82,1,3,2,Needs Attention
+C00663,438,2,137.94,1,3,3,Needs Attention
+C04996,438,3,620.14,1,5,5,At Risk (high value)
+C04788,438,4,340.66,1,5,4,At Risk (high value)
+C00306,437,1,12.25,1,1,1,Lost / Hibernating
+C01362,437,1,30.63,1,1,1,Lost / Hibernating
+C00530,437,1,63.73,1,2,2,Lost / Hibernating
+C01783,437,1,78.59,1,2,2,Lost / Hibernating
+C01307,437,1,260.98,1,3,4,Needs Attention
+C00559,437,2,42.73,1,3,1,Needs Attention
+C04565,437,2,174.13,1,4,3,At Risk (high value)
+C04148,437,2,249.41,1,4,4,At Risk (high value)
+C02109,437,3,239.62,1,5,3,At Risk (high value)
+C02127,437,4,1539.54,1,5,5,At Risk (high value)
+C03332,436,1,28.28,1,1,1,Lost / Hibernating
+C00607,436,1,94.47,1,2,2,Lost / Hibernating
+C01833,436,1,178.54,1,2,3,Lost / Hibernating
+C03792,436,1,206.24,1,2,3,Lost / Hibernating
+C01294,436,1,213.41,1,2,3,Lost / Hibernating
+C00941,436,2,118.48,1,3,2,Needs Attention
+C03757,436,2,165.59,1,4,3,At Risk (high value)
+C02654,436,2,231.97,1,4,3,At Risk (high value)
+C04419,436,2,1102.84,1,5,5,At Risk (high value)
+C04714,436,4,393.47,1,5,4,At Risk (high value)
+C02445,435,1,104.15,1,2,2,Lost / Hibernating
+C05274,435,2,388.5,1,4,4,At Risk (high value)
+C02836,435,3,834.13,1,5,5,At Risk (high value)
+C04602,433,1,87.85,1,2,2,Lost / Hibernating
+C01078,433,3,232.07,1,5,3,At Risk (high value)
+C04772,433,3,235.87,1,5,3,At Risk (high value)
+C01707,432,1,86.04,1,2,2,Lost / Hibernating
+C02294,432,1,101.23,1,2,2,Lost / Hibernating
+C05848,432,3,132.53,1,5,3,At Risk (high value)
+C05678,431,1,11.64,1,1,1,Lost / Hibernating
+C05590,431,1,47.99,1,1,1,Lost / Hibernating
+C02622,431,2,117.06,1,3,2,Needs Attention
+C04341,431,2,409.33,1,4,4,At Risk (high value)
+C00977,431,2,769.59,1,5,5,At Risk (high value)
+C02199,431,3,372.02,1,5,4,At Risk (high value)
+C01096,431,3,721.89,1,5,5,At Risk (high value)
+C04612,430,1,45.06,1,1,1,Lost / Hibernating
+C04860,430,1,418.84,1,3,4,Needs Attention
+C02744,430,2,141.69,1,3,3,Needs Attention
+C00155,430,2,774.78,1,5,5,At Risk (high value)
+C05398,430,3,282.37,1,5,4,At Risk (high value)
+C05779,429,1,186.59,1,2,3,Lost / Hibernating
+C04818,429,1,258.35,1,3,4,Needs Attention
+C04380,429,2,599.06,1,4,5,At Risk (high value)
+C02225,428,1,45.73,1,1,1,Lost / Hibernating
+C01316,428,2,524.91,1,4,5,At Risk (high value)
+C01231,427,1,41.48,1,1,1,Lost / Hibernating
+C05619,427,1,168.88,1,2,3,Lost / Hibernating
+C02395,427,1,461.68,1,3,5,Needs Attention
+C05089,427,2,229.65,1,4,3,At Risk (high value)
+C05851,427,2,302.01,1,4,4,At Risk (high value)
+C01394,426,1,70.78,1,2,2,Lost / Hibernating
+C03731,426,1,156.55,1,2,3,Lost / Hibernating
+C00401,426,2,87.46,1,3,2,Needs Attention
+C01403,426,2,128.03,1,3,2,Needs Attention
+C01143,426,3,360.37,1,5,4,At Risk (high value)
+C01299,425,1,5.85,1,1,1,Lost / Hibernating
+C01506,425,1,15.28,1,1,1,Lost / Hibernating
+C00117,425,1,29.88,1,1,1,Lost / Hibernating
+C05019,425,2,44.16,1,3,1,Needs Attention
+C05570,425,2,137.97,1,3,3,Needs Attention
+C03016,425,2,619.55,2,4,5,At Risk (high value)
+C04305,425,3,455.08,2,5,5,At Risk (high value)
+C05903,425,3,647.94,2,5,5,At Risk (high value)
+C03884,424,1,12.01,2,1,1,Lost / Hibernating
+C02260,424,1,31.32,2,1,1,Lost / Hibernating
+C04416,424,1,178.92,2,2,3,Lost / Hibernating
+C04929,424,1,447.94,2,3,5,Needs Attention
+C02599,424,2,170.31,2,4,3,At Risk (high value)
+C00224,423,1,139.67,2,2,3,Lost / Hibernating
+C02305,423,1,175.75,2,2,3,Lost / Hibernating
+C05672,423,2,100.21,2,3,2,Needs Attention
+C01608,423,2,674.65,2,4,5,At Risk (high value)
+C04177,423,3,463.06,2,5,5,At Risk (high value)
+C04931,423,4,784.77,2,5,5,At Risk (high value)
+C04962,423,5,577.8,2,5,5,At Risk (high value)
+C00174,422,1,15.87,2,1,1,Lost / Hibernating
+C02442,422,1,73.17,2,2,2,Lost / Hibernating
+C03049,422,1,203.06,2,2,3,Lost / Hibernating
+C00379,422,1,425.84,2,3,4,Needs Attention
+C02005,422,1,1006.51,2,3,5,Needs Attention
+C01192,422,3,78.28,2,5,2,At Risk (high value)
+C05853,422,4,265.49,2,5,4,At Risk (high value)
+C00029,421,1,32.82,2,1,1,Lost / Hibernating
+C04885,421,2,442.03,2,4,4,At Risk (high value)
+C04947,421,3,416.45,2,5,4,At Risk (high value)
+C01632,420,1,70.78,2,2,2,Lost / Hibernating
+C04841,420,1,84.22,2,2,2,Lost / Hibernating
+C01581,420,1,144.63,2,2,3,Lost / Hibernating
+C03905,420,1,582.64,2,3,5,Needs Attention
+C05864,420,2,49.65,2,3,1,Needs Attention
+C05925,420,2,205.05,2,4,3,At Risk (high value)
+C00258,420,2,446.1,2,4,5,At Risk (high value)
+C05929,420,2,716.8,2,4,5,At Risk (high value)
+C01467,420,3,271.21,2,5,4,At Risk (high value)
+C02228,420,3,613.27,2,5,5,At Risk (high value)
+C03811,419,1,26.39,2,1,1,Lost / Hibernating
+C04695,419,1,1078.65,2,3,5,Needs Attention
+C05812,419,2,281.24,2,4,4,At Risk (high value)
+C04746,419,3,234.1,2,5,3,At Risk (high value)
+C02126,419,3,433.75,2,5,4,At Risk (high value)
+C03053,419,3,628.03,2,5,5,At Risk (high value)
+C00108,418,1,54.93,2,1,1,Lost / Hibernating
+C02851,418,1,67.19,2,2,2,Lost / Hibernating
+C02900,418,1,147.02,2,2,3,Lost / Hibernating
+C03407,418,1,206.69,2,2,3,Lost / Hibernating
+C02083,418,1,699.2,2,3,5,Needs Attention
+C05457,418,2,79.74,2,3,2,Needs Attention
+C01301,418,2,124.17,2,3,2,Needs Attention
+C04549,418,2,215.45,2,4,3,At Risk (high value)
+C02393,418,2,819.51,2,5,5,At Risk (high value)
+C04196,417,1,13.33,2,1,1,Lost / Hibernating
+C04992,417,1,28.84,2,1,1,Lost / Hibernating
+C04953,417,1,28.96,2,1,1,Lost / Hibernating
+C04693,417,1,511.81,2,3,5,Needs Attention
+C03318,417,2,47.2,2,3,1,Needs Attention
+C02873,417,2,104.6,2,3,2,Needs Attention
+C04757,417,2,165.97,2,4,3,At Risk (high value)
+C02661,417,2,199.3,2,4,3,At Risk (high value)
+C02993,417,2,513.54,2,4,5,At Risk (high value)
+C05837,417,2,640.45,2,4,5,At Risk (high value)
+C03611,417,3,687.49,2,5,5,At Risk (high value)
+C03607,416,1,8.65,2,1,1,Lost / Hibernating
+C04226,416,1,20.06,2,1,1,Lost / Hibernating
+C02703,416,1,29.36,2,1,1,Lost / Hibernating
+C00629,416,1,32.38,2,1,1,Lost / Hibernating
+C01263,415,1,14.28,2,1,1,Lost / Hibernating
+C04537,415,1,58.28,2,1,2,Lost / Hibernating
+C01259,415,1,59.35,2,1,2,Lost / Hibernating
+C02968,415,1,244.58,2,3,4,Needs Attention
+C04503,415,2,192.01,2,4,3,At Risk (high value)
+C00466,415,2,390.42,2,4,4,At Risk (high value)
+C05527,414,1,26.39,2,1,1,Lost / Hibernating
+C01114,414,1,28.29,2,1,1,Lost / Hibernating
+C05267,414,1,53.81,2,1,1,Lost / Hibernating
+C04505,414,1,189.72,2,2,3,Lost / Hibernating
+C02796,414,1,402.55,2,3,4,Needs Attention
+C04381,414,2,132.26,2,3,3,Needs Attention
+C03108,414,2,249.07,2,4,4,At Risk (high value)
+C04688,414,2,662.83,2,4,5,At Risk (high value)
+C01995,414,3,157.42,2,5,3,At Risk (high value)
+C00962,414,3,298.82,2,5,4,At Risk (high value)
+C04771,414,3,458.5,2,5,5,At Risk (high value)
+C05953,414,3,557.31,2,5,5,At Risk (high value)
+C01847,413,1,41.25,2,1,1,Lost / Hibernating
+C04678,413,1,56.14,2,1,1,Lost / Hibernating
+C02573,413,1,62.72,2,2,2,Lost / Hibernating
+C00864,413,1,79.95,2,2,2,Lost / Hibernating
+C05748,413,1,161.11,2,2,3,Lost / Hibernating
+C02696,413,2,81.58,2,3,2,Needs Attention
+C00674,413,2,287.38,2,4,4,At Risk (high value)
+C03537,413,2,691.32,2,4,5,At Risk (high value)
+C02502,413,3,625.28,2,5,5,At Risk (high value)
+C04218,413,4,686.63,2,5,5,At Risk (high value)
+C05643,412,1,152.11,2,2,3,Lost / Hibernating
+C02186,412,4,1049.14,2,5,5,At Risk (high value)
+C04903,412,4,1831.59,2,5,5,At Risk (high value)
+C00736,411,1,67.56,2,2,2,Lost / Hibernating
+C00512,411,1,769.59,2,3,5,Needs Attention
+C03152,411,2,43.0,2,3,1,Needs Attention
+C01957,411,2,122.81,2,3,2,Needs Attention
+C01947,411,2,359.52,2,4,4,At Risk (high value)
+C01431,411,3,391.58,2,5,4,At Risk (high value)
+C03329,410,1,4.37,2,1,1,Lost / Hibernating
+C03576,410,1,51.53,2,1,1,Lost / Hibernating
+C01915,410,1,110.32,2,2,2,Lost / Hibernating
+C05836,410,1,206.5,2,2,3,Lost / Hibernating
+C02169,410,2,97.6,2,3,2,Needs Attention
+C01700,410,3,383.85,2,5,4,At Risk (high value)
+C05285,409,1,99.03,2,2,2,Lost / Hibernating
+C03285,409,1,167.47,2,2,3,Lost / Hibernating
+C03148,409,1,170.88,2,2,3,Lost / Hibernating
+C01765,409,1,192.82,2,2,3,Lost / Hibernating
+C05670,409,1,252.04,2,3,4,Needs Attention
+C02016,409,1,478.45,2,3,5,Needs Attention
+C00890,409,2,358.53,2,4,4,At Risk (high value)
+C05060,409,2,466.97,2,4,5,At Risk (high value)
+C03375,409,3,601.81,2,5,5,At Risk (high value)
+C02513,409,3,1030.59,2,5,5,At Risk (high value)
+C03283,408,1,11.03,2,1,1,Lost / Hibernating
+C03704,408,1,27.63,2,1,1,Lost / Hibernating
+C03387,408,1,77.8,2,2,2,Lost / Hibernating
+C04092,408,1,163.89,2,2,3,Lost / Hibernating
+C03447,408,2,479.59,2,4,5,At Risk (high value)
+C02892,408,2,1208.73,2,5,5,At Risk (high value)
+C04230,408,3,174.53,2,5,3,At Risk (high value)
+C03538,407,1,20.62,2,1,1,Lost / Hibernating
+C05030,407,1,46.78,2,1,1,Lost / Hibernating
+C00084,407,1,269.29,2,3,4,Needs Attention
+C01838,407,1,538.25,2,3,5,Needs Attention
+C02649,407,2,111.31,2,3,2,Needs Attention
+C03596,407,2,172.8,2,4,3,At Risk (high value)
+C01555,407,2,320.48,2,4,4,At Risk (high value)
+C02092,407,2,459.02,2,4,5,At Risk (high value)
+C03362,407,3,117.96,2,5,2,At Risk (high value)
+C05213,406,1,17.31,2,1,1,Lost / Hibernating
+C00462,406,1,27.9,2,1,1,Lost / Hibernating
+C04441,406,1,72.05,2,2,2,Lost / Hibernating
+C03302,406,1,77.34,2,2,2,Lost / Hibernating
+C01497,406,1,121.7,2,2,2,Lost / Hibernating
+C04433,406,2,120.27,2,3,2,Needs Attention
+C01241,406,2,307.62,2,4,4,At Risk (high value)
+C01597,406,2,692.07,2,4,5,At Risk (high value)
+C03991,406,9,942.5,2,5,5,At Risk (high value)
+C04781,405,1,44.19,2,1,1,Lost / Hibernating
+C02144,405,1,120.85,2,2,2,Lost / Hibernating
+C04326,405,2,42.99,2,3,1,Needs Attention
+C05264,405,2,50.92,2,3,1,Needs Attention
+C01889,405,2,173.89,2,4,3,At Risk (high value)
+C00354,405,2,773.2,2,5,5,At Risk (high value)
+C00919,405,2,812.03,2,5,5,At Risk (high value)
+C04318,405,3,617.02,2,5,5,At Risk (high value)
+C01934,405,4,424.81,2,5,4,At Risk (high value)
+C00756,404,1,90.41,2,2,2,Lost / Hibernating
+C00079,404,1,294.68,2,3,4,Needs Attention
+C04879,404,2,39.81,2,3,1,Needs Attention
+C03861,404,2,373.62,2,4,4,At Risk (high value)
+C01173,404,3,166.12,2,5,3,At Risk (high value)
+C02695,404,4,463.6,2,5,5,At Risk (high value)
+C05552,403,1,58.41,2,1,2,Lost / Hibernating
+C05001,403,1,128.71,2,2,2,Lost / Hibernating
+C02666,403,1,416.19,2,3,4,Needs Attention
+C00986,403,2,60.41,2,3,2,Needs Attention
+C03125,403,2,113.96,2,3,2,Needs Attention
+C03361,403,2,170.3,2,4,3,At Risk (high value)
+C04726,403,2,196.45,2,4,3,At Risk (high value)
+C04911,403,2,244.99,2,4,4,At Risk (high value)
+C01727,403,2,264.03,2,4,4,At Risk (high value)
+C02281,403,3,549.62,2,5,5,At Risk (high value)
+C05087,403,3,711.65,2,5,5,At Risk (high value)
+C05330,403,4,1027.83,2,5,5,At Risk (high value)
+C03322,402,1,9.73,2,1,1,Lost / Hibernating
+C00812,402,1,11.23,2,1,1,Lost / Hibernating
+C05694,402,1,29.45,2,1,1,Lost / Hibernating
+C03528,402,2,115.5,2,3,2,Needs Attention
+C04786,402,2,911.48,2,5,5,At Risk (high value)
+C02100,402,3,329.03,2,5,4,At Risk (high value)
+C05387,402,4,940.34,2,5,5,At Risk (high value)
+C05999,401,1,15.91,2,1,1,Lost / Hibernating
+C02729,401,1,53.74,2,1,1,Lost / Hibernating
+C04855,401,1,85.44,2,2,2,Lost / Hibernating
+C01588,401,1,90.06,2,2,2,Lost / Hibernating
+C03383,401,2,222.21,2,4,3,At Risk (high value)
+C02669,401,3,286.39,2,5,4,At Risk (high value)
+C02770,400,2,1118.83,2,5,5,At Risk (high value)
+C03389,400,3,285.91,2,5,4,At Risk (high value)
+C01626,400,3,304.45,2,5,4,At Risk (high value)
+C02390,399,1,5.98,2,1,1,Lost / Hibernating
+C00697,399,1,19.8,2,1,1,Lost / Hibernating
+C04220,399,1,31.41,2,1,1,Lost / Hibernating
+C03675,399,1,33.1,2,1,1,Lost / Hibernating
+C04427,399,1,44.45,2,1,1,Lost / Hibernating
+C00601,399,1,45.32,2,1,1,Lost / Hibernating
+C03478,399,1,59.84,2,1,2,Lost / Hibernating
+C02253,399,1,69.54,2,2,2,Lost / Hibernating
+C01427,399,1,71.11,2,2,2,Lost / Hibernating
+C03806,399,1,95.06,2,2,2,Lost / Hibernating
+C01703,399,1,125.1,2,2,2,Lost / Hibernating
+C04803,399,1,146.02,2,2,3,Lost / Hibernating
+C00281,399,1,179.76,2,2,3,Lost / Hibernating
+C03574,399,1,191.35,2,2,3,Lost / Hibernating
+C03647,399,1,203.06,2,2,3,Lost / Hibernating
+C03920,399,2,50.86,2,3,1,Needs Attention
+C02564,399,2,186.89,2,4,3,At Risk (high value)
+C02027,399,2,384.15,2,4,4,At Risk (high value)
+C00820,399,2,385.25,2,4,4,At Risk (high value)
+C05688,398,1,154.85,2,2,3,Lost / Hibernating
+C03709,398,1,217.66,2,2,3,Lost / Hibernating
+C04928,398,2,54.16,2,3,1,Needs Attention
+C03876,398,2,181.62,2,4,3,At Risk (high value)
+C03967,398,2,580.38,2,4,5,At Risk (high value)
+C00099,398,3,142.32,2,5,3,At Risk (high value)
+C01812,398,3,910.06,2,5,5,At Risk (high value)
+C03072,397,1,156.29,2,2,3,Lost / Hibernating
+C05834,397,1,165.4,2,2,3,Lost / Hibernating
+C01005,397,1,300.22,2,3,4,Needs Attention
+C03816,397,2,85.12,2,3,2,Needs Attention
+C03159,397,2,308.88,2,4,4,At Risk (high value)
+C02224,397,3,300.66,2,5,4,At Risk (high value)
+C03255,396,1,38.95,2,1,1,Lost / Hibernating
+C04594,396,1,112.28,2,2,2,Lost / Hibernating
+C03075,396,1,188.98,2,2,3,Lost / Hibernating
+C01465,396,1,440.88,2,3,4,Needs Attention
+C01493,396,2,326.34,2,4,4,At Risk (high value)
+C04081,396,2,912.37,2,5,5,At Risk (high value)
+C03688,396,3,44.81,2,5,1,At Risk (high value)
+C04076,396,3,157.47,2,5,3,At Risk (high value)
+C01825,396,3,161.31,2,5,3,At Risk (high value)
+C02194,395,1,112.88,2,2,2,Lost / Hibernating
+C04309,395,1,121.29,2,2,2,Lost / Hibernating
+C00998,395,1,826.92,2,3,5,Needs Attention
+C00186,395,2,138.08,2,3,3,Needs Attention
+C01007,395,3,282.37,2,5,4,At Risk (high value)
+C05150,395,4,499.0,2,5,5,At Risk (high value)
+C00565,395,4,830.52,2,5,5,At Risk (high value)
+C01524,394,1,143.62,2,2,3,Lost / Hibernating
+C03046,394,1,443.84,2,3,4,Needs Attention
+C01147,394,2,53.26,2,3,1,Needs Attention
+C00561,394,2,747.95,2,4,5,At Risk (high value)
+C02648,394,4,808.13,2,5,5,At Risk (high value)
+C03742,393,1,16.04,2,1,1,Lost / Hibernating
+C02486,393,1,20.82,2,1,1,Lost / Hibernating
+C02949,393,1,96.36,2,2,2,Lost / Hibernating
+C01637,393,1,144.49,2,2,3,Lost / Hibernating
+C02508,393,1,342.45,2,3,4,Needs Attention
+C01260,393,2,74.98,2,3,2,Needs Attention
+C05356,393,2,120.37,2,3,2,Needs Attention
+C02129,393,3,972.43,2,5,5,At Risk (high value)
+C05798,393,4,1081.04,2,5,5,At Risk (high value)
+C05123,392,1,9.4,2,1,1,Lost / Hibernating
+C05040,392,1,22.26,2,1,1,Lost / Hibernating
+C00375,392,1,22.32,2,1,1,Lost / Hibernating
+C05945,392,1,58.7,2,1,2,Lost / Hibernating
+C01646,392,2,283.35,2,4,4,At Risk (high value)
+C03672,392,3,352.71,2,5,4,At Risk (high value)
+C05479,391,1,7.88,2,1,1,Lost / Hibernating
+C00955,391,1,16.19,2,1,1,Lost / Hibernating
+C04709,391,1,69.07,2,2,2,Lost / Hibernating
+C02957,391,1,93.4,2,2,2,Lost / Hibernating
+C02517,391,1,179.49,2,2,3,Lost / Hibernating
+C04255,391,1,430.45,2,3,4,Needs Attention
+C01931,391,1,693.82,2,3,5,Needs Attention
+C03250,391,2,96.34,2,3,2,Needs Attention
+C02901,391,3,264.08,2,5,4,At Risk (high value)
+C03578,391,3,564.59,2,5,5,At Risk (high value)
+C02863,390,1,85.53,2,2,2,Lost / Hibernating
+C00662,390,1,199.01,2,2,3,Lost / Hibernating
+C01432,390,4,395.28,2,5,4,At Risk (high value)
+C00603,390,5,613.02,2,5,5,At Risk (high value)
+C05477,389,1,118.82,2,2,2,Lost / Hibernating
+C04669,389,1,168.88,2,2,3,Lost / Hibernating
+C05982,389,2,153.0,2,4,3,At Risk (high value)
+C01792,389,2,594.58,2,4,5,At Risk (high value)
+C04832,389,3,734.97,2,5,5,At Risk (high value)
+C03397,388,1,56.78,2,1,2,Lost / Hibernating
+C04704,388,1,67.32,2,2,2,Lost / Hibernating
+C02103,388,1,90.06,2,2,2,Lost / Hibernating
+C05204,388,2,106.01,2,3,2,Needs Attention
+C05992,388,2,371.13,2,4,4,At Risk (high value)
+C01686,388,3,240.17,2,5,3,At Risk (high value)
+C02927,387,1,51.77,2,1,1,Lost / Hibernating
+C04463,387,1,139.95,2,2,3,Lost / Hibernating
+C00909,387,2,140.55,2,3,3,Needs Attention
+C05050,387,2,178.78,2,4,3,At Risk (high value)
+C04675,387,2,209.96,2,4,3,At Risk (high value)
+C02406,387,2,282.23,2,4,4,At Risk (high value)
+C00058,387,2,355.17,2,4,4,At Risk (high value)
+C02749,387,3,500.45,2,5,5,At Risk (high value)
+C04632,387,3,628.37,2,5,5,At Risk (high value)
+C04284,386,1,58.9,2,1,2,Lost / Hibernating
+C02077,386,1,403.97,2,3,4,Needs Attention
+C03513,386,1,706.96,2,3,5,Needs Attention
+C05332,386,2,160.67,2,4,3,At Risk (high value)
+C00042,386,2,214.83,2,4,3,At Risk (high value)
+C00641,386,2,243.91,2,4,4,At Risk (high value)
+C05051,386,2,274.92,2,4,4,At Risk (high value)
+C00609,386,3,689.16,2,5,5,At Risk (high value)
+C04917,386,3,842.7,2,5,5,At Risk (high value)
+C04877,385,1,29.36,2,1,1,Lost / Hibernating
+C05194,385,1,30.99,2,1,1,Lost / Hibernating
+C01135,385,1,162.11,2,2,3,Lost / Hibernating
+C05888,385,1,165.99,2,2,3,Lost / Hibernating
+C05696,385,1,364.15,2,3,4,Needs Attention
+C03071,385,2,69.92,2,3,2,Needs Attention
+C00129,385,2,91.95,2,3,2,Needs Attention
+C04152,385,2,236.22,2,4,3,At Risk (high value)
+C04591,385,3,151.03,2,5,3,At Risk (high value)
+C05413,385,3,324.1,2,5,4,At Risk (high value)
+C00024,384,1,147.43,2,2,3,Lost / Hibernating
+C04173,384,1,185.18,2,2,3,Lost / Hibernating
+C02455,384,1,402.55,2,3,4,Needs Attention
+C05237,384,2,35.98,2,3,1,Needs Attention
+C00894,384,2,69.49,2,3,2,Needs Attention
+C03872,384,2,223.91,2,4,3,At Risk (high value)
+C03064,384,2,339.01,2,4,4,At Risk (high value)
+C05661,384,2,523.64,2,4,5,At Risk (high value)
+C04958,384,3,427.68,2,5,4,At Risk (high value)
+C00496,383,1,21.83,2,1,1,Lost / Hibernating
+C04975,383,1,86.8,2,2,2,Lost / Hibernating
+C00738,383,1,126.4,2,2,2,Lost / Hibernating
+C04804,383,1,299.03,2,3,4,Needs Attention
+C01265,383,2,111.95,2,3,2,Needs Attention
+C02188,383,2,251.05,2,4,4,At Risk (high value)
+C05546,383,3,325.38,2,5,4,At Risk (high value)
+C01213,382,1,310.38,2,3,4,Needs Attention
+C00217,382,2,363.99,2,4,4,At Risk (high value)
+C00479,382,3,379.41,2,5,4,At Risk (high value)
+C02254,382,3,1412.53,2,5,5,At Risk (high value)
+C03416,382,4,290.26,2,5,4,At Risk (high value)
+C02994,382,5,1819.05,2,5,5,At Risk (high value)
+C05879,381,1,30.06,2,1,1,Lost / Hibernating
+C00642,381,1,32.82,2,1,1,Lost / Hibernating
+C05806,381,1,70.68,2,2,2,Lost / Hibernating
+C02189,381,1,118.69,2,2,2,Lost / Hibernating
+C04590,381,1,244.76,2,3,4,Needs Attention
+C04054,381,2,562.59,2,4,5,At Risk (high value)
+C01831,381,2,615.05,2,4,5,At Risk (high value)
+C05392,380,1,9.27,2,1,1,Lost / Hibernating
+C02850,380,1,27.05,2,1,1,Lost / Hibernating
+C02832,380,1,88.58,2,2,2,Lost / Hibernating
+C05390,380,1,152.11,2,2,3,Lost / Hibernating
+C05832,380,1,237.8,2,2,3,Lost / Hibernating
+C02084,380,3,136.6,2,5,3,At Risk (high value)
+C01072,379,1,104.3,2,2,2,Lost / Hibernating
+C05960,379,1,262.8,2,3,4,Needs Attention
+C05536,379,2,71.12,2,3,2,Needs Attention
+C01513,379,2,319.33,2,4,4,At Risk (high value)
+C01618,379,2,390.76,2,4,4,At Risk (high value)
+C04706,379,2,437.73,2,4,4,At Risk (high value)
+C02256,378,1,25.45,2,1,1,Lost / Hibernating
+C02042,378,1,27.25,2,1,1,Lost / Hibernating
+C01963,378,1,119.42,2,2,2,Lost / Hibernating
+C05698,378,1,372.11,2,3,4,Needs Attention
+C03379,378,1,482.28,2,3,5,Needs Attention
+C03801,378,2,253.84,2,4,4,At Risk (high value)
+C00123,378,5,544.59,2,5,5,At Risk (high value)
+C02615,377,1,124.86,2,2,2,Lost / Hibernating
+C00232,377,1,178.23,2,2,3,Lost / Hibernating
+C05706,377,1,187.24,2,2,3,Lost / Hibernating
+C02639,377,1,242.47,2,3,3,Needs Attention
+C00851,377,1,412.45,2,3,4,Needs Attention
+C02899,377,2,141.28,2,3,3,Needs Attention
+C03733,377,2,259.19,2,4,4,At Risk (high value)
+C04865,377,3,1121.88,2,5,5,At Risk (high value)
+C04141,376,1,16.04,2,1,1,Lost / Hibernating
+C00089,376,1,55.24,2,1,1,Lost / Hibernating
+C03749,376,1,195.28,2,2,3,Lost / Hibernating
+C03947,376,1,576.98,2,3,5,Needs Attention
+C02085,376,2,31.94,2,3,1,Needs Attention
+C04228,376,2,109.75,2,3,2,Needs Attention
+C03066,376,2,212.47,2,4,3,At Risk (high value)
+C03563,376,2,225.26,2,4,3,At Risk (high value)
+C05364,376,2,345.5,2,4,4,At Risk (high value)
+C01941,376,2,506.78,2,4,5,At Risk (high value)
+C03631,376,2,982.52,2,5,5,At Risk (high value)
+C01462,376,3,136.73,2,5,3,At Risk (high value)
+C04301,376,3,355.02,2,5,4,At Risk (high value)
+C02315,376,3,469.02,2,5,5,At Risk (high value)
+C03615,375,1,11.16,2,1,1,Lost / Hibernating
+C04157,375,1,59.41,2,1,2,Lost / Hibernating
+C02611,375,1,61.25,2,1,2,Lost / Hibernating
+C01006,375,1,123.42,2,2,2,Lost / Hibernating
+C05535,375,1,144.17,2,2,3,Lost / Hibernating
+C00344,375,1,144.5,2,2,3,Lost / Hibernating
+C05292,375,1,171.81,2,2,3,Lost / Hibernating
+C00924,375,1,283.59,2,3,4,Needs Attention
+C02751,375,1,517.21,2,3,5,Needs Attention
+C03834,375,1,602.79,2,3,5,Needs Attention
+C03474,375,2,109.18,2,3,2,Needs Attention
+C03012,375,2,290.85,2,4,4,At Risk (high value)
+C02950,375,2,629.75,2,4,5,At Risk (high value)
+C05852,375,3,176.91,2,5,3,At Risk (high value)
+C05838,375,5,404.38,2,5,4,At Risk (high value)
+C01730,374,1,149.21,2,2,3,Lost / Hibernating
+C01292,374,1,193.26,2,2,3,Lost / Hibernating
+C04812,374,2,96.48,2,3,2,Needs Attention
+C03320,374,2,274.62,2,4,4,At Risk (high value)
+C02989,374,2,299.24,2,4,4,At Risk (high value)
+C01837,374,2,338.23,2,4,4,At Risk (high value)
+C02173,374,3,158.04,2,5,3,At Risk (high value)
+C05206,374,3,1210.28,2,5,5,At Risk (high value)
+C04892,373,1,10.27,2,1,1,Lost / Hibernating
+C04068,373,1,31.43,2,1,1,Lost / Hibernating
+C05993,373,1,49.46,2,1,1,Lost / Hibernating
+C02413,373,1,73.2,2,2,2,Lost / Hibernating
+C01134,373,1,97.93,2,2,2,Lost / Hibernating
+C05756,373,1,162.11,2,2,3,Lost / Hibernating
+C04623,373,1,222.16,2,2,3,Lost / Hibernating
+C00927,373,2,347.61,2,4,4,At Risk (high value)
+C05952,373,2,630.59,2,4,5,At Risk (high value)
+C05610,373,3,377.28,2,5,4,At Risk (high value)
+C05169,373,3,509.31,2,5,5,At Risk (high value)
+C02278,373,3,669.63,2,5,5,At Risk (high value)
+C04382,372,1,15.87,2,1,1,Lost / Hibernating
+C03851,372,1,31.92,2,1,1,Lost / Hibernating
+C02596,372,1,32.68,2,1,1,Lost / Hibernating
+C04779,372,1,70.06,2,2,2,Lost / Hibernating
+C01170,372,1,82.32,2,2,2,Lost / Hibernating
+C03297,372,1,162.3,2,2,3,Lost / Hibernating
+C04985,372,1,273.43,2,3,4,Needs Attention
+C00710,372,2,31.38,2,3,1,Needs Attention
+C04402,372,2,100.73,2,3,2,Needs Attention
+C02338,372,2,308.78,2,4,4,At Risk (high value)
+C01349,372,3,144.73,2,5,3,At Risk (high value)
+C03025,372,3,510.53,2,5,5,At Risk (high value)
+C02627,371,1,25.52,2,1,1,Lost / Hibernating
+C05757,371,1,413.46,2,3,4,Needs Attention
+C02843,371,2,100.78,2,3,2,Needs Attention
+C02735,371,2,189.9,2,4,3,At Risk (high value)
+C04180,371,2,446.88,2,4,5,At Risk (high value)
+C03502,371,3,114.58,2,5,2,At Risk (high value)
+C03209,370,1,34.39,2,1,1,Lost / Hibernating
+C03769,370,1,94.72,2,2,2,Lost / Hibernating
+C03013,370,2,291.0,2,4,4,At Risk (high value)
+C02549,370,2,796.23,2,5,5,At Risk (high value)
+C02035,370,3,312.22,2,5,4,At Risk (high value)
+C05151,370,3,424.71,2,5,4,At Risk (high value)
+C00765,370,3,662.98,2,5,5,At Risk (high value)
+C03694,370,3,880.07,2,5,5,At Risk (high value)
+C05648,369,1,15.01,2,1,1,Lost / Hibernating
+C01422,369,1,31.95,2,1,1,Lost / Hibernating
+C00597,369,1,48.59,2,1,1,Lost / Hibernating
+C00184,369,1,58.17,2,1,2,Lost / Hibernating
+C00449,369,1,79.67,2,2,2,Lost / Hibernating
+C02367,369,1,87.4,2,2,2,Lost / Hibernating
+C03054,369,1,170.78,2,2,3,Lost / Hibernating
+C02372,369,1,259.76,2,3,4,Needs Attention
+C02180,369,2,132.31,2,3,3,Needs Attention
+C04770,369,2,133.67,2,3,3,Needs Attention
+C03946,369,2,188.07,2,4,3,At Risk (high value)
+C01722,369,2,254.19,2,4,4,At Risk (high value)
+C01033,369,2,403.89,2,4,4,At Risk (high value)
+C02868,369,3,155.58,2,5,3,At Risk (high value)
+C05917,368,1,58.72,2,1,2,Lost / Hibernating
+C05819,368,1,91.9,2,2,2,Lost / Hibernating
+C04922,368,1,184.06,2,2,3,Lost / Hibernating
+C04752,368,2,316.84,2,4,4,At Risk (high value)
+C04281,368,2,669.02,2,4,5,At Risk (high value)
+C03461,368,3,676.1,2,5,5,At Risk (high value)
+C01144,368,4,708.0,2,5,5,At Risk (high value)
+C01261,368,5,365.79,2,5,4,At Risk (high value)
+C00444,367,1,81.41,2,2,2,Lost / Hibernating
+C05918,367,1,149.43,2,2,3,Lost / Hibernating
+C02808,367,1,289.39,2,3,4,Needs Attention
+C04738,367,2,76.07,2,3,2,Needs Attention
+C03467,367,2,83.27,2,3,2,Needs Attention
+C01077,367,2,108.19,2,3,2,Needs Attention
+C00660,367,2,264.82,2,4,4,At Risk (high value)
+C03445,367,3,84.38,2,5,2,At Risk (high value)
+C04930,367,3,306.8,2,5,4,At Risk (high value)
+C00656,367,3,371.25,2,5,4,At Risk (high value)
+C00587,366,1,28.56,2,1,1,Lost / Hibernating
+C05827,366,1,32.82,2,1,1,Lost / Hibernating
+C03179,366,2,103.78,2,3,2,Needs Attention
+C00457,366,2,128.95,2,3,2,Needs Attention
+C00263,366,2,361.8,2,4,4,At Risk (high value)
+C03169,366,4,869.43,2,5,5,At Risk (high value)
+C04035,366,4,2207.58,2,5,5,At Risk (high value)
+C00777,365,1,12.79,2,1,1,Lost / Hibernating
+C02202,365,1,82.32,2,2,2,Lost / Hibernating
+C00370,365,1,163.25,2,2,3,Lost / Hibernating
+C00154,365,2,142.38,2,3,3,Needs Attention
+C04249,365,2,201.04,2,4,3,At Risk (high value)
+C02418,365,2,205.67,2,4,3,At Risk (high value)
+C00062,365,3,120.87,2,5,2,At Risk (high value)
+C01829,365,3,431.89,2,5,4,At Risk (high value)
+C00373,365,4,859.91,2,5,5,At Risk (high value)
+C01010,364,1,5.99,2,1,1,Lost / Hibernating
+C00972,364,1,15.88,2,1,1,Lost / Hibernating
+C05069,364,2,66.57,2,3,2,Needs Attention
+C01318,364,2,113.59,2,3,2,Needs Attention
+C00874,364,2,1687.43,2,5,5,At Risk (high value)
+C00648,364,3,538.57,2,5,5,At Risk (high value)
+C03600,363,1,15.97,2,1,1,Lost / Hibernating
+C00780,363,1,43.4,2,1,1,Lost / Hibernating
+C00902,363,1,48.53,2,1,1,Lost / Hibernating
+C04482,363,1,65.5,2,2,2,Lost / Hibernating
+C05218,363,1,95.5,2,2,2,Lost / Hibernating
+C04030,363,1,172.58,2,2,3,Lost / Hibernating
+C02038,363,2,54.8,2,3,1,Needs Attention
+C00952,363,2,308.85,2,4,4,At Risk (high value)
+C02527,363,2,835.83,2,5,5,At Risk (high value)
+C00747,363,3,621.34,2,5,5,At Risk (high value)
+C04452,363,3,1156.3,2,5,5,At Risk (high value)
+C02033,362,1,38.82,2,1,1,Lost / Hibernating
+C04677,362,1,222.9,2,2,3,Lost / Hibernating
+C01363,362,3,305.72,2,5,4,At Risk (high value)
+C04006,361,1,15.73,2,1,1,Lost / Hibernating
+C04536,361,1,47.82,2,1,1,Lost / Hibernating
+C02560,361,1,90.18,2,2,2,Lost / Hibernating
+C05340,361,2,68.49,2,3,2,Needs Attention
+C02600,361,2,107.32,2,3,2,Needs Attention
+C00390,361,2,178.36,2,4,3,At Risk (high value)
+C03800,361,2,550.59,2,4,5,At Risk (high value)
+C00179,361,3,115.12,2,5,2,At Risk (high value)
+C01425,361,3,324.72,2,5,4,At Risk (high value)
+C03199,361,3,392.66,2,5,4,At Risk (high value)
+C04944,360,1,15.08,2,1,1,Lost / Hibernating
+C01281,360,1,437.82,2,3,4,Needs Attention
+C04188,360,2,96.45,2,3,2,Needs Attention
+C01063,360,4,596.97,2,5,5,At Risk (high value)
+C00191,359,1,35.98,2,1,1,Lost / Hibernating
+C00498,359,2,188.24,2,4,3,At Risk (high value)
+C01378,359,2,259.37,2,4,4,At Risk (high value)
+C02458,359,2,351.37,2,4,4,At Risk (high value)
+C00588,359,4,421.28,2,5,4,At Risk (high value)
+C02790,359,4,1544.96,2,5,5,At Risk (high value)
+C03403,358,2,359.34,2,4,4,At Risk (high value)
+C05778,358,2,434.61,2,4,4,At Risk (high value)
+C00190,357,1,79.9,2,2,2,Lost / Hibernating
+C04206,357,2,60.37,2,3,2,Needs Attention
+C02917,357,4,322.97,2,5,4,At Risk (high value)
+C00361,356,1,110.35,2,2,2,Lost / Hibernating
+C03042,356,3,110.14,2,5,2,At Risk (high value)
+C04405,355,1,48.1,2,1,1,Lost / Hibernating
+C04232,355,1,75.87,2,2,2,Lost / Hibernating
+C02577,355,1,128.32,2,2,2,Lost / Hibernating
+C01473,355,2,222.46,2,4,3,At Risk (high value)
+C04265,355,4,157.16,2,5,3,At Risk (high value)
+C00502,354,1,20.11,2,1,1,Lost / Hibernating
+C01725,354,1,29.13,2,1,1,Lost / Hibernating
+C02048,354,2,313.79,2,4,4,At Risk (high value)
+C03354,354,2,446.33,2,4,5,At Risk (high value)
+C00834,354,3,116.38,2,5,2,At Risk (high value)
+C00145,354,4,1148.19,2,5,5,At Risk (high value)
+C00017,353,1,12.25,2,1,1,Lost / Hibernating
+C02311,353,1,97.75,2,2,2,Lost / Hibernating
+C04798,353,1,134.95,2,2,3,Lost / Hibernating
+C03545,353,2,549.34,2,4,5,At Risk (high value)
+C05495,353,2,551.93,2,4,5,At Risk (high value)
+C02916,352,1,21.87,2,1,1,Lost / Hibernating
+C00072,352,2,673.66,2,4,5,At Risk (high value)
+C05783,352,4,635.04,2,5,5,At Risk (high value)
+C05530,351,1,99.94,2,2,2,Lost / Hibernating
+C04553,351,1,797.85,2,3,5,Needs Attention
+C05068,350,1,37.2,2,1,1,Lost / Hibernating
+C03184,350,1,57.92,2,1,2,Lost / Hibernating
+C00045,350,2,75.82,2,3,2,Needs Attention
+C05395,349,1,69.74,2,2,2,Lost / Hibernating
+C01653,349,1,85.37,2,2,2,Lost / Hibernating
+C01869,349,1,724.91,2,3,5,Needs Attention
+C00209,349,2,143.91,2,4,3,At Risk (high value)
+C01178,349,2,237.43,2,4,3,At Risk (high value)
+C04440,348,1,8.84,2,1,1,Lost / Hibernating
+C01991,348,1,34.86,2,1,1,Lost / Hibernating
+C01396,348,1,50.34,2,1,1,Lost / Hibernating
+C01744,348,1,78.77,2,2,2,Lost / Hibernating
+C05906,348,1,104.0,2,2,2,Lost / Hibernating
+C04762,348,1,237.15,2,2,3,Lost / Hibernating
+C04748,348,2,306.73,2,4,4,At Risk (high value)
+C05095,348,2,478.85,2,4,5,At Risk (high value)
+C05371,347,1,32.1,2,1,1,Lost / Hibernating
+C00822,347,1,34.29,2,1,1,Lost / Hibernating
+C01191,347,1,180.5,2,2,3,Lost / Hibernating
+C04413,347,1,377.44,2,3,4,Needs Attention
+C04118,347,2,440.42,2,4,4,At Risk (high value)
+C03559,347,3,484.73,2,5,5,At Risk (high value)
+C03238,347,4,378.81,2,5,4,At Risk (high value)
+C04171,346,1,11.8,2,1,1,Lost / Hibernating
+C04793,346,1,21.1,2,1,1,Lost / Hibernating
+C05822,346,1,42.69,2,1,1,Lost / Hibernating
+C01381,346,1,67.32,2,2,2,Lost / Hibernating
+C02339,346,1,71.73,2,2,2,Lost / Hibernating
+C00992,346,2,151.39,2,4,3,At Risk (high value)
+C02677,346,2,151.59,2,4,3,At Risk (high value)
+C03381,346,2,230.47,2,4,3,At Risk (high value)
+C03051,346,2,240.33,2,4,3,At Risk (high value)
+C05276,346,2,339.27,2,4,4,At Risk (high value)
+C00023,346,3,411.81,2,5,4,At Risk (high value)
+C01819,346,3,528.34,2,5,5,At Risk (high value)
+C05588,346,4,1102.59,2,5,5,At Risk (high value)
+C02998,345,1,24.17,2,1,1,Lost / Hibernating
+C03438,345,1,50.0,2,1,1,Lost / Hibernating
+C03860,345,1,59.3,2,1,2,Lost / Hibernating
+C00257,345,1,73.01,2,2,2,Lost / Hibernating
+C03977,345,1,131.42,2,2,3,Lost / Hibernating
+C02500,345,3,526.0,2,5,5,At Risk (high value)
+C04384,345,3,730.37,2,5,5,At Risk (high value)
+C00643,344,1,156.82,2,2,3,Lost / Hibernating
+C05865,344,1,789.93,2,3,5,Needs Attention
+C01809,344,3,182.91,2,5,3,At Risk (high value)
+C01155,344,3,309.09,2,5,4,At Risk (high value)
+C05021,343,1,37.36,2,1,1,Lost / Hibernating
+C04630,343,1,43.4,2,1,1,Lost / Hibernating
+C03406,343,1,93.44,2,2,2,Lost / Hibernating
+C02276,343,2,586.62,2,4,5,At Risk (high value)
+C00557,342,1,178.35,2,2,3,Lost / Hibernating
+C05144,342,1,372.38,2,3,4,Needs Attention
+C04365,342,2,79.75,2,3,2,Needs Attention
+C03494,342,2,82.94,2,3,2,Needs Attention
+C05045,342,2,561.19,2,4,5,At Risk (high value)
+C03527,341,1,100.36,2,2,2,Lost / Hibernating
+C05882,341,1,144.17,2,2,3,Lost / Hibernating
+C01205,341,1,367.28,2,3,4,Needs Attention
+C00452,341,2,1663.03,2,5,5,At Risk (high value)
+C04666,341,3,530.87,2,5,5,At Risk (high value)
+C03317,341,3,744.93,2,5,5,At Risk (high value)
+C05815,340,1,83.51,2,2,2,Lost / Hibernating
+C03767,340,2,119.83,2,3,2,Needs Attention
+C03781,340,2,134.25,2,3,3,Needs Attention
+C04933,340,2,295.12,2,4,4,At Risk (high value)
+C00997,340,3,728.93,2,5,5,At Risk (high value)
+C02921,340,3,736.27,2,5,5,At Risk (high value)
+C05963,339,1,74.09,2,2,2,Lost / Hibernating
+C05261,339,2,67.42,2,3,2,Needs Attention
+C02642,339,2,109.3,2,3,2,Needs Attention
+C04880,339,2,130.62,2,3,3,Needs Attention
+C00791,339,2,400.63,2,4,4,At Risk (high value)
+C01519,339,2,794.6,2,5,5,At Risk (high value)
+C00226,339,5,2270.3,2,5,5,At Risk (high value)
+C01775,338,1,135.02,2,2,3,Lost / Hibernating
+C02346,338,1,468.26,2,3,5,Needs Attention
+C04227,337,1,6.3,2,1,1,Lost / Hibernating
+C01319,337,1,357.82,2,3,4,Needs Attention
+C00983,337,2,203.71,2,4,3,At Risk (high value)
+C03783,337,2,306.04,2,4,4,At Risk (high value)
+C02023,337,2,575.29,2,4,5,At Risk (high value)
+C03550,337,2,807.73,2,5,5,At Risk (high value)
+C05319,336,1,20.07,2,1,1,Lost / Hibernating
+C01221,336,1,69.35,2,2,2,Lost / Hibernating
+C00672,336,1,85.36,2,2,2,Lost / Hibernating
+C02373,336,2,105.04,2,3,2,Needs Attention
+C04182,336,2,696.79,2,4,5,At Risk (high value)
+C04137,336,2,921.29,2,5,5,At Risk (high value)
+C03228,335,1,10.21,2,1,1,Lost / Hibernating
+C02481,335,1,92.1,2,2,2,Lost / Hibernating
+C01672,335,2,97.2,2,3,2,Needs Attention
+C03661,334,1,61.82,2,1,2,Lost / Hibernating
+C03859,334,1,234.13,2,2,3,Lost / Hibernating
+C05938,334,2,531.94,2,4,5,At Risk (high value)
+C00082,334,3,1194.22,2,5,5,At Risk (high value)
+C02095,334,4,356.08,2,5,4,At Risk (high value)
+C05930,333,1,20.88,2,1,1,Lost / Hibernating
+C00458,333,1,55.98,2,1,1,Lost / Hibernating
+C01168,333,1,155.19,2,2,3,Lost / Hibernating
+C04436,333,2,220.01,2,4,3,At Risk (high value)
+C00461,333,2,230.55,2,4,3,At Risk (high value)
+C03364,333,3,313.37,2,5,4,At Risk (high value)
+C05625,333,3,811.2,2,5,5,At Risk (high value)
+C04837,332,1,67.7,2,2,2,Lost / Hibernating
+C01262,332,1,69.66,2,2,2,Lost / Hibernating
+C04949,332,1,74.75,2,2,2,Lost / Hibernating
+C01951,332,3,157.05,2,5,3,At Risk (high value)
+C01640,331,1,27.51,2,1,1,Lost / Hibernating
+C03526,331,1,882.16,2,3,5,Needs Attention
+C00305,331,5,1098.67,2,5,5,At Risk (high value)
+C01177,330,1,29.36,2,1,1,Lost / Hibernating
+C03099,330,1,41.48,2,1,1,Lost / Hibernating
+C02568,330,1,98.9,2,2,2,Lost / Hibernating
+C05105,330,1,278.43,2,3,4,Needs Attention
+C01936,330,5,1076.01,2,5,5,At Risk (high value)
+C01264,329,1,36.2,2,1,1,Lost / Hibernating
+C03751,329,1,58.84,2,1,2,Lost / Hibernating
+C02954,329,2,205.03,2,4,3,At Risk (high value)
+C05863,328,1,15.99,2,1,1,Lost / Hibernating
+C01724,328,1,28.61,2,1,1,Lost / Hibernating
+C00110,328,1,44.3,2,1,1,Lost / Hibernating
+C04730,328,1,105.86,2,2,2,Lost / Hibernating
+C02772,328,1,150.5,2,2,3,Lost / Hibernating
+C03181,328,1,400.81,2,3,4,Needs Attention
+C05923,328,2,63.94,2,3,2,Needs Attention
+C00040,328,2,108.77,2,3,2,Needs Attention
+C02383,328,2,134.7,2,3,3,Needs Attention
+C04088,328,2,288.85,2,4,4,At Risk (high value)
+C05081,328,2,619.84,2,4,5,At Risk (high value)
+C01930,328,3,228.2,2,5,3,At Risk (high value)
+C04527,328,3,401.5,2,5,4,At Risk (high value)
+C01340,327,1,34.73,2,1,1,Lost / Hibernating
+C05850,327,1,92.78,2,2,2,Lost / Hibernating
+C02259,327,1,463.69,2,3,5,Needs Attention
+C00166,327,2,281.4,2,4,4,At Risk (high value)
+C03922,327,2,431.83,2,4,4,At Risk (high value)
+C04579,326,1,15.68,2,1,1,Lost / Hibernating
+C03419,326,1,17.99,2,1,1,Lost / Hibernating
+C01388,326,1,56.44,2,1,2,Lost / Hibernating
+C00869,326,1,74.19,2,2,2,Lost / Hibernating
+C03080,326,1,456.33,2,3,5,Needs Attention
+C02175,326,2,93.91,2,3,2,Needs Attention
+C03365,326,2,132.27,2,3,3,Needs Attention
+C00699,326,2,149.56,2,4,3,At Risk (high value)
+C04121,326,2,309.85,2,4,4,At Risk (high value)
+C01600,325,1,103.1,2,2,2,Lost / Hibernating
+C05142,325,1,195.28,2,2,3,Lost / Hibernating
+C05767,325,1,487.83,2,3,5,Needs Attention
+C03863,325,2,227.68,2,4,3,At Risk (high value)
+C04853,325,2,255.15,2,4,4,At Risk (high value)
+C04449,325,3,375.82,2,5,4,At Risk (high value)
+C00256,324,1,116.72,2,2,2,Lost / Hibernating
+C05940,324,1,144.8,2,2,3,Lost / Hibernating
+C04431,324,1,335.03,2,3,4,Needs Attention
+C01418,324,2,228.81,2,4,3,At Risk (high value)
+C04517,324,2,512.85,2,4,5,At Risk (high value)
+C01250,323,1,47.77,2,1,1,Lost / Hibernating
+C04556,323,1,48.22,2,1,1,Lost / Hibernating
+C04907,323,1,53.95,2,1,1,Lost / Hibernating
+C04061,323,2,139.86,2,3,3,Needs Attention
+C01021,323,2,198.49,2,4,3,At Risk (high value)
+C04080,323,2,246.75,2,4,4,At Risk (high value)
+C00225,323,2,404.38,2,4,4,At Risk (high value)
+C00227,323,4,873.99,2,5,5,At Risk (high value)
+C04347,322,1,15.99,2,1,1,Lost / Hibernating
+C00730,322,1,26.24,2,1,1,Lost / Hibernating
+C04816,322,1,49.15,2,1,1,Lost / Hibernating
+C04603,322,1,138.39,2,2,3,Lost / Hibernating
+C04994,322,2,49.86,2,3,1,Needs Attention
+C00260,322,2,60.41,2,3,2,Needs Attention
+C02678,322,2,74.97,2,3,2,Needs Attention
+C03211,322,2,560.54,2,4,5,At Risk (high value)
+C04665,322,3,216.43,2,5,3,At Risk (high value)
+C03333,321,1,59.8,2,1,2,Lost / Hibernating
+C03695,321,2,330.95,2,4,4,At Risk (high value)
+C04051,321,4,711.22,2,5,5,At Risk (high value)
+C03923,320,1,31.47,2,1,1,Lost / Hibernating
+C04342,320,1,73.01,2,2,2,Lost / Hibernating
+C03368,320,1,259.76,2,3,4,Needs Attention
+C02132,320,2,396.59,2,4,4,At Risk (high value)
+C05130,320,3,387.5,2,5,4,At Risk (high value)
+C01253,320,3,978.55,2,5,5,At Risk (high value)
+C03919,319,1,15.23,2,1,1,Lost / Hibernating
+C00726,319,2,87.94,2,3,2,Needs Attention
+C04800,319,2,94.38,2,3,2,Needs Attention
+C00515,319,2,455.3,2,4,5,At Risk (high value)
+C04105,319,3,1579.73,2,5,5,At Risk (high value)
+C01543,318,1,179.55,2,2,3,Lost / Hibernating
+C00106,318,1,184.8,2,2,3,Lost / Hibernating
+C02365,318,1,273.51,2,3,4,Needs Attention
+C01304,318,2,199.7,2,4,3,At Risk (high value)
+C04338,318,2,682.85,2,4,5,At Risk (high value)
+C04344,318,2,917.75,2,5,5,At Risk (high value)
+C01879,318,4,336.55,2,5,4,At Risk (high value)
+C01652,317,1,6.66,2,1,1,Lost / Hibernating
+C04212,317,1,9.4,2,1,1,Lost / Hibernating
+C02382,317,1,44.3,2,1,1,Lost / Hibernating
+C03182,317,1,48.22,2,1,1,Lost / Hibernating
+C05939,317,1,112.96,2,2,2,Lost / Hibernating
+C01932,317,1,235.07,2,2,3,Lost / Hibernating
+C01518,317,1,398.41,2,3,4,Needs Attention
+C04484,317,1,997.67,2,3,5,Needs Attention
+C03989,317,2,85.39,2,3,2,Needs Attention
+C02541,317,2,313.07,2,4,4,At Risk (high value)
+C00267,317,2,429.44,2,4,4,At Risk (high value)
+C04407,317,3,438.02,2,5,4,At Risk (high value)
+C00394,316,1,18.59,2,1,1,Lost / Hibernating
+C02625,316,1,117.98,2,2,2,Lost / Hibernating
+C02825,316,1,196.88,2,2,3,Lost / Hibernating
+C03655,316,2,163.56,2,4,3,At Risk (high value)
+C02626,316,5,535.19,2,5,5,At Risk (high value)
+C05711,315,1,20.06,2,1,1,Lost / Hibernating
+C00800,315,1,435.27,2,3,4,Needs Attention
+C05014,315,2,202.28,2,4,3,At Risk (high value)
+C04573,315,3,287.37,2,5,4,At Risk (high value)
+C02423,315,3,617.94,2,5,5,At Risk (high value)
+C05260,314,1,46.23,2,1,1,Lost / Hibernating
+C00168,314,1,63.29,2,2,2,Lost / Hibernating
+C01616,314,1,733.97,2,3,5,Needs Attention
+C05634,314,2,183.54,2,4,3,At Risk (high value)
+C05878,313,1,90.06,2,2,2,Lost / Hibernating
+C03028,313,2,319.16,2,4,4,At Risk (high value)
+C00236,313,2,440.88,2,4,4,At Risk (high value)
+C02034,312,1,16.19,2,1,1,Lost / Hibernating
+C01735,312,1,908.92,2,3,5,Needs Attention
+C00855,312,2,88.19,2,3,2,Needs Attention
+C05890,312,2,198.3,2,4,3,At Risk (high value)
+C02601,312,2,461.72,2,4,5,At Risk (high value)
+C00716,312,2,854.05,2,5,5,At Risk (high value)
+C02355,312,2,1005.73,2,5,5,At Risk (high value)
+C00712,311,1,74.62,2,2,2,Lost / Hibernating
+C00847,311,1,237.15,2,2,3,Lost / Hibernating
+C03777,311,2,259.64,2,4,4,At Risk (high value)
+C03147,311,2,764.69,2,4,5,At Risk (high value)
+C01797,311,3,445.98,2,5,5,At Risk (high value)
+C04567,310,1,18.86,2,1,1,Lost / Hibernating
+C02433,310,1,23.44,2,1,1,Lost / Hibernating
+C02081,310,1,53.04,2,1,1,Lost / Hibernating
+C00720,310,1,61.03,2,1,2,Lost / Hibernating
+C00109,310,1,195.19,2,2,3,Lost / Hibernating
+C00450,310,1,364.94,2,3,4,Needs Attention
+C02610,310,2,187.83,2,4,3,At Risk (high value)
+C03935,310,4,844.19,2,5,5,At Risk (high value)
+C02313,309,1,13.49,2,1,1,Lost / Hibernating
+C05555,309,1,123.25,2,2,2,Lost / Hibernating
+C05553,309,2,503.17,2,4,5,At Risk (high value)
+C00599,309,4,402.25,2,5,4,At Risk (high value)
+C05909,308,1,64.53,2,2,2,Lost / Hibernating
+C02543,308,1,181.99,2,2,3,Lost / Hibernating
+C01712,308,1,494.04,2,3,5,Needs Attention
+C01868,308,3,62.28,2,5,2,At Risk (high value)
+C04951,308,3,198.05,2,5,3,At Risk (high value)
+C05551,308,3,512.03,2,5,5,At Risk (high value)
+C03698,307,1,7.94,2,1,1,Lost / Hibernating
+C02562,307,2,578.65,2,4,5,At Risk (high value)
+C00688,307,3,419.07,2,5,4,At Risk (high value)
+C03712,307,3,592.67,2,5,5,At Risk (high value)
+C01068,306,1,447.28,2,3,5,Needs Attention
+C04250,306,2,144.08,2,4,3,At Risk (high value)
+C01852,306,2,358.13,2,4,4,At Risk (high value)
+C00504,306,2,362.73,2,4,4,At Risk (high value)
+C05278,306,3,146.85,2,5,3,At Risk (high value)
+C02015,306,3,785.3,2,5,5,At Risk (high value)
+C05630,305,1,103.97,2,2,2,Lost / Hibernating
+C00022,305,2,110.22,2,3,2,Needs Attention
+C05550,305,4,258.87,2,5,4,At Risk (high value)
+C01738,304,1,15.99,2,1,1,Lost / Hibernating
+C02380,304,1,59.13,2,1,2,Lost / Hibernating
+C00611,304,1,74.4,2,2,2,Lost / Hibernating
+C03669,304,2,81.83,2,3,2,Needs Attention
+C05141,304,3,128.35,2,5,2,At Risk (high value)
+C04014,304,3,874.77,2,5,5,At Risk (high value)
+C04687,303,1,306.8,2,3,4,Needs Attention
+C02925,303,2,122.04,2,3,2,Needs Attention
+C03293,303,3,592.67,2,5,5,At Risk (high value)
+C02013,302,1,10.03,2,1,1,Lost / Hibernating
+C01218,302,1,91.46,2,2,2,Lost / Hibernating
+C03571,302,1,473.17,2,3,5,Needs Attention
+C03327,302,2,28.0,2,3,1,Needs Attention
+C04376,302,2,236.31,2,4,3,At Risk (high value)
+C01760,302,2,732.04,2,4,5,At Risk (high value)
+C05889,302,2,1193.14,2,5,5,At Risk (high value)
+C03145,302,3,321.01,2,5,4,At Risk (high value)
+C01679,301,1,22.89,2,1,1,Lost / Hibernating
+C00261,301,1,59.77,2,1,2,Lost / Hibernating
+C00554,301,2,146.5,2,4,3,At Risk (high value)
+C03956,301,2,683.58,2,4,5,At Risk (high value)
+C01174,301,3,294.25,2,5,4,At Risk (high value)
+C04044,300,1,30.7,2,1,1,Lost / Hibernating
+C01459,300,1,46.6,2,1,1,Lost / Hibernating
+C04489,300,2,345.11,2,4,4,At Risk (high value)
+C02000,300,5,417.61,2,5,4,At Risk (high value)
+C00901,299,1,12.65,2,1,1,Lost / Hibernating
+C00182,299,1,34.92,2,1,1,Lost / Hibernating
+C01687,299,1,375.8,2,3,4,Needs Attention
+C04555,299,2,119.25,2,3,2,Needs Attention
+C04863,298,1,65.0,2,2,2,Lost / Hibernating
+C05308,298,2,543.63,2,4,5,At Risk (high value)
+C05210,298,3,181.38,2,5,3,At Risk (high value)
+C05772,298,3,702.22,2,5,5,At Risk (high value)
+C00723,297,1,27.62,2,1,1,Lost / Hibernating
+C01337,297,1,47.61,2,1,1,Lost / Hibernating
+C05310,297,1,117.08,2,2,2,Lost / Hibernating
+C00938,297,1,146.96,2,2,3,Lost / Hibernating
+C00464,297,1,149.23,2,2,3,Lost / Hibernating
+C01684,297,3,848.8,2,5,5,At Risk (high value)
+C02748,297,7,1511.94,2,5,5,At Risk (high value)
+C04467,296,1,6.64,2,1,1,Lost / Hibernating
+C00420,296,1,107.87,2,2,2,Lost / Hibernating
+C02713,296,2,83.18,2,3,2,Needs Attention
+C03973,296,2,133.53,2,3,3,Needs Attention
+C00111,296,2,155.46,2,4,3,At Risk (high value)
+C02192,296,2,396.96,2,4,4,At Risk (high value)
+C00676,295,1,117.89,2,2,2,Lost / Hibernating
+C00694,295,1,160.89,2,2,3,Lost / Hibernating
+C04408,295,1,657.33,2,3,5,Needs Attention
+C02866,295,3,204.34,2,5,3,At Risk (high value)
+C04858,294,1,24.65,2,1,1,Lost / Hibernating
+C02960,294,1,137.28,2,2,3,Lost / Hibernating
+C00311,294,1,983.21,2,3,5,Needs Attention
+C01366,294,2,55.43,2,3,1,Needs Attention
+C03562,294,3,231.11,2,5,3,At Risk (high value)
+C04968,294,3,696.11,2,5,5,At Risk (high value)
+C05022,294,4,733.82,2,5,5,At Risk (high value)
+C03298,293,1,6.66,2,1,1,Lost / Hibernating
+C03568,293,1,86.89,2,2,2,Lost / Hibernating
+C01053,293,1,126.55,2,2,2,Lost / Hibernating
+C03894,293,1,174.59,2,2,3,Lost / Hibernating
+C00076,293,2,153.62,2,4,3,At Risk (high value)
+C05895,293,2,228.15,2,4,3,At Risk (high value)
+C04359,293,2,338.97,2,4,4,At Risk (high value)
+C04387,293,4,142.36,2,5,3,At Risk (high value)
+C01541,292,1,101.58,2,2,2,Lost / Hibernating
+C00768,292,2,41.36,2,3,1,Needs Attention
+C05268,292,2,792.8,2,5,5,At Risk (high value)
+C04378,292,2,1226.23,2,5,5,At Risk (high value)
+C04069,291,1,48.22,2,1,1,Lost / Hibernating
+C05742,291,1,99.94,2,2,2,Lost / Hibernating
+C02706,291,1,187.64,2,2,3,Lost / Hibernating
+C04711,291,2,742.91,2,4,5,At Risk (high value)
+C04787,290,1,30.38,2,1,1,Lost / Hibernating
+C02987,290,1,54.11,2,1,1,Lost / Hibernating
+C01728,290,1,117.0,2,2,2,Lost / Hibernating
+C05493,290,1,155.19,2,2,3,Lost / Hibernating
+C01502,290,1,159.81,2,2,3,Lost / Hibernating
+C00918,290,1,187.64,2,2,3,Lost / Hibernating
+C05665,290,2,284.44,2,4,4,At Risk (high value)
+C00818,290,2,419.39,2,4,4,At Risk (high value)
+C03646,290,3,459.89,2,5,5,At Risk (high value)
+C04606,289,1,88.96,2,2,2,Lost / Hibernating
+C05132,289,1,121.71,2,2,2,Lost / Hibernating
+C00032,289,1,187.64,2,2,3,Lost / Hibernating
+C02320,289,2,825.76,2,5,5,At Risk (high value)
+C03486,288,1,23.6,2,1,1,Lost / Hibernating
+C05099,288,2,244.42,2,4,4,At Risk (high value)
+C04487,288,2,324.07,2,4,4,At Risk (high value)
+C03608,288,2,422.33,2,4,4,At Risk (high value)
+C03794,288,3,561.05,2,5,5,At Risk (high value)
+C02585,288,3,936.15,2,5,5,At Risk (high value)
+C03830,287,1,151.41,2,2,3,Lost / Hibernating
+C04316,287,1,306.31,2,3,4,Needs Attention
+C04995,287,2,274.27,2,4,4,At Risk (high value)
+C04310,287,2,765.68,2,4,5,At Risk (high value)
+C04158,286,1,19.06,2,1,1,Lost / Hibernating
+C04728,286,1,24.86,2,1,1,Lost / Hibernating
+C00270,286,1,45.78,2,1,1,Lost / Hibernating
+C01774,286,2,291.07,2,4,4,At Risk (high value)
+C01420,286,2,323.02,2,4,4,At Risk (high value)
+C02327,286,3,629.5,2,5,5,At Risk (high value)
+C00889,286,3,886.48,2,5,5,At Risk (high value)
+C01540,285,1,15.74,2,1,1,Lost / Hibernating
+C05777,285,1,318.41,2,3,4,Needs Attention
+C00859,285,1,447.12,2,3,5,Needs Attention
+C01111,285,2,255.61,2,4,4,At Risk (high value)
+C00441,285,2,270.7,2,4,4,At Risk (high value)
+C02340,285,3,455.17,2,5,5,At Risk (high value)
+C00617,284,1,14.94,2,1,1,Lost / Hibernating
+C01532,284,1,241.71,2,3,3,Needs Attention
+C02870,284,1,375.24,2,3,4,Needs Attention
+C01133,284,2,197.15,2,4,3,At Risk (high value)
+C03240,283,1,69.84,2,2,2,Lost / Hibernating
+C01184,283,1,241.69,2,3,3,Needs Attention
+C01633,283,1,662.5,2,3,5,Needs Attention
+C02233,283,2,231.58,2,4,3,At Risk (high value)
+C02929,283,4,218.0,2,5,3,At Risk (high value)
+C03263,283,4,372.15,2,5,4,At Risk (high value)
+C05595,282,1,38.95,2,1,1,Lost / Hibernating
+C02805,282,1,104.54,2,2,2,Lost / Hibernating
+C04846,282,1,168.25,2,2,3,Lost / Hibernating
+C03217,282,1,168.46,2,2,3,Lost / Hibernating
+C02733,282,2,227.39,2,4,3,At Risk (high value)
+C00298,282,2,228.81,2,4,3,At Risk (high value)
+C00388,281,1,195.28,2,2,3,Lost / Hibernating
+C02262,281,1,499.72,3,3,5,Loyal
+C00501,281,2,110.42,3,3,2,Loyal
+C01806,281,3,246.4,3,5,4,Loyal
+C02942,281,3,430.85,3,5,4,Loyal
+C00246,281,4,257.02,3,5,4,Loyal
+C01331,280,2,335.79,3,4,4,Loyal
+C01437,280,3,205.94,3,5,3,Loyal
+C03824,279,1,11.45,3,1,1,Needs Attention
+C01705,279,1,156.35,3,2,3,Needs Attention
+C02477,279,2,103.07,3,3,2,Loyal
+C00194,279,4,674.59,3,5,5,Loyal
+C04682,279,5,349.48,3,5,4,Loyal
+C01064,278,2,270.63,3,4,4,Loyal
+C04589,278,3,786.01,3,5,5,Loyal
+C02060,278,4,401.2,3,5,4,Loyal
+C04943,277,1,15.68,3,1,1,Needs Attention
+C03119,277,1,165.4,3,2,3,Needs Attention
+C05023,277,3,363.17,3,5,4,Loyal
+C04727,276,1,64.37,3,2,2,Needs Attention
+C03085,276,1,306.1,3,3,4,Loyal
+C03992,276,2,101.55,3,3,2,Loyal
+C02879,276,4,2107.52,3,5,5,Loyal
+C00180,275,1,21.83,3,1,1,Needs Attention
+C04608,275,1,69.74,3,2,2,Needs Attention
+C04302,275,1,148.51,3,2,3,Needs Attention
+C04720,275,2,111.64,3,3,2,Loyal
+C03100,275,3,1359.01,3,5,5,Loyal
+C02419,275,4,721.65,3,5,5,Loyal
+C03677,274,1,15.68,3,1,1,Needs Attention
+C02323,274,1,16.08,3,1,1,Needs Attention
+C04611,274,1,38.05,3,1,1,Needs Attention
+C00214,274,1,97.37,3,2,2,Needs Attention
+C04245,274,1,97.68,3,2,2,Needs Attention
+C00148,274,1,112.28,3,2,2,Needs Attention
+C04819,274,1,419.38,3,3,4,Loyal
+C00685,274,2,91.43,3,3,2,Loyal
+C04139,274,2,490.88,3,4,5,Loyal
+C01090,274,2,495.27,3,4,5,Loyal
+C05247,274,2,671.62,3,4,5,Loyal
+C01354,274,3,268.87,3,5,4,Loyal
+C01692,274,3,463.01,3,5,5,Loyal
+C00837,273,1,12.25,3,1,1,Needs Attention
+C04049,273,1,199.77,3,2,3,Needs Attention
+C02040,273,2,349.36,3,4,4,Loyal
+C04443,273,3,200.94,3,5,3,Loyal
+C01680,272,1,17.15,3,1,1,Needs Attention
+C04776,272,1,30.06,3,1,1,Needs Attention
+C04130,272,1,96.59,3,2,2,Needs Attention
+C03556,272,1,248.67,3,3,4,Loyal
+C03450,272,2,1054.78,3,5,5,Loyal
+C02999,272,3,581.09,3,5,5,Loyal
+C05475,271,2,61.49,3,3,2,Loyal
+C02014,271,2,95.45,3,3,2,Loyal
+C02655,271,2,108.69,3,3,2,Loyal
+C04963,271,2,259.8,3,4,4,Loyal
+C01190,271,2,320.38,3,4,4,Loyal
+C02149,271,2,645.37,3,4,5,Loyal
+C05510,271,3,243.73,3,5,4,Loyal
+C05172,271,5,566.96,3,5,5,Loyal
+C04780,270,1,59.41,3,1,2,Needs Attention
+C05691,270,1,59.71,3,1,2,Needs Attention
+C04501,270,1,82.32,3,2,2,Needs Attention
+C05700,270,1,139.57,3,2,3,Needs Attention
+C03463,270,2,523.2,3,4,5,Loyal
+C04620,270,3,985.45,3,5,5,Loyal
+C02300,270,4,274.14,3,5,4,Loyal
+C00440,269,1,128.03,3,2,2,Needs Attention
+C02222,269,2,131.31,3,3,3,Loyal
+C00268,269,2,399.78,3,4,4,Loyal
+C00937,269,2,473.86,3,4,5,Loyal
+C01862,269,3,721.73,3,5,5,Loyal
+C00842,268,1,308.51,3,3,4,Loyal
+C01148,268,1,360.2,3,3,4,Loyal
+C05969,268,2,91.11,3,3,2,Loyal
+C01490,268,2,122.63,3,3,2,Loyal
+C03510,268,3,435.55,3,5,4,Loyal
+C04059,267,1,165.4,3,2,3,Needs Attention
+C04753,267,3,312.1,3,5,4,Loyal
+C01896,267,3,451.81,3,5,5,Loyal
+C05592,267,3,777.28,3,5,5,Loyal
+C05568,266,1,32.82,3,1,1,Needs Attention
+C03603,266,1,42.69,3,1,1,Needs Attention
+C04430,266,1,371.1,3,3,4,Loyal
+C02250,266,1,598.06,3,3,5,Loyal
+C04136,266,2,105.41,3,3,2,Loyal
+C01561,266,3,128.99,3,5,2,Loyal
+C01726,265,1,36.38,3,1,1,Needs Attention
+C04021,265,1,78.65,3,2,2,Needs Attention
+C02488,265,1,108.73,3,2,2,Needs Attention
+C00553,265,1,183.78,3,2,3,Needs Attention
+C01486,265,1,261.63,3,3,4,Loyal
+C03683,265,1,1128.78,3,3,5,Loyal
+C03710,265,3,752.52,3,5,5,Loyal
+C00455,264,1,133.0,3,2,3,Needs Attention
+C03753,264,1,180.78,3,2,3,Needs Attention
+C03264,264,1,219.89,3,2,3,Needs Attention
+C00664,264,3,427.48,3,5,4,Loyal
+C01479,264,4,273.64,3,5,4,Loyal
+C05515,263,2,143.03,3,3,3,Loyal
+C02571,263,2,240.45,3,4,3,Loyal
+C02995,263,2,313.08,3,4,4,Loyal
+C01116,263,3,157.54,3,5,3,Loyal
+C03544,263,3,419.13,3,5,4,Loyal
+C01830,263,4,239.48,3,5,3,Loyal
+C03604,262,1,31.32,3,1,1,Needs Attention
+C02470,262,1,40.24,3,1,1,Needs Attention
+C02125,262,2,170.83,3,4,3,Loyal
+C03786,262,2,556.35,3,4,5,Loyal
+C03791,262,3,176.54,3,5,3,Loyal
+C00033,262,4,606.85,3,5,5,Loyal
+C02948,261,1,29.45,3,1,1,Needs Attention
+C03136,261,1,413.46,3,3,4,Loyal
+C03635,261,2,112.94,3,3,2,Loyal
+C03032,261,2,655.1,3,4,5,Loyal
+C05750,261,2,761.23,3,4,5,Loyal
+C04077,261,3,268.7,3,5,4,Loyal
+C05858,261,3,395.42,3,5,4,Loyal
+C04890,260,1,6.83,3,1,1,Needs Attention
+C00247,260,1,93.12,3,2,2,Needs Attention
+C05525,260,1,236.98,3,2,3,Needs Attention
+C01874,260,2,49.56,3,3,1,Loyal
+C00999,260,2,165.61,3,4,3,Loyal
+C04528,260,2,248.98,3,4,4,Loyal
+C04936,260,2,661.99,3,4,5,Loyal
+C04599,260,2,816.01,3,5,5,Loyal
+C00637,260,3,606.77,3,5,5,Loyal
+C05507,259,1,154.47,3,2,3,Needs Attention
+C02780,259,2,126.03,3,3,2,Loyal
+C01801,259,2,338.17,3,4,4,Loyal
+C03270,259,2,366.78,3,4,4,Loyal
+C04098,259,3,364.43,3,5,4,Loyal
+C01736,259,3,646.69,3,5,5,Loyal
+C02255,258,1,61.03,3,1,2,Needs Attention
+C00215,258,1,200.35,3,2,3,Needs Attention
+C01279,258,2,105.95,3,3,2,Loyal
+C04571,258,2,123.33,3,3,2,Loyal
+C03871,257,1,45.38,3,1,1,Needs Attention
+C02893,257,2,63.03,3,3,2,Loyal
+C00881,257,2,104.88,3,3,2,Loyal
+C04101,257,2,251.22,3,4,4,Loyal
+C04009,256,1,19.05,3,1,1,Needs Attention
+C02988,256,1,56.44,3,1,2,Needs Attention
+C03086,256,2,187.19,3,4,3,Loyal
+C04472,256,2,392.08,3,4,4,Loyal
+C03561,256,3,156.96,3,5,3,Loyal
+C05775,256,4,628.86,3,5,5,Loyal
+C02412,255,1,59.21,3,1,2,Needs Attention
+C00266,255,2,75.54,3,3,2,Loyal
+C04552,255,2,171.47,3,4,3,Loyal
+C00963,255,3,474.39,3,5,5,Loyal
+C04696,255,3,748.99,3,5,5,Loyal
+C01357,255,4,467.44,3,5,5,Loyal
+C03838,254,1,64.03,3,2,2,Needs Attention
+C04187,254,1,244.81,3,3,4,Loyal
+C05904,253,1,71.15,3,2,2,Needs Attention
+C01107,253,1,217.27,3,2,3,Needs Attention
+C05403,253,1,424.74,3,3,4,Loyal
+C05623,253,1,498.23,3,3,5,Loyal
+C00566,253,2,109.02,3,3,2,Loyal
+C04283,253,2,324.38,3,4,4,Loyal
+C04640,253,2,395.17,3,4,4,Loyal
+C05885,253,2,578.37,3,4,5,Loyal
+C03350,252,1,52.63,3,1,1,Needs Attention
+C00668,252,1,275.45,3,3,4,Loyal
+C05385,252,1,578.0,3,3,5,Loyal
+C01369,252,3,605.61,3,5,5,Loyal
+C05311,251,1,47.27,3,1,1,Needs Attention
+C01093,251,1,83.63,3,2,2,Needs Attention
+C01918,251,1,155.19,3,2,3,Needs Attention
+C04625,251,1,269.61,3,3,4,Loyal
+C01255,251,2,216.31,3,4,3,Loyal
+C04322,251,2,234.05,3,4,3,Loyal
+C05751,251,2,598.76,3,4,5,Loyal
+C02261,250,1,73.36,3,2,2,Needs Attention
+C03862,250,1,598.06,3,3,5,Loyal
+C02681,250,2,89.01,3,3,2,Loyal
+C04542,250,2,128.47,3,3,2,Loyal
+C04921,250,2,191.72,3,4,3,Loyal
+C04538,250,2,223.67,3,4,3,Loyal
+C02561,250,2,309.8,3,4,4,Loyal
+C02444,250,2,521.41,3,4,5,Loyal
+C04716,250,3,496.75,3,5,5,Loyal
+C02676,249,1,13.49,3,1,1,Needs Attention
+C00787,249,1,57.36,3,1,2,Needs Attention
+C02285,249,1,205.11,3,2,3,Needs Attention
+C02080,249,2,51.41,3,3,1,Loyal
+C01528,249,2,476.9,3,4,5,Loyal
+C05201,249,2,667.91,3,4,5,Loyal
+C00406,248,1,25.8,3,1,1,Needs Attention
+C01950,248,1,38.52,3,1,1,Needs Attention
+C01522,248,2,152.35,3,4,3,Loyal
+C00207,248,2,441.39,3,4,4,Loyal
+C01172,247,1,952.48,3,3,5,Loyal
+C03686,247,2,542.05,3,4,5,Loyal
+C01757,247,3,429.46,3,5,4,Loyal
+C03763,246,1,31.46,3,1,1,Needs Attention
+C05159,246,1,61.03,3,1,2,Needs Attention
+C04686,246,2,310.11,3,4,4,Loyal
+C04103,246,2,444.84,3,4,5,Loyal
+C02860,246,4,765.27,3,5,5,Loyal
+C01390,245,1,7.23,3,1,1,Needs Attention
+C02799,245,1,88.15,3,2,2,Needs Attention
+C02029,245,2,55.57,3,3,1,Loyal
+C04036,244,1,38.52,3,1,1,Needs Attention
+C03903,244,1,44.06,3,1,1,Needs Attention
+C03726,244,1,74.63,3,2,2,Needs Attention
+C04144,244,1,96.75,3,2,2,Needs Attention
+C00654,244,1,256.12,3,3,4,Loyal
+C04464,244,1,351.76,3,3,4,Loyal
+C01283,244,1,731.0,3,3,5,Loyal
+C02154,244,2,179.26,3,4,3,Loyal
+C03987,244,2,397.27,3,4,4,Loyal
+C02064,243,1,25.81,3,1,1,Needs Attention
+C01667,243,1,111.28,3,2,2,Needs Attention
+C04457,243,2,135.42,3,3,3,Loyal
+C03964,243,2,602.64,3,4,5,Loyal
+C01970,243,3,375.61,3,5,4,Loyal
+C01297,243,4,707.55,3,5,5,Loyal
+C05564,243,5,693.6,3,5,5,Loyal
+C05255,242,1,26.39,3,1,1,Needs Attention
+C02595,242,1,55.24,3,1,1,Needs Attention
+C04998,242,1,99.43,3,2,2,Needs Attention
+C01186,242,1,105.94,3,2,2,Needs Attention
+C05029,242,2,38.89,3,3,1,Loyal
+C05884,242,2,698.33,3,4,5,Loyal
+C03747,242,2,752.28,3,4,5,Loyal
+C00279,242,3,380.13,3,5,4,Loyal
+C04422,241,1,25.08,3,1,1,Needs Attention
+C05811,241,1,50.0,3,1,1,Needs Attention
+C04115,241,1,84.51,3,2,2,Needs Attention
+C05011,241,1,232.42,3,2,3,Needs Attention
+C04834,241,1,273.43,3,3,4,Loyal
+C05131,241,2,120.55,3,3,2,Loyal
+C00550,241,2,412.83,3,4,4,Loyal
+C03633,241,2,914.68,3,5,5,Loyal
+C01791,241,2,1218.67,3,5,5,Loyal
+C02252,241,3,252.34,3,5,4,Loyal
+C04768,240,1,55.56,3,1,1,Needs Attention
+C01509,240,1,910.16,3,3,5,Loyal
+C01489,240,3,200.99,3,5,3,Loyal
+C02736,240,3,446.92,3,5,5,Loyal
+C04887,240,3,803.71,3,5,5,Loyal
+C03401,240,4,903.63,3,5,5,Loyal
+C01003,239,1,6.7,3,1,1,Needs Attention
+C00634,239,1,37.67,3,1,1,Needs Attention
+C00912,239,1,66.25,3,2,2,Needs Attention
+C00528,239,2,600.48,3,4,5,Loyal
+C04194,239,3,735.33,3,5,5,Loyal
+C05996,238,1,33.6,3,1,1,Needs Attention
+C00630,238,1,63.29,3,2,2,Needs Attention
+C02906,238,1,413.46,3,3,4,Loyal
+C02754,238,2,158.29,3,4,3,Loyal
+C01999,238,2,606.15,3,4,5,Loyal
+C01238,238,5,729.59,3,5,5,Loyal
+C04763,237,1,83.82,3,2,2,Needs Attention
+C02526,237,1,92.91,3,2,2,Needs Attention
+C04236,237,1,118.82,3,2,2,Needs Attention
+C03462,237,2,54.16,3,3,1,Loyal
+C01668,237,2,72.08,3,3,2,Loyal
+C04360,237,2,88.85,3,3,2,Loyal
+C01574,237,2,111.59,3,3,2,Loyal
+C03953,237,2,126.18,3,3,2,Loyal
+C05178,237,2,193.41,3,4,3,Loyal
+C00878,237,2,303.05,3,4,4,Loyal
+C03123,237,2,449.15,3,4,5,Loyal
+C02308,237,3,259.43,3,5,4,Loyal
+C00846,237,3,801.33,3,5,5,Loyal
+C05647,237,4,950.38,3,5,5,Loyal
+C00741,236,1,14.94,3,1,1,Needs Attention
+C01012,236,1,28.68,3,1,1,Needs Attention
+C05115,236,1,234.9,3,2,3,Needs Attention
+C03194,236,1,519.52,3,3,5,Loyal
+C05913,236,1,750.17,3,3,5,Loyal
+C05576,236,2,74.43,3,3,2,Loyal
+C01449,236,2,84.99,3,3,2,Loyal
+C03900,236,2,108.4,3,3,2,Loyal
+C02110,235,1,310.69,3,3,4,Loyal
+C04364,235,2,25.17,3,3,1,Loyal
+C04577,235,2,35.74,3,3,1,Loyal
+C05692,235,2,90.53,3,3,2,Loyal
+C04007,235,3,853.53,3,5,5,Loyal
+C05656,235,4,274.89,3,5,4,Loyal
+C04663,235,4,581.22,3,5,5,Loyal
+C03886,234,1,293.92,3,3,4,Loyal
+C01038,234,1,703.45,3,3,5,Loyal
+C03288,234,2,200.18,3,4,3,Loyal
+C02704,234,2,447.97,3,4,5,Loyal
+C03689,234,2,795.94,3,5,5,Loyal
+C02059,234,2,1174.19,3,5,5,Loyal
+C01880,234,3,293.3,3,5,4,Loyal
+C01873,233,1,53.33,3,1,1,Needs Attention
+C03146,233,1,148.07,3,2,3,Needs Attention
+C05646,233,2,223.12,3,4,3,Loyal
+C01165,233,2,326.61,3,4,4,Loyal
+C02017,233,2,714.38,3,4,5,Loyal
+C02386,233,3,738.74,3,5,5,Loyal
+C03190,232,1,35.84,3,1,1,Needs Attention
+C00321,232,1,214.75,3,2,3,Needs Attention
+C03619,232,2,194.01,3,4,3,Loyal
+C02903,232,2,358.3,3,4,4,Loyal
+C05235,232,3,411.57,3,5,4,Loyal
+C00980,232,3,876.61,3,5,5,Loyal
+C01552,231,1,73.01,3,2,2,Needs Attention
+C00286,231,1,488.98,3,3,5,Loyal
+C04254,231,2,71.32,3,3,2,Loyal
+C05365,231,2,218.14,3,4,3,Loyal
+C02787,231,2,809.92,3,5,5,Loyal
+C01079,231,4,1542.41,3,5,5,Loyal
+C05462,230,1,14.16,3,1,1,Needs Attention
+C02553,230,1,16.08,3,1,1,Needs Attention
+C02156,230,1,95.95,3,2,2,Needs Attention
+C02593,230,1,127.89,3,2,2,Needs Attention
+C00574,230,1,296.59,3,3,4,Loyal
+C00220,230,2,99.31,3,3,2,Loyal
+C04418,230,2,234.97,3,4,3,Loyal
+C05212,230,2,235.53,3,4,3,Loyal
+C05548,230,2,1151.02,3,5,5,Loyal
+C05755,230,2,1378.85,3,5,5,Loyal
+C02734,229,1,20.46,3,1,1,Needs Attention
+C05768,229,1,42.39,3,1,1,Needs Attention
+C03788,229,1,131.58,3,2,3,Needs Attention
+C05468,229,2,37.05,3,3,1,Loyal
+C01835,229,2,387.7,3,4,4,Loyal
+C05160,229,2,600.12,3,4,5,Loyal
+C04811,228,1,945.67,3,3,5,Loyal
+C05025,228,2,296.79,3,4,4,Loyal
+C00432,228,2,332.79,3,4,4,Loyal
+C05406,228,3,357.69,3,5,4,Loyal
+C00803,228,4,434.84,3,5,4,Loyal
+C04420,228,4,1177.37,3,5,5,Loyal
+C05162,227,1,11.64,3,1,1,Needs Attention
+C04280,227,1,29.45,3,1,1,Needs Attention
+C02353,227,1,36.84,3,1,1,Needs Attention
+C03925,227,1,95.66,3,2,2,Needs Attention
+C02821,227,2,143.82,3,4,3,Loyal
+C00366,227,2,291.77,3,4,4,Loyal
+C03178,227,4,162.81,3,5,3,Loyal
+C05558,227,4,580.92,3,5,5,Loyal
+C05674,227,5,1011.0,3,5,5,Loyal
+C00382,226,1,35.05,3,1,1,Needs Attention
+C02578,226,1,61.2,3,1,2,Needs Attention
+C05713,226,1,184.65,3,2,3,Needs Attention
+C02962,226,2,342.08,3,4,4,Loyal
+C04737,226,3,647.35,3,5,5,Loyal
+C00255,226,4,490.87,3,5,5,Loyal
+C03417,226,4,644.74,3,5,5,Loyal
+C02041,225,1,35.0,3,1,1,Needs Attention
+C03443,225,1,75.49,3,2,2,Needs Attention
+C00481,225,2,72.95,3,3,2,Loyal
+C00804,225,2,97.76,3,3,2,Loyal
+C04032,225,2,310.58,3,4,4,Loyal
+C03459,225,2,993.49,3,5,5,Loyal
+C00807,225,3,83.77,3,5,2,Loyal
+C02054,225,4,950.06,3,5,5,Loyal
+C02817,224,1,11.16,3,1,1,Needs Attention
+C03444,224,1,44.83,3,1,1,Needs Attention
+C05554,224,1,91.9,3,2,2,Needs Attention
+C04307,224,1,246.85,3,3,4,Loyal
+C04375,224,1,304.22,3,3,4,Loyal
+C04145,224,1,305.84,3,3,4,Loyal
+C04925,224,2,68.7,3,3,2,Loyal
+C03477,224,2,118.03,3,3,2,Loyal
+C05683,224,2,164.11,3,4,3,Loyal
+C00885,224,2,295.85,3,4,4,Loyal
+C00920,224,3,392.09,3,5,4,Loyal
+C05867,224,3,1007.01,3,5,5,Loyal
+C04369,223,1,43.05,3,1,1,Needs Attention
+C05054,223,1,213.87,3,2,3,Needs Attention
+C01966,223,2,90.37,3,3,2,Loyal
+C01772,223,2,376.78,3,4,4,Loyal
+C02025,223,3,909.83,3,5,5,Loyal
+C02268,223,4,1475.72,3,5,5,Loyal
+C00493,222,1,10.81,3,1,1,Needs Attention
+C05315,222,1,34.39,3,1,1,Needs Attention
+C01399,222,1,50.14,3,1,1,Needs Attention
+C00639,222,1,283.81,3,3,4,Loyal
+C02400,222,2,415.3,3,4,4,Loyal
+C04870,222,3,767.63,3,5,5,Loyal
+C00064,221,1,8.84,3,1,1,Needs Attention
+C04476,221,1,178.67,3,2,3,Needs Attention
+C02519,221,6,1267.58,3,5,5,Loyal
+C02556,220,1,25.08,3,1,1,Needs Attention
+C04279,220,1,55.78,3,1,1,Needs Attention
+C04168,220,1,90.06,3,2,2,Needs Attention
+C01043,220,1,269.61,3,3,4,Loyal
+C01571,220,1,380.49,3,3,4,Loyal
+C05230,220,1,473.48,3,3,5,Loyal
+C00805,219,1,6.25,3,1,1,Needs Attention
+C03642,219,1,25.81,3,1,1,Needs Attention
+C01964,219,1,78.2,3,2,2,Needs Attention
+C04078,219,1,240.19,3,3,3,Loyal
+C00291,219,2,330.06,3,4,4,Loyal
+C05377,219,2,704.28,3,4,5,Loyal
+C00431,219,2,1231.86,3,5,5,Loyal
+C05740,219,3,666.46,3,5,5,Loyal
+C01140,219,3,1383.28,3,5,5,Loyal
+C01023,218,1,17.99,3,1,1,Needs Attention
+C02379,218,1,47.61,3,1,1,Needs Attention
+C00103,218,1,202.06,3,2,3,Needs Attention
+C00059,218,1,272.34,3,3,4,Loyal
+C00410,218,2,170.16,3,4,3,Loyal
+C03968,218,2,305.58,3,4,4,Loyal
+C00651,218,3,890.57,3,5,5,Loyal
+C01059,217,1,37.2,3,1,1,Needs Attention
+C02174,217,1,41.1,3,1,1,Needs Attention
+C03073,217,1,190.88,3,2,3,Needs Attention
+C03201,217,1,351.44,3,3,4,Loyal
+C02717,217,1,608.74,3,3,5,Loyal
+C02158,217,2,179.77,3,4,3,Loyal
+C01993,217,2,433.23,3,4,4,Loyal
+C00219,217,2,701.29,3,4,5,Loyal
+C00788,217,4,577.95,3,5,5,Loyal
+C00942,216,1,50.14,3,1,1,Needs Attention
+C03058,216,1,68.45,3,2,2,Needs Attention
+C00369,216,1,460.16,3,3,5,Loyal
+C04053,216,2,300.75,3,4,4,Loyal
+C01200,216,2,696.36,3,4,5,Loyal
+C00021,216,3,411.68,3,5,4,Loyal
+C05845,216,4,94.52,3,5,2,Loyal
+C04541,215,1,23.44,3,1,1,Needs Attention
+C01933,215,1,24.2,3,1,1,Needs Attention
+C04351,215,2,242.21,3,4,3,Loyal
+C03039,215,2,344.18,3,4,4,Loyal
+C02588,215,3,575.47,3,5,5,Loyal
+C02111,214,1,46.84,3,1,1,Needs Attention
+C02924,214,1,64.49,3,2,2,Needs Attention
+C03345,214,1,466.17,3,3,5,Loyal
+C02572,214,1,669.99,3,3,5,Loyal
+C02105,214,1,966.42,3,3,5,Loyal
+C03300,214,2,383.24,3,4,4,Loyal
+C04545,214,3,528.58,3,5,5,Loyal
+C03581,214,3,1244.87,3,5,5,Loyal
+C05983,213,1,34.92,3,1,1,Needs Attention
+C04592,213,1,49.3,3,1,1,Needs Attention
+C00990,213,1,53.33,3,1,1,Needs Attention
+C00514,213,1,77.11,3,2,2,Needs Attention
+C02385,213,1,465.29,3,3,5,Loyal
+C05020,213,2,69.58,3,3,2,Loyal
+C04844,213,2,785.72,3,5,5,Loyal
+C03630,213,3,1397.29,3,5,5,Loyal
+C01050,213,4,144.34,3,5,3,Loyal
+C02019,212,1,95.54,3,2,2,Needs Attention
+C03248,212,1,274.68,3,3,4,Loyal
+C04521,212,2,33.81,3,3,1,Loyal
+C01109,212,2,230.63,3,4,3,Loyal
+C04214,212,2,322.24,3,4,4,Loyal
+C04908,212,5,417.34,3,5,4,Loyal
+C02143,211,1,69.66,3,2,2,Needs Attention
+C02101,211,1,69.74,3,2,2,Needs Attention
+C05318,211,1,80.96,3,2,2,Needs Attention
+C05924,211,1,91.9,3,2,2,Needs Attention
+C01256,211,2,72.64,3,3,2,Loyal
+C00066,211,2,152.9,3,4,3,Loyal
+C02178,210,1,10.6,3,1,1,Needs Attention
+C04593,210,1,49.2,3,1,1,Needs Attention
+C05067,210,1,217.93,3,2,3,Needs Attention
+C00368,210,3,409.08,3,5,4,Loyal
+C04017,210,3,1045.28,3,5,5,Loyal
+C00500,209,1,52.92,3,1,1,Needs Attention
+C02275,209,1,60.12,3,1,2,Needs Attention
+C04159,209,1,180.12,3,2,3,Needs Attention
+C02325,209,2,67.61,3,3,2,Loyal
+C01503,209,2,316.72,3,4,4,Loyal
+C03670,209,3,211.43,3,5,3,Loyal
+C03076,209,3,381.39,3,5,4,Loyal
+C00027,208,1,6.64,3,1,1,Needs Attention
+C03019,208,1,28.28,3,1,1,Needs Attention
+C04085,208,1,29.54,3,1,1,Needs Attention
+C04494,208,1,96.94,3,2,2,Needs Attention
+C04705,208,1,98.32,3,2,2,Needs Attention
+C00722,208,1,359.54,3,3,4,Loyal
+C04466,208,1,838.76,3,3,5,Loyal
+C02384,208,2,22.61,3,3,1,Loyal
+C01042,208,2,103.11,3,3,2,Loyal
+C01708,208,4,221.0,3,5,3,Loyal
+C03311,208,4,630.01,3,5,5,Loyal
+C00193,207,1,23.6,3,1,1,Needs Attention
+C00135,207,1,107.63,3,2,2,Needs Attention
+C02880,207,1,330.41,3,3,4,Loyal
+C00689,207,2,78.04,3,3,2,Loyal
+C01110,207,2,253.18,3,4,4,Loyal
+C04999,207,3,308.88,3,5,4,Loyal
+C03820,207,3,336.03,3,5,4,Loyal
+C05248,206,1,22.73,3,1,1,Needs Attention
+C02674,206,1,146.04,3,2,3,Needs Attention
+C03654,206,1,227.98,3,2,3,Needs Attention
+C03262,206,2,48.5,3,3,1,Loyal
+C05912,206,2,194.09,3,4,3,Loyal
+C01589,206,2,225.6,3,4,3,Loyal
+C00171,206,2,348.65,3,4,4,Loyal
+C05534,206,4,499.1,3,5,5,Loyal
+C01367,206,5,642.33,3,5,5,Loyal
+C03829,206,5,905.48,3,5,5,Loyal
+C05569,205,2,33.22,3,3,1,Loyal
+C03692,205,2,171.89,3,4,3,Loyal
+C03252,205,2,250.5,3,4,4,Loyal
+C04586,205,2,251.27,3,4,4,Loyal
+C01415,205,2,341.29,3,4,4,Loyal
+C03009,205,2,475.9,3,4,5,Loyal
+C00608,205,3,686.36,3,5,5,Loyal
+C02167,204,1,14.87,3,1,1,Needs Attention
+C01056,204,1,19.65,3,1,1,Needs Attention
+C03235,204,1,95.98,3,2,2,Needs Attention
+C04554,204,2,30.23,3,3,1,Loyal
+C05415,204,2,49.37,3,3,1,Loyal
+C05256,204,3,132.29,3,5,3,Loyal
+C03847,204,3,347.31,3,5,4,Loyal
+C05000,203,1,48.8,3,1,1,Needs Attention
+C04423,203,1,87.96,3,2,2,Needs Attention
+C02088,203,1,125.62,3,2,2,Needs Attention
+C02604,203,1,306.93,3,3,4,Loyal
+C04518,203,2,72.62,3,3,2,Loyal
+C03976,203,2,107.98,3,3,2,Loyal
+C03413,203,2,161.77,3,4,3,Loyal
+C02740,203,4,518.26,3,5,5,Loyal
+C00686,202,1,42.69,3,1,1,Needs Attention
+C03914,202,1,157.3,3,2,3,Needs Attention
+C05012,202,1,200.93,3,2,3,Needs Attention
+C02160,202,2,203.1,3,4,3,Loyal
+C00592,202,2,203.71,3,4,3,Loyal
+C04570,202,2,342.9,3,4,4,Loyal
+C03068,202,2,348.25,3,4,4,Loyal
+C01452,202,3,1063.3,3,5,5,Loyal
+C00786,202,4,1124.88,3,5,5,Loyal
+C04133,201,1,38.1,3,1,1,Needs Attention
+C04822,201,1,136.93,3,2,3,Needs Attention
+C00957,201,1,151.46,3,2,3,Needs Attention
+C05334,201,1,225.62,3,2,3,Needs Attention
+C01824,201,1,307.26,3,3,4,Loyal
+C02788,201,1,321.94,3,3,4,Loyal
+C05006,201,2,552.62,3,4,5,Loyal
+C05224,201,2,827.02,3,5,5,Loyal
+C01209,201,3,425.3,3,5,4,Loyal
+C00328,201,3,1060.86,3,5,5,Loyal
+C03323,200,1,40.6,3,1,1,Needs Attention
+C00633,200,1,45.73,3,1,1,Needs Attention
+C00160,200,1,124.19,3,2,2,Needs Attention
+C02448,200,2,244.67,3,4,4,Loyal
+C00537,200,2,410.1,3,4,4,Loyal
+C02862,200,2,427.26,3,4,4,Loyal
+C03666,200,2,943.65,3,5,5,Loyal
+C03024,199,1,160.76,3,2,3,Needs Attention
+C05300,199,1,285.68,3,3,4,Loyal
+C03390,199,5,209.29,3,5,3,Loyal
+C00310,198,1,6.33,3,1,1,Needs Attention
+C05803,198,1,39.86,3,1,1,Needs Attention
+C02241,198,1,273.79,3,3,4,Loyal
+C05959,198,1,382.08,3,3,4,Loyal
+C01605,198,2,34.78,3,3,1,Loyal
+C01346,198,2,365.62,3,4,4,Loyal
+C02837,197,1,12.73,3,1,1,Needs Attention
+C01073,197,1,55.13,3,1,1,Needs Attention
+C00480,197,1,80.0,3,2,2,Needs Attention
+C02834,197,2,37.42,3,3,1,Loyal
+C03628,197,2,52.85,3,3,1,Loyal
+C01189,197,2,110.78,3,3,2,Loyal
+C04134,197,2,114.23,3,3,2,Loyal
+C03402,197,2,317.83,3,4,4,Loyal
+C03204,197,2,469.67,3,4,5,Loyal
+C05422,197,2,534.83,3,4,5,Loyal
+C00325,197,3,367.3,3,5,4,Loyal
+C03026,197,3,473.02,3,5,5,Loyal
+C04240,197,3,520.18,3,5,5,Loyal
+C04414,196,1,15.08,3,1,1,Needs Attention
+C05900,196,1,22.77,3,1,1,Needs Attention
+C01458,196,1,57.18,3,1,2,Needs Attention
+C04831,196,1,81.12,3,2,2,Needs Attention
+C05381,196,1,299.03,3,3,4,Loyal
+C03393,196,1,498.06,3,3,5,Loyal
+C00206,196,3,1979.07,3,5,5,Loyal
+C00964,195,1,15.05,3,1,1,Needs Attention
+C01142,195,1,24.67,3,1,1,Needs Attention
+C05618,195,1,59.41,3,1,2,Needs Attention
+C04336,195,1,71.91,3,2,2,Needs Attention
+C03269,195,1,135.52,3,2,3,Needs Attention
+C02165,195,1,175.33,3,2,3,Needs Attention
+C04401,195,2,74.74,3,3,2,Loyal
+C02771,195,2,115.31,3,3,2,Loyal
+C05975,195,3,73.31,3,5,2,Loyal
+C00932,195,4,529.77,3,5,5,Loyal
+C03759,195,4,1159.25,3,5,5,Loyal
+C00701,194,1,143.97,3,2,3,Needs Attention
+C03465,194,2,56.77,3,3,2,Loyal
+C00646,194,2,297.74,3,4,4,Loyal
+C01763,194,3,478.52,3,5,5,Loyal
+C01922,194,4,421.31,3,5,4,Loyal
+C04777,193,1,199.88,3,2,3,Needs Attention
+C01481,193,2,207.8,3,4,3,Loyal
+C05603,193,2,296.78,3,4,4,Loyal
+C00984,193,2,494.56,3,4,5,Loyal
+C02347,193,4,979.93,3,5,5,Loyal
+C00355,192,1,32.87,3,1,1,Needs Attention
+C04020,192,1,88.89,3,2,2,Needs Attention
+C01027,192,2,555.71,3,4,5,Loyal
+C03200,192,5,448.49,3,5,5,Loyal
+C00296,191,1,27.85,3,1,1,Needs Attention
+C04882,191,1,37.0,3,1,1,Needs Attention
+C04568,191,1,90.06,3,2,2,Needs Attention
+C03715,191,2,170.79,3,4,3,Loyal
+C02548,191,2,458.08,3,4,5,Loyal
+C03363,191,3,216.23,3,5,3,Loyal
+C01753,190,1,78.76,3,2,2,Needs Attention
+C02498,190,1,92.32,3,2,2,Needs Attention
+C04783,190,2,167.27,3,4,3,Loyal
+C03898,190,2,234.35,3,4,3,Loyal
+C03954,190,2,243.55,3,4,4,Loyal
+C04927,190,3,194.3,3,5,3,Loyal
+C01810,190,4,212.28,3,5,3,Loyal
+C02765,189,1,16.04,3,1,1,Needs Attention
+C04697,189,1,53.79,3,1,1,Needs Attention
+C02982,189,1,231.37,3,2,3,Needs Attention
+C00427,189,2,46.85,3,3,1,Loyal
+C00865,189,2,203.59,3,4,3,Loyal
+C01537,189,2,230.44,3,4,3,Loyal
+C00906,189,2,268.8,3,4,4,Loyal
+C05233,189,2,580.1,3,4,5,Loyal
+C05846,189,4,998.47,3,5,5,Loyal
+C05506,188,1,10.44,3,1,1,Needs Attention
+C00039,188,1,210.7,3,2,3,Needs Attention
+C05016,188,1,303.15,3,3,4,Loyal
+C00734,188,2,22.55,3,3,1,Loyal
+C01428,188,2,159.24,3,4,3,Loyal
+C03454,188,2,172.33,3,4,3,Loyal
+C05283,188,2,182.37,3,4,3,Loyal
+C05964,188,2,420.03,3,4,4,Loyal
+C05189,188,2,537.77,3,4,5,Loyal
+C01975,188,3,159.01,3,5,3,Loyal
+C00396,188,3,681.84,3,5,5,Loyal
+C03842,187,1,113.56,3,2,2,Needs Attention
+C03813,187,2,32.94,3,3,1,Loyal
+C04474,187,2,206.75,3,4,3,Loyal
+C01798,187,2,330.12,3,4,4,Loyal
+C04191,187,4,937.03,3,5,5,Loyal
+C00789,186,1,46.23,3,1,1,Needs Attention
+C01089,185,1,13.38,3,1,1,Needs Attention
+C01483,185,1,40.42,3,1,1,Needs Attention
+C03875,185,1,591.59,3,3,5,Loyal
+C02179,185,2,231.15,3,4,3,Loyal
+C03720,185,2,539.97,3,4,5,Loyal
+C03127,185,2,1297.74,3,5,5,Loyal
+C02554,185,3,285.93,3,5,4,Loyal
+C02108,185,3,389.0,3,5,4,Loyal
+C02826,184,1,58.76,3,1,2,Needs Attention
+C01206,184,1,103.67,3,2,2,Needs Attention
+C04734,184,1,137.77,3,2,3,Needs Attention
+C05855,184,2,45.84,3,3,1,Loyal
+C00332,184,2,205.72,3,4,3,Loyal
+C01198,184,2,214.2,3,4,3,Loyal
+C00725,184,2,363.76,3,4,4,Loyal
+C00280,184,2,570.63,3,4,5,Loyal
+C00806,183,1,39.86,3,1,1,Needs Attention
+C04333,183,1,41.1,3,1,1,Needs Attention
+C01343,183,1,79.36,3,2,2,Needs Attention
+C00010,183,1,123.59,3,2,2,Needs Attention
+C04645,183,1,573.81,3,3,5,Loyal
+C04604,183,2,98.31,3,3,2,Loyal
+C02570,183,2,107.12,3,3,2,Loyal
+C03865,183,2,191.58,3,4,3,Loyal
+C04409,183,2,208.28,3,4,3,Loyal
+C01846,183,2,1269.14,3,5,5,Loyal
+C04735,182,1,43.73,3,1,1,Needs Attention
+C00707,182,1,50.32,3,1,1,Needs Attention
+C05951,182,1,160.76,3,2,3,Needs Attention
+C00395,182,1,351.19,3,3,4,Loyal
+C04432,182,2,61.39,3,3,2,Loyal
+C04201,182,2,221.98,3,4,3,Loyal
+C00897,182,2,271.7,3,4,4,Loyal
+C00546,182,2,326.75,3,4,4,Loyal
+C02297,182,2,955.68,3,5,5,Loyal
+C04581,182,3,362.71,3,5,4,Loyal
+C01057,182,3,697.72,3,5,5,Loyal
+C04946,181,1,13.49,3,1,1,Needs Attention
+C00018,181,1,23.2,3,1,1,Needs Attention
+C01558,181,1,64.94,3,2,2,Needs Attention
+C00181,181,2,294.7,3,4,4,Loyal
+C04094,181,2,441.91,3,4,4,Loyal
+C02344,181,2,943.4,3,5,5,Loyal
+C01075,181,3,70.24,3,5,2,Loyal
+C01269,180,1,146.03,3,2,3,Needs Attention
+C01777,180,2,63.92,3,3,2,Loyal
+C03949,180,2,81.58,3,3,2,Loyal
+C03827,180,2,108.76,3,3,2,Loyal
+C04135,180,2,193.58,3,4,3,Loyal
+C02731,180,3,194.71,3,5,3,Loyal
+C04131,180,3,660.99,3,5,5,Loyal
+C02587,180,4,291.33,3,5,4,Loyal
+C00746,179,1,54.4,3,1,1,Needs Attention
+C02758,179,1,78.12,3,2,2,Needs Attention
+C04497,179,2,118.48,3,3,2,Loyal
+C03649,179,2,140.53,3,3,3,Loyal
+C05466,179,2,260.07,3,4,4,Loyal
+C02665,179,3,204.83,3,5,3,Loyal
+C00934,178,1,29.19,3,1,1,Needs Attention
+C03141,178,1,162.81,3,2,3,Needs Attention
+C03648,178,1,269.61,3,3,4,Loyal
+C04525,178,4,1019.3,3,5,5,Loyal
+C01731,177,1,76.55,3,2,2,Needs Attention
+C03110,177,1,160.99,3,2,3,Needs Attention
+C05707,177,2,123.52,3,3,2,Loyal
+C04514,177,2,172.54,3,4,3,Loyal
+C02049,177,2,488.11,3,4,5,Loyal
+C02045,177,2,528.09,3,4,5,Loyal
+C02271,177,2,756.25,3,4,5,Loyal
+C02207,177,3,128.5,3,5,2,Loyal
+C03434,177,3,165.34,3,5,3,Loyal
+C02191,177,3,239.68,3,5,3,Loyal
+C04008,177,3,260.24,3,5,4,Loyal
+C02747,176,1,36.2,3,1,1,Needs Attention
+C04314,176,1,38.95,3,1,1,Needs Attention
+C03690,176,1,441.83,3,3,4,Loyal
+C02471,176,1,779.74,3,3,5,Loyal
+C02789,176,1,894.0,3,3,5,Loyal
+C02888,176,2,87.73,3,3,2,Loyal
+C02694,176,2,112.28,3,3,2,Loyal
+C01768,176,2,143.75,3,4,3,Loyal
+C02232,176,2,376.58,3,4,4,Loyal
+C05793,176,2,501.43,3,4,5,Loyal
+C03580,176,5,1073.87,3,5,5,Loyal
+C03889,175,1,16.08,3,1,1,Needs Attention
+C05032,175,1,17.99,3,1,1,Needs Attention
+C01087,175,1,33.17,3,1,1,Needs Attention
+C02487,175,1,35.98,3,1,1,Needs Attention
+C00177,175,1,163.05,3,2,3,Needs Attention
+C05573,175,1,258.46,3,3,4,Loyal
+C04183,175,1,419.38,3,3,4,Loyal
+C00982,175,1,439.26,3,3,4,Loyal
+C02335,175,2,180.86,3,4,3,Loyal
+C05438,175,3,220.0,3,5,3,Loyal
+C01916,175,3,415.4,3,5,4,Loyal
+C00614,175,3,825.41,3,5,5,Loyal
+C01460,175,4,563.75,3,5,5,Loyal
+C03507,174,1,15.68,3,1,1,Needs Attention
+C00900,174,1,29.45,3,1,1,Needs Attention
+C04063,174,1,47.19,3,1,1,Needs Attention
+C05168,174,1,180.14,3,2,3,Needs Attention
+C02547,174,1,686.4,3,3,5,Loyal
+C00409,174,1,915.49,3,3,5,Loyal
+C03003,174,2,656.07,3,4,5,Loyal
+C01414,173,1,11.8,3,1,1,Needs Attention
+C02687,173,1,68.7,3,2,2,Needs Attention
+C04808,173,1,108.4,3,2,2,Needs Attention
+C04243,173,1,111.41,3,2,2,Needs Attention
+C03594,173,3,251.63,3,5,4,Loyal
+C01080,173,3,290.23,3,5,4,Loyal
+C04891,172,1,10.81,3,1,1,Needs Attention
+C00203,172,1,35.43,3,1,1,Needs Attention
+C03394,172,3,877.92,3,5,5,Loyal
+C04072,172,3,1095.6,3,5,5,Loyal
+C01246,171,1,59.77,3,1,2,Needs Attention
+C04385,171,1,64.74,3,2,2,Needs Attention
+C00721,171,1,121.63,3,2,2,Needs Attention
+C05617,171,1,162.52,3,2,3,Needs Attention
+C04490,171,1,266.43,3,3,4,Loyal
+C05452,171,1,335.31,3,3,4,Loyal
+C00543,171,2,95.67,3,3,2,Loyal
+C02248,171,2,166.8,3,4,3,Loyal
+C03540,171,2,429.64,3,4,4,Loyal
+C05297,171,3,144.13,3,5,3,Loyal
+C05354,171,3,905.74,3,5,5,Loyal
+C01361,171,4,433.69,3,5,4,Loyal
+C01353,171,4,473.83,3,5,5,Loyal
+C00122,170,1,15.68,3,1,1,Needs Attention
+C02567,170,1,18.56,3,1,1,Needs Attention
+C05379,170,1,68.45,3,2,2,Needs Attention
+C04276,170,1,553.9,3,3,5,Loyal
+C04708,170,2,154.25,3,4,3,Loyal
+C02430,170,2,204.35,3,4,3,Loyal
+C04450,170,2,211.17,3,4,3,Loyal
+C00150,170,2,248.56,3,4,4,Loyal
+C01981,170,2,1242.85,3,5,5,Loyal
+C00735,169,1,55.53,3,1,1,Needs Attention
+C01910,169,1,121.79,3,2,2,Needs Attention
+C04575,169,1,133.15,3,2,3,Needs Attention
+C03479,169,1,260.34,3,3,4,Loyal
+C01002,169,1,511.88,3,3,5,Loyal
+C04199,169,2,309.22,3,4,4,Loyal
+C05774,169,2,313.31,3,4,4,Loyal
+C04217,169,2,476.28,3,4,5,Loyal
+C03906,169,2,796.47,3,5,5,Loyal
+C03523,169,3,166.8,3,5,3,Loyal
+C01642,169,3,596.59,3,5,5,Loyal
+C04164,168,1,8.21,3,1,1,Needs Attention
+C05063,168,1,481.19,3,3,5,Loyal
+C05277,168,1,601.35,3,3,5,Loyal
+C01328,168,2,588.57,3,4,5,Loyal
+C00094,168,3,361.46,3,5,4,Loyal
+C00917,168,3,538.8,3,5,5,Loyal
+C03205,168,3,1577.38,3,5,5,Loyal
+C00426,168,3,1893.29,3,5,5,Loyal
+C05252,167,1,138.31,3,2,3,Needs Attention
+C04980,167,2,97.31,3,3,2,Loyal
+C04653,167,2,119.64,3,3,2,Loyal
+C03480,167,2,235.45,3,4,3,Loyal
+C03065,167,2,391.68,3,4,4,Loyal
+C01210,166,1,47.04,3,1,1,Needs Attention
+C01607,166,1,69.74,3,2,2,Needs Attention
+C01648,166,2,17.7,3,3,1,Loyal
+C03376,166,2,120.63,3,3,2,Loyal
+C05071,166,2,328.73,3,4,4,Loyal
+C01240,166,2,441.06,3,4,4,Loyal
+C03741,166,3,165.09,3,5,3,Loyal
+C01899,166,4,590.11,3,5,5,Loyal
+C00752,165,1,7.13,3,1,1,Needs Attention
+C04073,165,1,64.47,3,2,2,Needs Attention
+C02242,165,1,87.46,3,2,2,Needs Attention
+C01071,165,1,160.13,3,2,3,Needs Attention
+C03133,165,1,434.64,3,3,4,Loyal
+C03887,165,2,51.16,3,3,1,Loyal
+C03797,165,2,133.58,3,3,3,Loyal
+C05249,165,3,387.44,3,5,4,Loyal
+C03616,164,1,40.12,3,1,1,Needs Attention
+C05048,164,1,58.53,3,1,2,Needs Attention
+C00524,164,1,65.0,3,2,2,Needs Attention
+C03335,164,1,362.87,3,3,4,Loyal
+C01815,164,2,87.61,3,3,2,Loyal
+C00590,164,2,115.85,3,3,2,Loyal
+C00075,164,2,191.21,3,4,3,Loyal
+C01714,164,2,331.43,3,4,4,Loyal
+C05825,164,2,1428.49,3,5,5,Loyal
+C00749,164,3,131.95,3,5,3,Loyal
+C05892,163,1,8.21,3,1,1,Needs Attention
+C03812,163,1,19.1,3,1,1,Needs Attention
+C05690,163,1,58.36,3,1,2,Needs Attention
+C00534,163,1,431.63,3,3,4,Loyal
+C02431,163,3,208.22,3,5,3,Loyal
+C05828,163,3,214.0,3,5,3,Loyal
+C00338,163,3,254.55,3,5,4,Loyal
+C00069,163,4,514.91,3,5,5,Loyal
+C00549,163,4,783.44,3,5,5,Loyal
+C01861,162,1,20.11,3,1,1,Needs Attention
+C05269,162,1,55.24,3,1,1,Needs Attention
+C04406,162,1,76.56,3,2,2,Needs Attention
+C04172,162,2,184.95,3,4,3,Loyal
+C02830,162,2,312.3,3,4,4,Loyal
+C03050,162,2,433.69,3,4,4,Loyal
+C03216,162,2,487.43,3,4,5,Loyal
+C01739,162,3,110.58,3,5,2,Loyal
+C05968,162,4,477.6,3,5,5,Loyal
+C00761,161,1,28.58,3,1,1,Needs Attention
+C04647,161,1,160.13,3,2,3,Needs Attention
+C03338,161,1,514.34,3,3,5,Loyal
+C03541,161,2,189.83,3,4,3,Loyal
+C03725,161,2,321.34,3,4,4,Loyal
+C01717,161,3,322.4,3,5,4,Loyal
+C02039,161,3,1032.87,3,5,5,Loyal
+C02882,160,1,8.36,3,1,1,Needs Attention
+C02816,160,1,56.44,3,1,2,Needs Attention
+C01515,160,1,237.15,3,2,3,Needs Attention
+C02478,160,1,799.14,3,3,5,Loyal
+C01156,160,2,79.52,3,3,2,Loyal
+C05223,160,2,115.17,3,3,2,Loyal
+C00336,160,2,264.16,3,4,4,Loyal
+C05894,159,2,95.41,3,3,2,Loyal
+C05673,159,2,135.52,3,3,3,Loyal
+C01223,159,2,202.87,3,4,3,Loyal
+C00971,159,2,271.86,3,4,4,Loyal
+C02161,159,2,522.27,3,4,5,Loyal
+C01955,159,2,568.36,3,4,5,Loyal
+C00419,159,2,1222.84,3,5,5,Loyal
+C01575,159,3,150.63,3,5,3,Loyal
+C01176,158,1,101.05,3,2,2,Needs Attention
+C02532,158,1,163.02,3,2,3,Needs Attention
+C02246,158,1,190.09,3,2,3,Needs Attention
+C05669,158,1,330.41,3,3,4,Loyal
+C05039,158,2,123.94,3,3,2,Loyal
+C05874,158,2,431.04,3,4,4,Loyal
+C00188,158,2,445.44,3,4,5,Loyal
+C01406,158,2,695.65,3,4,5,Loyal
+C03586,158,3,148.68,3,5,3,Loyal
+C03430,158,3,586.96,3,5,5,Loyal
+C03267,158,4,181.25,3,5,3,Loyal
+C04685,158,5,443.7,3,5,4,Loyal
+C04588,157,1,38.28,3,1,1,Needs Attention
+C05695,157,2,63.59,3,3,2,Loyal
+C04751,157,2,91.06,3,3,2,Loyal
+C05309,157,2,119.01,3,3,2,Loyal
+C01886,157,2,241.63,3,4,3,Loyal
+C03521,157,3,227.31,3,5,3,Loyal
+C03551,156,1,31.48,3,1,1,Needs Attention
+C00993,156,3,165.79,3,5,3,Loyal
+C02381,156,3,464.67,3,5,5,Loyal
+C05303,155,1,17.99,3,1,1,Needs Attention
+C02634,155,1,76.94,3,2,2,Needs Attention
+C02172,155,1,123.63,3,2,2,Needs Attention
+C05288,155,1,422.11,3,3,4,Loyal
+C04868,155,2,67.06,3,3,2,Loyal
+C00754,155,2,437.43,3,4,4,Loyal
+C00283,155,2,470.89,3,4,5,Loyal
+C03191,155,3,169.37,3,5,3,Loyal
+C02773,155,3,553.64,3,5,5,Loyal
+C03755,155,4,412.89,3,5,4,Loyal
+C01471,154,1,13.49,3,1,1,Needs Attention
+C03219,154,1,66.62,3,2,2,Needs Attention
+C02637,154,1,269.61,3,3,4,Loyal
+C05327,154,2,120.92,3,3,2,Loyal
+C05660,154,2,132.54,3,3,3,Loyal
+C03547,153,1,65.71,3,2,2,Needs Attention
+C04635,153,1,76.56,3,2,2,Needs Attention
+C05171,153,1,383.2,3,3,4,Loyal
+C01624,153,2,57.51,3,3,2,Loyal
+C00244,153,2,82.09,3,3,2,Loyal
+C04398,153,2,1049.05,3,5,5,Loyal
+C04952,152,1,9.82,3,1,1,Needs Attention
+C05702,152,1,39.39,3,1,1,Needs Attention
+C04619,152,1,55.24,3,1,1,Needs Attention
+C03374,152,1,67.84,3,2,2,Needs Attention
+C04478,152,2,205.89,3,4,3,Loyal
+C03472,152,2,750.0,3,4,5,Loyal
+C03096,151,1,57.85,3,1,2,Needs Attention
+C03641,151,2,145.04,3,4,3,Loyal
+C00690,151,3,894.15,3,5,5,Loyal
+C03509,150,1,75.64,3,2,2,Needs Attention
+C04605,150,1,237.32,3,2,3,Needs Attention
+C02138,150,1,330.41,3,3,4,Loyal
+C02243,150,1,566.74,3,3,5,Loyal
+C01026,150,1,714.89,3,3,5,Loyal
+C00745,150,2,258.05,3,4,4,Loyal
+C04530,150,2,947.86,3,5,5,Loyal
+C01948,150,3,1741.23,3,5,5,Loyal
+C02272,149,1,6.64,3,1,1,Needs Attention
+C04299,149,1,15.73,3,1,1,Needs Attention
+C04428,149,1,63.56,3,2,2,Needs Attention
+C01698,149,1,111.42,3,2,2,Needs Attention
+C04851,149,2,59.44,3,3,2,Loyal
+C05324,149,2,130.81,3,3,3,Loyal
+C02609,149,2,241.5,3,4,3,Loyal
+C02905,149,2,1017.27,3,5,5,Loyal
+C03728,149,3,438.17,3,5,4,Loyal
+C00320,149,3,559.6,3,5,5,Loyal
+C04827,149,3,1837.1,3,5,5,Loyal
+C03778,148,1,15.23,3,1,1,Needs Attention
+C03077,148,1,38.1,3,1,1,Needs Attention
+C05675,148,1,55.84,3,1,1,Needs Attention
+C05488,148,1,73.2,3,2,2,Needs Attention
+C04660,148,1,426.39,3,3,4,Loyal
+C03673,148,1,458.76,3,3,5,Loyal
+C05839,148,2,471.01,3,4,5,Loyal
+C02266,147,1,49.72,3,1,1,Needs Attention
+C00043,147,1,61.88,3,1,2,Needs Attention
+C02287,147,1,80.0,3,2,2,Needs Attention
+C05388,147,2,106.81,3,3,2,Loyal
+C04971,147,2,466.97,3,4,5,Loyal
+C01405,147,2,496.38,3,4,5,Loyal
+C02251,147,2,647.8,3,4,5,Loyal
+C03278,147,3,138.13,3,5,3,Loyal
+C02972,146,1,42.69,3,1,1,Needs Attention
+C00446,146,1,48.0,3,1,1,Needs Attention
+C04522,146,1,304.29,3,3,4,Loyal
+C02469,146,1,516.07,4,3,5,Loyal
+C01456,146,2,34.97,4,3,1,Loyal
+C02656,146,2,210.04,4,4,3,Champions
+C03744,146,2,251.43,4,4,4,Champions
+C01324,146,2,305.22,4,4,4,Champions
+C03177,146,2,316.35,4,4,4,Champions
+C05002,146,3,591.96,4,5,5,Champions
+C00829,146,3,730.26,4,5,5,Champions
+C00380,146,3,806.11,4,5,5,Champions
+C03280,145,1,45.24,4,1,1,New / Promising
+C01720,145,1,85.75,4,2,2,New / Promising
+C00143,145,1,438.58,4,3,4,Loyal
+C00308,145,2,927.86,4,5,5,Champions
+C02724,144,1,6.66,4,1,1,New / Promising
+C02904,144,1,19.92,4,1,1,New / Promising
+C03102,144,1,68.45,4,2,2,New / Promising
+C05833,144,1,75.54,4,2,2,New / Promising
+C01710,144,2,804.64,4,5,5,Champions
+C02155,144,3,970.57,4,5,5,Champions
+C03808,144,3,985.79,4,5,5,Champions
+C05928,143,1,37.2,4,1,1,New / Promising
+C01347,143,2,38.17,4,3,1,Loyal
+C02184,143,2,79.18,4,3,2,Loyal
+C03134,143,2,131.24,4,3,3,Loyal
+C02985,142,1,6.66,4,1,1,New / Promising
+C05376,142,1,10.44,4,1,1,New / Promising
+C03070,142,1,45.73,4,1,1,New / Promising
+C01994,142,1,60.56,4,1,2,New / Promising
+C03772,142,1,92.13,4,2,2,New / Promising
+C03487,142,1,100.4,4,2,2,New / Promising
+C02791,142,1,248.0,4,3,4,Loyal
+C05760,142,2,76.23,4,3,2,Loyal
+C01940,142,2,137.78,4,3,3,Loyal
+C01793,142,2,270.95,4,4,4,Champions
+C02636,142,2,327.98,4,4,4,Champions
+C01001,142,2,348.93,4,4,4,Champions
+C03121,142,2,457.55,4,4,5,Champions
+C04935,142,4,544.03,4,5,5,Champions
+C05880,141,1,70.82,4,2,2,New / Promising
+C05974,141,1,131.61,4,2,3,New / Promising
+C00176,141,1,200.52,4,2,3,New / Promising
+C01397,141,2,81.13,4,3,2,Loyal
+C02234,141,2,284.98,4,4,4,Champions
+C02119,140,1,36.2,4,1,1,New / Promising
+C05887,140,1,89.95,4,2,2,New / Promising
+C05401,140,1,291.23,4,3,4,Loyal
+C01961,140,2,59.23,4,3,2,Loyal
+C00234,140,2,276.6,4,4,4,Champions
+C01591,140,2,383.48,4,4,4,Champions
+C02018,140,3,353.3,4,5,4,Champions
+C02726,139,1,13.32,4,1,1,New / Promising
+C02621,139,1,14.28,4,1,1,New / Promising
+C01175,139,1,50.0,4,1,1,New / Promising
+C03558,139,1,61.03,4,1,2,New / Promising
+C00201,139,1,137.39,4,2,3,New / Promising
+C02630,139,1,180.4,4,2,3,New / Promising
+C01235,139,1,413.46,4,3,4,Loyal
+C05320,139,1,455.46,4,3,5,Loyal
+C00839,139,1,481.4,4,3,5,Loyal
+C02682,139,2,112.35,4,3,2,Loyal
+C00131,139,2,155.87,4,4,3,Champions
+C03579,139,2,180.07,4,4,3,Champions
+C05950,139,2,302.33,4,4,4,Champions
+C05111,139,2,446.69,4,4,5,Champions
+C02750,139,2,475.6,4,4,5,Champions
+C04835,139,4,354.07,4,5,4,Champions
+C04480,138,1,73.57,4,2,2,New / Promising
+C01313,138,1,104.96,4,2,2,New / Promising
+C04534,138,1,175.68,4,2,3,New / Promising
+C05722,138,1,293.98,4,3,4,Loyal
+C02362,138,2,203.24,4,4,3,Champions
+C04091,138,2,1392.53,4,5,5,Champions
+C02907,138,3,586.08,4,5,5,Champions
+C00274,138,3,836.12,4,5,5,Champions
+C04132,138,4,354.51,4,5,4,Champions
+C04221,137,1,27.62,4,1,1,New / Promising
+C00471,137,1,201.35,4,2,3,New / Promising
+C02468,137,1,294.56,4,3,4,Loyal
+C03005,137,2,42.19,4,3,1,Loyal
+C02514,137,2,100.46,4,3,2,Loyal
+C04867,137,2,331.51,4,4,4,Champions
+C02688,136,1,42.04,4,1,1,New / Promising
+C01638,136,1,62.57,4,2,2,New / Promising
+C01433,136,1,200.71,4,2,3,New / Promising
+C03593,136,1,288.5,4,3,4,Loyal
+C03882,136,1,293.51,4,3,4,Loyal
+C03245,136,1,850.6,4,3,5,Loyal
+C05102,136,2,303.55,4,4,4,Champions
+C04784,135,2,421.45,4,4,4,Champions
+C02623,135,2,541.85,4,4,5,Champions
+C04639,134,1,7.63,4,1,1,New / Promising
+C05705,134,1,21.23,4,1,1,New / Promising
+C02689,134,1,54.06,4,1,1,New / Promising
+C02279,134,2,995.04,4,5,5,Champions
+C03035,134,2,1109.88,4,5,5,Champions
+C02974,134,3,334.74,4,5,4,Champions
+C00290,134,3,432.91,4,5,4,Champions
+C03564,134,3,518.68,4,5,5,Champions
+C05113,134,4,478.18,4,5,5,Champions
+C01568,134,4,634.0,4,5,5,Champions
+C03215,133,1,51.58,4,1,1,New / Promising
+C02142,133,1,92.46,4,2,2,New / Promising
+C01816,133,1,161.79,4,2,3,New / Promising
+C00163,133,1,285.07,4,3,4,Loyal
+C02823,133,1,419.38,4,3,4,Loyal
+C00929,133,2,67.77,4,3,2,Loyal
+C02139,133,3,231.85,4,5,3,Champions
+C03117,133,3,1032.43,4,5,5,Champions
+C02159,133,4,449.36,4,5,5,Champions
+C02002,132,1,49.2,4,1,1,New / Promising
+C00314,132,1,448.95,4,3,5,Loyal
+C01548,132,2,269.81,4,4,4,Champions
+C01671,132,2,380.18,4,4,4,Champions
+C04311,132,3,64.31,4,5,2,Champions
+C03328,132,3,414.37,4,5,4,Champions
+C03703,132,3,1126.97,4,5,5,Champions
+C01917,131,1,55.44,4,1,1,New / Promising
+C05533,131,1,65.49,4,2,2,New / Promising
+C02984,131,1,65.71,4,2,2,New / Promising
+C00585,131,1,92.21,4,2,2,New / Promising
+C03002,131,1,293.36,4,3,4,Loyal
+C05517,131,1,315.91,4,3,4,Loyal
+C03664,131,1,623.61,4,3,5,Loyal
+C05455,131,2,96.39,4,3,2,Loyal
+C04529,131,2,109.44,4,3,2,Loyal
+C01670,131,2,407.52,4,4,4,Champions
+C01127,131,2,470.18,4,4,5,Champions
+C01000,131,2,886.63,4,5,5,Champions
+C02645,131,3,754.39,4,5,5,Champions
+C04791,131,4,1366.25,4,5,5,Champions
+C02845,130,1,15.68,4,1,1,New / Promising
+C04012,130,1,76.08,4,2,2,New / Promising
+C03902,130,1,111.0,4,2,2,New / Promising
+C01979,130,1,147.3,4,2,3,New / Promising
+C01885,130,2,85.17,4,3,2,Loyal
+C02841,130,2,326.73,4,4,4,Champions
+C02181,130,2,409.45,4,4,4,Champions
+C00456,130,2,616.34,4,4,5,Champions
+C03542,130,3,568.34,4,5,5,Champions
+C02055,129,1,59.05,4,1,2,New / Promising
+C04259,129,1,269.84,4,3,4,Loyal
+C04268,129,1,364.15,4,3,4,Loyal
+C05871,129,2,44.79,4,3,1,Loyal
+C00061,129,2,59.72,4,3,2,Loyal
+C03858,129,2,282.4,4,4,4,Champions
+C04894,129,2,376.07,4,4,4,Champions
+C01435,129,3,175.25,4,5,3,Champions
+C01603,129,4,669.8,4,5,5,Champions
+C01009,128,1,20.06,4,1,1,New / Promising
+C04724,128,1,46.23,4,1,1,New / Promising
+C02528,128,2,56.66,4,3,2,Loyal
+C05331,128,2,89.96,4,3,2,Loyal
+C02509,128,2,96.58,4,3,2,Loyal
+C02643,128,2,104.95,4,3,2,Loyal
+C03837,128,2,502.64,4,4,5,Champions
+C05896,127,1,59.77,4,1,2,New / Promising
+C04531,127,1,316.12,4,3,4,Loyal
+C02053,127,1,335.59,4,3,4,Loyal
+C01410,127,1,355.62,4,3,4,Loyal
+C03529,127,2,46.67,4,3,1,Loyal
+C04657,127,2,116.69,4,3,2,Loyal
+C03930,127,2,132.67,4,3,3,Loyal
+C05305,127,2,282.35,4,4,4,Champions
+C05587,127,2,814.27,4,5,5,Champions
+C04744,127,3,188.29,4,5,3,Champions
+C01285,127,3,1027.65,4,5,5,Champions
+C04516,126,1,53.74,4,1,1,New / Promising
+C05800,126,1,57.08,4,1,2,New / Promising
+C03197,126,1,155.19,4,2,3,New / Promising
+C00545,126,1,784.74,4,3,5,Loyal
+C02616,126,2,253.09,4,4,4,Champions
+C03229,126,2,464.89,4,4,5,Champions
+C01887,125,1,43.26,4,1,1,New / Promising
+C01817,125,2,92.73,4,3,2,Loyal
+C03629,125,2,211.32,4,4,3,Champions
+C02624,125,2,665.73,4,4,5,Champions
+C05615,125,2,832.81,4,5,5,Champions
+C05306,124,1,169.02,4,2,3,New / Promising
+C01780,124,2,457.48,4,4,5,Champions
+C01158,124,3,431.19,4,5,4,Champions
+C00197,124,3,537.89,4,5,5,Champions
+C00319,123,1,99.83,4,2,2,New / Promising
+C04235,123,1,131.19,4,2,3,New / Promising
+C02183,123,1,160.0,4,2,3,New / Promising
+C03161,123,2,130.4,4,3,3,Loyal
+C04207,123,2,159.76,4,4,3,Champions
+C00063,123,2,164.84,4,4,3,Champions
+C00911,123,2,398.36,4,4,4,Champions
+C05574,122,1,29.36,4,1,1,New / Promising
+C00567,122,1,111.45,4,2,2,New / Promising
+C01404,122,1,302.15,4,3,4,Loyal
+C00719,122,1,352.83,4,3,4,Loyal
+C05337,122,1,414.9,4,3,4,Loyal
+C05357,122,2,114.14,4,3,2,Loyal
+C05883,122,2,300.82,4,4,4,Champions
+C02529,122,3,205.8,4,5,3,Champions
+C01341,122,3,762.44,4,5,5,Champions
+C00620,121,2,203.94,4,4,3,Champions
+C01076,121,4,402.21,4,5,4,Champions
+C05125,120,1,7.63,4,1,1,New / Promising
+C00640,120,1,37.0,4,1,1,New / Promising
+C01298,120,2,185.74,4,4,3,Champions
+C03760,120,2,309.14,4,4,4,Champions
+C05443,120,2,357.25,4,4,4,Champions
+C03845,120,2,440.85,4,4,4,Champions
+C01530,120,2,459.53,4,4,5,Champions
+C02503,119,1,277.63,4,3,4,Loyal
+C02856,119,2,348.6,4,4,4,Champions
+C04902,119,2,368.33,4,4,4,Champions
+C04273,119,3,349.59,4,5,4,Champions
+C04562,118,1,15.01,4,1,1,New / Promising
+C05489,118,1,23.42,4,1,1,New / Promising
+C03105,118,1,75.4,4,2,2,New / Promising
+C01217,118,1,143.45,4,2,3,New / Promising
+C00054,118,1,299.19,4,3,4,Loyal
+C04238,118,2,97.0,4,3,2,Loyal
+C05539,118,2,138.5,4,3,3,Loyal
+C03183,118,2,199.58,4,4,3,Champions
+C00202,118,2,292.86,4,4,4,Champions
+C01244,118,2,421.81,4,4,4,Champions
+C02934,118,2,447.51,4,4,5,Champions
+C03506,118,2,751.3,4,4,5,Champions
+C03569,118,2,869.64,4,5,5,Champions
+C00584,118,3,233.56,4,5,3,Champions
+C02208,118,3,331.44,4,5,4,Champions
+C02079,118,4,444.37,4,5,4,Champions
+C02359,117,2,129.07,4,3,2,Loyal
+C01799,117,2,289.68,4,4,4,Champions
+C03613,117,2,599.8,4,4,5,Champions
+C04649,117,3,260.89,4,5,4,Champions
+C00783,117,4,230.79,4,5,3,Champions
+C01446,116,1,19.72,4,1,1,New / Promising
+C00149,116,1,112.13,4,2,2,New / Promising
+C01811,116,1,293.92,4,3,4,Loyal
+C00923,116,2,299.9,4,4,4,Champions
+C00975,116,2,404.92,4,4,4,Champions
+C00753,116,2,481.31,4,4,5,Champions
+C01226,116,3,758.98,4,5,5,Champions
+C05174,115,1,12.25,4,1,1,New / Promising
+C04403,115,1,506.63,4,3,5,Loyal
+C00589,115,2,141.55,4,3,3,Loyal
+C03037,115,2,281.57,4,4,4,Champions
+C04926,115,2,284.4,4,4,4,Champions
+C00953,115,3,419.24,4,5,4,Champions
+C05188,115,3,809.73,4,5,5,Champions
+C05254,115,4,299.41,4,5,4,Champions
+C03060,115,4,395.05,4,5,4,Champions
+C05208,115,4,470.73,4,5,5,Champions
+C05058,114,1,82.32,4,2,2,New / Promising
+C04070,114,1,838.76,4,3,5,Loyal
+C01795,114,2,133.38,4,3,3,Loyal
+C05521,114,2,208.25,4,4,3,Champions
+C04631,114,3,135.42,4,5,3,Champions
+C02370,114,3,623.16,4,5,5,Champions
+C02118,114,5,781.85,4,5,5,Champions
+C00702,113,1,20.6,4,1,1,New / Promising
+C05370,113,1,39.3,4,1,1,New / Promising
+C05633,113,1,50.8,4,1,1,New / Promising
+C00228,113,1,87.07,4,2,2,New / Promising
+C05989,113,1,186.18,4,2,3,New / Promising
+C04627,113,1,214.34,4,2,3,New / Promising
+C00091,113,2,101.83,4,3,2,Loyal
+C05717,113,2,284.63,4,4,4,Champions
+C03069,113,3,283.5,4,5,4,Champions
+C03970,113,3,486.22,4,5,5,Champions
+C04823,112,1,21.02,4,1,1,New / Promising
+C00605,112,1,21.23,4,1,1,New / Promising
+C02389,112,1,64.21,4,2,2,New / Promising
+C00034,112,2,206.76,4,4,3,Champions
+C05484,112,2,281.37,4,4,4,Champions
+C03427,112,2,284.87,4,4,4,Champions
+C04277,111,1,32.71,4,1,1,New / Promising
+C02536,111,1,43.92,4,1,1,New / Promising
+C03226,111,1,46.23,4,1,1,New / Promising
+C02283,111,1,46.38,4,1,1,New / Promising
+C05042,111,1,69.74,4,2,2,New / Promising
+C02273,111,1,76.39,4,2,2,New / Promising
+C03752,111,1,123.42,4,2,2,New / Promising
+C05922,111,1,351.16,4,3,4,Loyal
+C04874,111,2,168.19,4,4,3,Champions
+C00591,111,2,367.9,4,4,4,Champions
+C02046,111,2,578.94,4,4,5,Champions
+C01593,111,3,275.44,4,5,4,Champions
+C00036,111,3,578.26,4,5,5,Champions
+C04723,111,4,711.59,4,5,5,Champions
+C01280,111,5,205.26,4,5,3,Champions
+C03158,110,1,30.06,4,1,1,New / Promising
+C02102,110,1,34.43,4,1,1,New / Promising
+C04965,110,1,38.06,4,1,1,New / Promising
+C01595,110,1,39.39,4,1,1,New / Promising
+C01706,110,1,53.33,4,1,1,New / Promising
+C02485,110,1,85.02,4,2,2,New / Promising
+C03990,110,2,32.83,4,3,1,Loyal
+C02997,110,3,178.35,4,5,3,Champions
+C02565,109,1,7.52,4,1,1,New / Promising
+C03208,109,1,8.36,4,1,1,New / Promising
+C04219,109,1,29.32,4,1,1,New / Promising
+C02314,109,1,50.66,4,1,1,New / Promising
+C00322,109,1,1000.23,4,3,5,Loyal
+C00693,109,2,52.93,4,3,1,Loyal
+C03711,109,2,177.92,4,4,3,Champions
+C04764,109,2,216.66,4,4,3,Champions
+C02890,109,2,632.99,4,4,5,Champions
+C04957,109,3,752.72,4,5,5,Champions
+C05797,109,3,1863.62,4,5,5,Champions
+C01330,109,4,188.53,4,5,3,Champions
+C01594,108,1,49.72,4,1,1,New / Promising
+C03464,108,1,85.25,4,2,2,New / Promising
+C01013,108,1,165.4,4,2,3,New / Promising
+C00921,108,1,171.81,4,2,3,New / Promising
+C02814,108,1,198.54,4,2,3,New / Promising
+C01457,108,2,103.5,4,3,2,Loyal
+C03414,108,2,193.79,4,4,3,Champions
+C00407,108,2,1302.07,4,5,5,Champions
+C04297,108,3,353.18,4,5,4,Champions
+C04510,107,1,15.87,4,1,1,New / Promising
+C02010,107,1,19.65,4,1,1,New / Promising
+C02012,107,1,44.3,4,1,1,New / Promising
+C00327,107,1,88.6,4,2,2,New / Promising
+C05414,107,1,88.96,4,2,2,New / Promising
+C03405,107,1,313.89,4,3,4,Loyal
+C03097,107,2,207.35,4,4,3,Champions
+C02364,107,2,455.47,4,4,5,Champions
+C02319,107,2,975.67,4,5,5,Champions
+C00831,107,3,152.45,4,5,3,Champions
+C03643,107,3,202.81,4,5,3,Champions
+C03313,107,3,348.09,4,5,4,Champions
+C00838,107,3,417.87,4,5,4,Champions
+C04954,107,4,641.72,4,5,5,Champions
+C03007,106,1,16.04,4,1,1,New / Promising
+C00884,106,1,142.21,4,2,3,New / Promising
+C00081,106,1,160.76,4,2,3,New / Promising
+C02582,106,2,86.26,4,3,2,Loyal
+C02926,106,2,437.32,4,4,4,Champions
+C05933,106,3,716.72,4,5,5,Champions
+C01998,105,1,364.15,4,3,4,Loyal
+C03410,105,2,133.3,4,3,3,Loyal
+C01128,105,2,689.1,4,4,5,Champions
+C01268,105,3,94.8,4,5,2,Champions
+C05500,105,3,302.74,4,5,4,Champions
+C01559,105,4,240.84,4,5,3,Champions
+C01902,105,4,466.47,4,5,5,Champions
+C03122,105,5,386.7,4,5,4,Champions
+C03802,104,1,10.3,4,1,1,New / Promising
+C03214,104,1,13.51,4,1,1,New / Promising
+C03291,104,1,30.06,4,1,1,New / Promising
+C03356,104,1,32.37,4,1,1,New / Promising
+C01234,104,1,38.52,4,1,1,New / Promising
+C02795,104,1,184.48,4,2,3,New / Promising
+C03198,104,1,419.38,4,3,4,Loyal
+C03030,104,2,692.07,4,4,5,Champions
+C04830,104,3,486.12,4,5,5,Champions
+C05991,103,1,15.74,4,1,1,New / Promising
+C01501,103,1,69.66,4,2,2,New / Promising
+C05041,103,1,130.0,4,2,2,New / Promising
+C05524,103,1,273.43,4,3,4,Loyal
+C02028,103,1,785.06,4,3,5,Loyal
+C02507,103,2,34.04,4,3,1,Loyal
+C00511,103,2,115.98,4,3,2,Loyal
+C01344,103,2,123.3,4,3,2,Loyal
+C02176,103,2,245.23,4,4,4,Champions
+C00718,102,1,81.53,4,2,2,New / Promising
+C02133,102,1,147.12,4,2,3,New / Promising
+C05935,102,2,146.88,4,4,3,Champions
+C03774,102,2,161.83,4,4,3,Champions
+C05478,102,2,163.79,4,4,3,Champions
+C00153,101,1,6.25,4,1,1,New / Promising
+C02096,101,1,53.47,4,1,1,New / Promising
+C05677,101,1,99.2,4,2,2,New / Promising
+C02846,101,1,129.02,4,2,2,New / Promising
+C04802,101,1,145.07,4,2,3,New / Promising
+C01332,101,2,129.68,4,3,2,Loyal
+C01391,101,2,329.02,4,4,4,Champions
+C01836,101,3,104.83,4,5,2,Champions
+C00349,100,1,5.64,4,1,1,New / Promising
+C05505,100,1,269.61,4,3,4,Loyal
+C04881,100,2,168.79,4,4,3,Champions
+C03790,100,2,366.77,4,4,4,Champions
+C01398,100,2,432.42,4,4,4,Champions
+C01634,100,3,534.18,4,5,5,Champions
+C04580,100,4,934.26,4,5,5,Champions
+C00239,99,1,180.12,4,2,3,New / Promising
+C05857,99,1,208.88,4,2,3,New / Promising
+C01383,99,1,228.18,4,2,3,New / Promising
+C01171,99,1,259.93,4,3,4,Loyal
+C00888,99,1,273.43,4,3,4,Loyal
+C04558,99,2,531.87,4,4,5,Champions
+C05842,99,4,1224.8,4,5,5,Champions
+C01853,98,1,9.92,4,1,1,New / Promising
+C04560,98,1,59.41,4,1,2,New / Promising
+C00465,98,1,76.06,4,2,2,New / Promising
+C03059,98,1,179.77,4,2,3,New / Promising
+C05046,98,1,412.2,4,3,4,Loyal
+C02559,98,1,992.08,4,3,5,Loyal
+C02090,98,2,235.97,4,4,3,Champions
+C02933,98,2,298.23,4,4,4,Champions
+C02705,98,2,345.78,4,4,4,Champions
+C01387,98,2,493.81,4,4,5,Champions
+C05586,98,3,388.86,4,5,4,Champions
+C05613,98,4,615.43,4,5,5,Champions
+C04655,98,4,647.62,4,5,5,Champions
+C05582,98,4,1012.66,4,5,5,Champions
+C00947,97,1,14.14,4,1,1,New / Promising
+C01863,97,1,55.24,4,1,1,New / Promising
+C04126,97,1,70.63,4,2,2,New / Promising
+C02523,97,1,179.78,4,2,3,New / Promising
+C01426,97,1,203.89,4,2,3,New / Promising
+C02969,97,2,107.81,4,3,2,Loyal
+C03552,97,2,148.12,4,4,3,Champions
+C00519,97,2,504.16,4,4,5,Champions
+C02512,97,4,359.72,4,5,4,Champions
+C05787,97,4,823.15,4,5,5,Champions
+C00928,97,5,795.19,4,5,5,Champions
+C01204,96,1,51.44,4,1,1,New / Promising
+C05096,96,1,171.88,4,2,3,New / Promising
+C02099,96,2,83.63,4,3,2,Loyal
+C04500,96,2,422.35,4,4,4,Champions
+C05179,96,3,740.2,4,5,5,Champions
+C02422,96,4,552.26,4,5,5,Champions
+C02764,95,1,7.47,4,1,1,New / Promising
+C04453,95,1,18.54,4,1,1,New / Promising
+C02247,95,1,59.41,4,1,2,New / Promising
+C02510,95,1,135.78,4,2,3,New / Promising
+C03951,95,1,157.73,4,2,3,New / Promising
+C01067,95,1,237.15,4,2,3,New / Promising
+C00510,95,2,45.73,4,3,1,Loyal
+C05348,95,3,222.61,4,5,3,Champions
+C02956,95,3,433.98,4,5,4,Champions
+C00331,94,1,11.16,4,1,1,New / Promising
+C00573,94,1,111.08,4,2,2,New / Promising
+C04110,94,1,304.59,4,3,4,Loyal
+C05093,94,1,658.25,4,3,5,Loyal
+C05719,94,1,1198.96,4,3,5,Loyal
+C00891,94,2,90.64,4,3,2,Loyal
+C05897,94,2,118.89,4,3,2,Loyal
+C00715,94,2,130.17,4,3,2,Loyal
+C02450,94,2,197.39,4,4,3,Champions
+C01120,94,2,396.8,4,4,4,Champions
+C02939,94,3,175.04,4,5,3,Champions
+C03637,94,3,274.75,4,5,4,Champions
+C02937,94,3,279.8,4,5,4,Champions
+C00732,93,1,43.26,4,1,1,New / Promising
+C04615,93,1,65.64,4,2,2,New / Promising
+C00816,93,1,215.82,4,2,3,New / Promising
+C04210,93,1,251.63,4,3,4,Loyal
+C00459,93,1,1037.08,4,3,5,Loyal
+C05464,93,2,192.3,4,4,3,Champions
+C04324,93,3,252.2,4,5,4,Champions
+C00204,93,4,1447.32,4,5,5,Champions
+C00104,92,1,26.42,4,1,1,New / Promising
+C01247,92,1,54.06,4,1,1,New / Promising
+C02551,92,1,77.9,4,2,2,New / Promising
+C03399,92,2,14.87,4,3,1,Loyal
+C01097,92,2,122.17,4,3,2,Loyal
+C05571,92,2,210.29,4,4,3,Champions
+C02531,92,2,433.8,4,4,4,Champions
+C01973,92,3,146.69,4,5,3,Champions
+C04208,92,3,556.59,4,5,5,Champions
+C01881,92,5,772.02,4,5,5,Champions
+C03440,91,1,27.25,4,1,1,New / Promising
+C03128,91,1,34.43,4,1,1,New / Promising
+C04075,91,1,46.23,4,1,1,New / Promising
+C03476,91,1,53.86,4,1,1,New / Promising
+C03508,91,1,107.34,4,2,2,New / Promising
+C03385,91,1,126.83,4,2,2,New / Promising
+C02164,91,1,147.63,4,2,3,New / Promising
+C05302,91,1,159.69,4,2,3,New / Promising
+C01702,91,2,38.16,4,3,1,Loyal
+C02922,91,2,248.78,4,4,4,Champions
+C04792,91,2,756.19,4,4,5,Champions
+C00742,91,3,302.73,4,5,4,Champions
+C04200,91,4,243.18,4,5,4,Champions
+C05167,91,4,529.03,4,5,5,Champions
+C02375,91,4,549.46,4,5,5,Champions
+C00670,91,4,854.51,4,5,5,Champions
+C03485,90,1,16.19,4,1,1,New / Promising
+C04710,90,1,17.99,4,1,1,New / Promising
+C04797,90,1,38.95,4,1,1,New / Promising
+C04997,90,1,59.71,4,1,2,New / Promising
+C05540,90,1,64.24,4,2,2,New / Promising
+C02112,90,1,246.84,4,3,4,Loyal
+C05642,90,2,163.57,4,4,3,Champions
+C05088,90,2,227.07,4,4,3,Champions
+C02739,90,2,448.8,4,4,5,Champions
+C03154,90,2,606.2,4,4,5,Champions
+C02420,90,3,274.93,4,5,4,Champions
+C04296,89,1,19.03,4,1,1,New / Promising
+C05219,89,1,87.72,4,2,2,New / Promising
+C04028,89,1,120.66,4,2,2,New / Promising
+C02701,89,1,132.35,4,2,3,New / Promising
+C01034,89,1,160.76,4,2,3,New / Promising
+C00703,89,1,209.22,4,2,3,New / Promising
+C01421,89,1,225.21,4,2,3,New / Promising
+C03979,89,1,254.99,4,3,4,Loyal
+C04610,89,1,777.48,4,3,5,Loyal
+C03916,89,2,87.55,4,3,2,Loyal
+C04004,89,2,118.06,4,3,2,Loyal
+C03730,89,2,179.61,4,4,3,Champions
+C04729,89,2,190.34,4,4,3,Champions
+C05681,89,2,349.68,4,4,4,Champions
+C05804,89,2,385.96,4,4,4,Champions
+C02874,89,2,497.83,4,4,5,Champions
+C05602,89,3,429.73,4,5,4,Champions
+C00418,88,1,6.64,4,1,1,New / Promising
+C03449,88,1,17.13,4,1,1,New / Promising
+C01492,88,1,234.13,4,2,3,New / Promising
+C01350,88,2,82.38,4,3,2,Loyal
+C04127,88,4,1005.68,4,5,5,Champions
+C01098,88,4,1211.23,4,5,5,Champions
+C01408,87,1,9.73,4,1,1,New / Promising
+C02200,87,1,80.79,4,2,2,New / Promising
+C00077,87,1,91.9,4,2,2,New / Promising
+C03549,87,1,263.73,4,3,4,Loyal
+C03839,87,1,400.28,4,3,4,Loyal
+C04213,87,2,38.16,4,3,1,Loyal
+C00667,87,2,127.12,4,3,2,Loyal
+C03832,86,1,7.47,4,1,1,New / Promising
+C03170,86,1,15.24,4,1,1,New / Promising
+C02482,86,1,44.83,4,1,1,New / Promising
+C01275,86,1,146.39,4,2,3,New / Promising
+C00068,86,1,178.65,4,2,3,New / Promising
+C01549,86,2,99.67,4,3,2,Loyal
+C03606,86,2,209.26,4,4,3,Champions
+C05220,86,2,235.08,4,4,3,Champions
+C04178,86,2,297.03,4,4,4,Champions
+C04066,86,2,403.87,4,4,4,Champions
+C02996,86,2,699.15,4,4,5,Champions
+C02210,86,3,183.31,4,5,3,Champions
+C02958,85,1,56.44,4,1,2,New / Promising
+C00053,85,1,59.71,4,1,2,New / Promising
+C03944,85,1,73.72,4,2,2,New / Promising
+C03960,85,1,242.47,4,3,3,Loyal
+C00813,85,1,257.06,4,3,4,Loyal
+C01512,85,2,130.86,4,3,3,Loyal
+C01450,85,2,195.61,4,4,3,Champions
+C01339,85,2,342.33,4,4,4,Champions
+C03535,85,2,433.88,4,4,4,Champions
+C02720,85,3,411.86,4,5,4,Champions
+C02494,85,3,543.02,4,5,5,Champions
+C00337,84,1,26.93,4,1,1,New / Promising
+C05481,84,1,91.9,4,2,2,New / Promising
+C03850,84,1,114.33,4,2,2,New / Promising
+C04193,84,1,204.36,4,2,3,New / Promising
+C02240,84,2,162.65,4,4,3,Champions
+C05652,84,2,288.61,4,4,4,Champions
+C05101,84,2,323.22,4,4,4,Champions
+C02897,84,2,346.78,4,4,4,Champions
+C04909,84,2,395.21,4,4,4,Champions
+C05480,84,2,403.35,4,4,4,Champions
+C00359,84,2,618.57,4,4,5,Champions
+C00363,84,4,363.7,4,5,4,Champions
+C04295,84,4,367.42,4,5,4,Champions
+C04229,83,1,10.81,4,1,1,New / Promising
+C02337,83,1,56.44,4,1,2,New / Promising
+C04362,83,1,183.78,4,2,3,New / Promising
+C04022,83,1,330.41,4,3,4,Loyal
+C00340,83,1,621.16,4,3,5,Loyal
+C00910,83,2,85.99,4,3,2,Loyal
+C00009,83,2,183.22,4,4,3,Champions
+C05243,83,2,526.7,4,4,5,Champions
+C03818,83,2,543.55,4,4,5,Champions
+C01193,83,4,207.33,4,5,3,Champions
+C01865,83,4,644.89,4,5,5,Champions
+C05680,82,1,26.93,4,1,1,New / Promising
+C02115,82,1,103.7,4,2,2,New / Promising
+C02671,82,1,168.37,4,2,3,New / Promising
+C05627,82,1,389.97,4,3,4,Loyal
+C04267,82,1,409.99,4,3,4,Loyal
+C01017,82,2,171.0,4,4,3,Champions
+C02875,82,2,655.95,4,4,5,Champions
+C02443,82,4,314.24,4,5,4,Champions
+C05193,82,7,983.34,4,5,5,Champions
+C01586,81,1,42.19,4,1,1,New / Promising
+C03301,81,1,47.87,4,1,1,New / Promising
+C03428,81,1,105.11,4,2,2,New / Promising
+C00037,81,1,123.42,4,2,2,New / Promising
+C05769,81,1,135.31,4,2,3,New / Promising
+C02658,81,1,183.47,4,2,3,New / Promising
+C03047,81,2,88.3,4,3,2,Loyal
+C03294,81,2,219.82,4,4,3,Champions
+C05905,81,2,345.27,4,4,4,Champions
+C00529,81,2,415.85,4,4,4,Champions
+C02075,81,2,452.41,4,4,5,Champions
+C00850,81,2,768.66,4,4,5,Champions
+C02148,80,1,9.33,4,1,1,New / Promising
+C00008,80,1,31.45,4,1,1,New / Promising
+C02198,80,1,35.05,4,1,1,New / Promising
+C02358,80,1,55.71,4,1,1,New / Promising
+C04123,80,1,55.73,4,1,1,New / Promising
+C04005,80,1,73.01,4,2,2,New / Promising
+C02376,80,1,112.88,4,2,2,New / Promising
+C05176,80,1,168.42,4,2,3,New / Promising
+C04377,80,1,259.69,4,3,4,Loyal
+C01333,80,1,599.84,4,3,5,Loyal
+C04945,80,2,25.91,4,3,1,Loyal
+C04400,80,2,77.4,4,3,2,Loyal
+C03422,80,2,130.18,4,3,3,Loyal
+C03074,80,2,163.65,4,4,3,Champions
+C03483,80,2,168.15,4,4,3,Champions
+C01069,80,2,240.52,4,4,3,Champions
+C04642,80,3,304.07,4,5,4,Champions
+C04970,80,3,333.49,4,5,4,Champions
+C04163,80,3,412.12,4,5,4,Champions
+C01557,80,5,446.35,4,5,5,Champions
+C03983,79,1,29.36,4,1,1,New / Promising
+C01644,79,1,35.15,4,1,1,New / Promising
+C01619,79,1,46.13,4,1,1,New / Promising
+C05152,79,1,50.79,4,1,1,New / Promising
+C00216,79,1,100.35,4,2,2,New / Promising
+C04964,79,1,105.07,4,2,2,New / Promising
+C03116,79,1,105.96,4,2,2,New / Promising
+C03896,79,1,120.44,4,2,2,New / Promising
+C04108,79,2,461.66,4,4,5,Champions
+C01132,79,3,171.35,4,5,3,Champions
+C01215,78,1,64.65,4,2,2,New / Promising
+C01309,78,1,76.56,4,2,2,New / Promising
+C01813,78,1,279.01,4,3,4,Loyal
+C04801,78,2,40.67,4,3,1,Loyal
+C05666,78,2,188.44,4,4,3,Champions
+C00093,78,2,340.1,4,4,4,Champions
+C05295,78,2,621.26,4,4,5,Champions
+C00687,78,3,353.95,4,5,4,Champions
+C02516,78,4,574.61,4,5,5,Champions
+C00743,78,4,1252.62,4,5,5,Champions
+C05265,77,1,16.72,4,1,1,New / Promising
+C05240,77,1,73.43,4,2,2,New / Promising
+C03206,77,1,122.06,4,2,2,New / Promising
+C04274,77,1,133.41,4,2,3,New / Promising
+C02007,77,1,317.02,4,3,4,Loyal
+C03349,77,1,351.44,4,3,4,Loyal
+C00914,77,2,97.65,4,3,2,Loyal
+C00948,77,2,154.9,4,4,3,Champions
+C05384,77,2,192.76,4,4,3,Champions
+C00976,76,1,11.21,4,1,1,New / Promising
+C04656,76,1,66.62,4,2,2,New / Promising
+C04689,76,1,222.01,4,2,3,New / Promising
+C03353,76,1,367.56,4,3,4,Loyal
+C00758,76,1,468.26,4,3,5,Loyal
+C04112,76,2,466.97,4,4,5,Champions
+C05523,76,3,274.98,4,5,4,Champions
+C01195,76,4,853.61,4,5,5,Champions
+C00423,75,1,15.97,4,1,1,New / Promising
+C01752,75,1,83.03,4,2,2,New / Promising
+C05943,75,1,122.78,4,2,2,New / Promising
+C05501,75,1,478.17,4,3,5,Loyal
+C02723,75,2,174.02,4,4,3,Champions
+C04198,75,2,196.75,4,4,3,Champions
+C05343,75,2,377.0,4,4,4,Champions
+C02679,75,3,182.7,4,5,3,Champions
+C03094,75,3,224.75,4,5,3,Champions
+C02195,74,1,86.52,4,2,2,New / Promising
+C04765,74,1,123.9,4,2,2,New / Promising
+C00968,74,1,195.28,4,2,3,New / Promising
+C00210,74,1,346.47,4,3,4,Loyal
+C05762,74,2,61.63,4,3,2,Loyal
+C02518,74,2,93.15,4,3,2,Loyal
+C05947,74,2,106.36,4,3,2,Loyal
+C02876,74,2,267.32,4,4,4,Champions
+C03841,74,2,1109.55,4,5,5,Champions
+C01903,74,3,784.12,4,5,5,Champions
+C02983,74,4,1457.7,4,5,5,Champions
+C01392,73,1,36.2,4,1,1,New / Promising
+C05728,73,1,105.05,4,2,2,New / Promising
+C04287,73,1,156.49,4,2,3,New / Promising
+C00854,73,1,186.02,4,2,3,New / Promising
+C02066,73,1,568.94,4,3,5,Loyal
+C03431,73,3,213.22,4,5,3,Champions
+C01534,73,3,250.01,4,5,4,Champions
+C01358,72,1,16.04,4,1,1,New / Promising
+C05145,72,1,29.32,4,1,1,New / Promising
+C05427,72,1,69.66,4,2,2,New / Promising
+C00896,72,1,92.46,4,2,2,New / Promising
+C04960,72,1,610.07,4,3,5,Loyal
+C00778,72,2,26.76,4,3,1,Loyal
+C02603,72,2,1352.49,4,5,5,Champions
+C02411,72,2,1440.63,4,5,5,Champions
+C01480,71,1,22.27,4,1,1,New / Promising
+C05157,71,1,26.56,4,1,1,New / Promising
+C00922,71,1,76.06,4,2,2,New / Promising
+C01015,71,1,96.57,4,2,2,New / Promising
+C05421,71,2,300.56,4,4,4,Champions
+C01232,71,3,330.86,4,5,4,Champions
+C04809,70,1,29.36,4,1,1,New / Promising
+C05120,70,1,97.58,4,2,2,New / Promising
+C03765,70,1,99.0,4,2,2,New / Promising
+C01336,70,1,124.19,4,2,2,New / Promising
+C04050,70,1,138.49,4,2,3,New / Promising
+C04546,70,1,367.56,4,3,4,Loyal
+C03822,70,1,486.2,4,3,5,Loyal
+C01054,70,2,132.77,4,3,3,Loyal
+C05512,70,2,147.29,4,4,3,Champions
+C02685,70,2,150.86,4,4,3,Champions
+C05531,70,2,206.87,4,4,3,Champions
+C01139,70,2,244.74,4,4,4,Champions
+C00853,69,1,12.76,4,1,1,New / Promising
+C03952,69,1,18.2,4,1,1,New / Promising
+C05079,69,1,30.06,4,1,1,New / Promising
+C02322,69,1,44.83,4,1,1,New / Promising
+C00230,69,1,238.86,4,2,3,New / Promising
+C05368,69,2,83.51,4,3,2,Loyal
+C00439,69,2,172.29,4,4,3,Champions
+C00836,69,2,391.08,4,4,4,Champions
+C00158,69,2,701.51,4,4,5,Champions
+C05346,69,3,658.92,4,5,5,Champions
+C00483,69,4,834.73,4,5,5,Champions
+C04535,69,4,1738.93,4,5,5,Champions
+C05861,68,1,19.93,4,1,1,New / Promising
+C02071,68,1,31.98,4,1,1,New / Promising
+C02388,68,1,59.13,4,1,2,New / Promising
+C04060,68,1,86.2,4,2,2,New / Promising
+C02284,68,1,87.36,4,2,2,New / Promising
+C02363,68,1,87.85,4,2,2,New / Promising
+C01314,68,1,575.94,4,3,5,Loyal
+C05435,68,2,47.83,4,3,1,Loyal
+C03776,68,2,382.36,4,4,4,Champions
+C02721,68,3,155.04,4,5,3,Champions
+C05856,68,3,161.08,4,5,3,Champions
+C05710,67,1,10.3,4,1,1,New / Promising
+C03112,67,1,13.28,4,1,1,New / Promising
+C05259,67,1,22.26,4,1,1,New / Promising
+C02711,67,1,115.76,4,2,2,New / Promising
+C01525,67,1,146.25,4,2,3,New / Promising
+C05614,67,2,159.52,4,4,3,Champions
+C03625,67,2,278.19,4,4,4,Champions
+C01035,67,2,387.34,4,4,4,Champions
+C03764,67,4,383.97,4,5,4,Champions
+C01325,66,1,31.73,4,1,1,New / Promising
+C03577,66,1,52.63,4,1,1,New / Promising
+C04988,66,1,138.57,4,2,3,New / Promising
+C03904,66,1,281.67,4,3,4,Loyal
+C03617,66,1,428.28,4,3,4,Loyal
+C05328,66,1,432.87,4,3,4,Loyal
+C05513,66,2,70.92,4,3,2,Loyal
+C03517,66,2,189.16,4,4,3,Champions
+C01287,66,2,647.75,4,4,5,Champions
+C03937,66,3,812.19,4,5,5,Champions
+C02078,66,4,503.92,4,5,5,Champions
+C03247,66,5,368.62,4,5,4,Champions
+C02592,66,5,604.64,4,5,5,Champions
+C04758,65,1,42.46,4,1,1,New / Promising
+C01655,65,1,45.73,4,1,1,New / Promising
+C00833,65,1,56.44,4,1,2,New / Promising
+C05893,65,1,73.89,4,2,2,New / Promising
+C04189,65,1,262.86,4,3,4,Loyal
+C05611,65,1,317.33,4,3,4,Loyal
+C02226,65,1,372.57,4,3,4,Loyal
+C05420,65,2,364.56,4,4,4,Champions
+C01681,65,3,178.96,4,5,3,Champions
+C01451,65,3,390.38,4,5,4,Champions
+C01323,64,1,104.19,4,2,2,New / Promising
+C04856,64,1,119.54,4,2,2,New / Promising
+C05995,64,1,152.12,4,2,3,New / Promising
+C03187,64,1,713.12,4,3,5,Loyal
+C03380,64,2,111.16,4,3,2,Loyal
+C04458,64,2,175.67,4,4,3,Champions
+C05163,64,2,258.21,4,4,4,Champions
+C03880,64,2,273.99,4,4,4,Champions
+C04057,64,2,280.85,4,4,4,Champions
+C03912,64,2,428.66,4,4,4,Champions
+C05854,64,3,97.49,4,5,2,Champions
+C04972,64,3,126.85,4,5,2,Champions
+C03171,64,3,198.4,4,5,3,Champions
+C01627,64,3,284.92,4,5,4,Champions
+C05013,64,3,933.11,4,5,5,Champions
+C04011,64,3,1228.46,4,5,5,Champions
+C01984,63,1,8.03,4,1,1,New / Promising
+C01711,63,1,91.46,4,2,2,New / Promising
+C03334,63,1,157.58,4,2,3,New / Promising
+C02794,63,1,311.05,4,3,4,Loyal
+C04045,63,1,334.46,4,3,4,Loyal
+C02686,63,2,42.6,4,3,1,Loyal
+C03296,63,2,375.14,4,4,4,Champions
+C04412,63,3,380.86,4,5,4,Champions
+C02501,62,1,16.04,4,1,1,New / Promising
+C03347,62,1,34.39,4,1,1,New / Promising
+C05735,62,1,44.69,4,1,1,New / Promising
+C02463,62,1,73.01,4,2,2,New / Promising
+C00460,62,1,91.46,4,2,2,New / Promising
+C02479,62,1,106.09,4,2,2,New / Promising
+C00535,62,1,106.66,4,2,2,New / Promising
+C04095,62,1,164.21,4,2,3,New / Promising
+C00352,62,1,236.41,4,2,3,New / Promising
+C00005,62,1,289.19,4,3,4,Loyal
+C02043,62,2,68.68,4,3,2,Loyal
+C01508,62,2,106.51,4,3,2,Loyal
+C03391,62,2,358.49,4,4,4,Champions
+C00782,62,3,273.36,4,5,4,Champions
+C02497,62,3,582.19,4,5,5,Champions
+C02505,61,1,10.56,4,1,1,New / Promising
+C02371,61,1,35.05,4,1,1,New / Promising
+C05608,61,1,43.4,4,1,1,New / Promising
+C05813,61,1,89.95,4,2,2,New / Promising
+C01888,61,1,136.7,4,2,3,New / Promising
+C04147,61,1,166.8,4,2,3,New / Promising
+C02964,61,2,114.86,4,3,2,Loyal
+C05637,61,2,158.14,4,4,3,Champions
+C02113,61,2,165.74,4,4,3,Champions
+C04024,61,2,286.86,4,4,4,Champions
+C05338,61,2,333.15,4,4,4,Champions
+C05997,61,2,500.59,4,4,5,Champions
+C01579,61,3,220.97,4,5,3,Champions
+C00404,61,3,513.04,4,5,5,Champions
+C01613,60,1,40.15,4,1,1,New / Promising
+C01669,60,1,75.52,4,2,2,New / Promising
+C05355,60,1,102.31,4,2,2,New / Promising
+C02058,60,1,254.91,4,3,4,Loyal
+C04820,60,1,313.1,4,3,4,Loyal
+C04739,60,2,31.57,4,3,1,Loyal
+C04143,60,2,361.21,4,4,4,Champions
+C04323,60,3,250.68,4,5,4,Champions
+C04446,60,3,340.51,4,5,4,Champions
+C02439,60,3,476.8,4,5,5,Champions
+C02620,60,4,187.14,4,5,3,Champions
+C04033,60,4,602.71,4,5,5,Champions
+C02091,59,1,11.87,4,1,1,New / Promising
+C00966,59,1,26.88,4,1,1,New / Promising
+C04850,59,1,39.87,4,1,1,New / Promising
+C03965,59,1,41.16,4,1,1,New / Promising
+C05532,59,1,62.76,4,2,2,New / Promising
+C05289,59,1,66.42,4,2,2,New / Promising
+C02349,59,1,68.45,4,2,2,New / Promising
+C05763,59,1,149.65,4,2,3,New / Promising
+C02803,59,1,160.36,4,2,3,New / Promising
+C03713,59,1,177.98,4,2,3,New / Promising
+C02653,59,2,101.66,4,3,2,Loyal
+C02162,59,2,142.72,4,3,3,Loyal
+C04511,59,2,171.02,4,4,3,Champions
+C02569,59,2,195.84,4,4,3,Champions
+C04673,59,2,309.04,4,4,4,Champions
+C03426,59,2,437.44,4,4,4,Champions
+C03739,59,3,1045.23,4,5,5,Champions
+C01569,59,4,559.59,4,5,5,Champions
+C02062,58,1,4.37,4,1,1,New / Promising
+C00484,58,1,12.59,4,1,1,New / Promising
+C00785,58,1,24.1,4,1,1,New / Promising
+C00365,58,1,33.75,4,1,1,New / Promising
+C00632,58,1,35.86,4,1,1,New / Promising
+C02628,58,1,41.29,4,1,1,New / Promising
+C04029,58,1,77.9,4,2,2,New / Promising
+C01802,58,1,105.86,4,2,2,New / Promising
+C05920,58,1,169.73,4,2,3,New / Promising
+C04883,58,1,253.51,4,3,4,Loyal
+C05718,58,1,315.87,4,3,4,Loyal
+C04702,58,1,391.96,4,3,4,Loyal
+C03425,58,1,415.85,4,3,4,Loyal
+C00041,58,2,54.24,4,3,1,Loyal
+C03056,58,2,122.79,4,3,2,Loyal
+C05246,58,2,351.49,4,4,4,Champions
+C00114,58,3,436.42,4,5,4,Champions
+C02303,58,3,1377.69,4,5,5,Champions
+C05373,58,4,844.87,4,5,5,Champions
+C02360,57,1,12.43,4,1,1,New / Promising
+C00490,57,1,19.33,4,1,1,New / Promising
+C04337,57,1,59.48,4,1,2,New / Promising
+C05976,57,1,120.07,4,2,2,New / Promising
+C04209,57,1,188.73,4,2,3,New / Promising
+C01123,57,1,204.24,4,2,3,New / Promising
+C01061,57,1,358.06,4,3,4,Loyal
+C02638,57,2,55.89,4,3,1,Loyal
+C02755,57,2,56.19,4,3,1,Loyal
+C02753,57,2,64.23,4,3,2,Loyal
+C01958,57,2,131.14,4,3,3,Loyal
+C01083,57,2,308.49,4,4,4,Champions
+C05626,57,2,442.63,4,4,4,Champions
+C05463,57,2,828.34,4,5,5,Champions
+C05520,57,3,125.99,4,5,2,Champions
+C02067,57,3,266.08,4,5,4,Champions
+C05485,57,4,267.72,4,5,4,Champions
+C05109,57,4,344.18,4,5,4,Champions
+C01046,56,1,21.96,4,1,1,New / Promising
+C01499,56,1,30.26,4,1,1,New / Promising
+C02392,56,1,31.16,4,1,1,New / Promising
+C00873,56,1,47.56,4,1,1,New / Promising
+C04161,56,1,53.86,4,1,1,New / Promising
+C00809,56,1,117.57,4,2,2,New / Promising
+C03260,56,1,133.94,4,2,3,New / Promising
+C03848,56,1,218.22,4,2,3,New / Promising
+C04815,56,1,377.07,4,3,4,Loyal
+C02425,56,1,509.0,4,3,5,Loyal
+C04876,56,2,71.18,4,3,2,Loyal
+C04648,56,2,260.89,4,4,4,Champions
+C04878,56,2,291.95,4,4,4,Champions
+C05498,56,2,726.56,4,4,5,Champions
+C05084,56,3,1735.8,4,5,5,Champions
+C00774,56,4,912.11,4,5,5,Champions
+C00563,55,1,16.63,4,1,1,New / Promising
+C02738,55,1,26.04,4,1,1,New / Promising
+C01599,55,1,30.56,4,1,1,New / Promising
+C05907,55,1,35.08,4,1,1,New / Promising
+C04202,55,1,49.54,4,1,1,New / Promising
+C05562,55,1,51.53,4,1,1,New / Promising
+C05284,55,1,131.42,4,2,3,New / Promising
+C00015,55,1,277.98,4,3,4,Loyal
+C00273,55,1,449.45,4,3,5,Loyal
+C01360,55,2,463.09,4,4,5,Champions
+C05049,55,2,526.49,4,4,5,Champions
+C03602,55,3,489.27,4,5,5,Champions
+C05638,54,1,21.08,4,1,1,New / Promising
+C03092,54,1,115.73,4,2,2,New / Promising
+C01989,54,1,164.56,4,2,3,New / Promising
+C03787,54,2,147.26,4,4,3,Champions
+C01677,54,2,282.64,4,4,4,Champions
+C00797,54,2,552.77,4,4,5,Champions
+C01842,54,2,730.48,4,4,5,Champions
+C03975,54,3,176.62,4,5,3,Champions
+C00570,54,4,917.29,4,5,5,Champions
+C00989,53,1,12.18,4,1,1,New / Promising
+C04197,53,1,29.36,4,1,1,New / Promising
+C00151,53,1,31.43,4,1,1,New / Promising
+C05790,53,1,193.98,4,2,3,New / Promising
+C00350,53,1,237.23,4,2,3,New / Promising
+C00658,53,1,259.43,4,3,4,Loyal
+C02885,53,2,84.29,4,3,2,Loyal
+C03803,53,2,113.14,4,3,2,Loyal
+C01582,53,2,207.54,4,4,3,Champions
+C01202,53,2,215.67,4,4,3,Champions
+C01091,53,2,249.77,4,4,4,Champions
+C03418,53,2,467.06,4,4,5,Champions
+C01041,53,2,590.59,4,4,5,Champions
+C05761,53,4,561.0,4,5,5,Champions
+C00748,53,4,1492.53,4,5,5,Champions
+C03232,52,1,23.52,4,1,1,New / Promising
+C05205,52,1,60.56,4,1,2,New / Promising
+C05776,52,1,66.06,4,2,2,New / Promising
+C04345,52,2,44.39,4,3,1,Loyal
+C05799,52,3,410.71,4,5,4,Champions
+C05440,52,3,923.99,4,5,5,Champions
+C02345,52,4,709.39,4,5,5,Champions
+C00577,51,1,11.49,4,1,1,New / Promising
+C04195,51,1,22.94,4,1,1,New / Promising
+C04595,51,1,23.56,4,1,1,New / Promising
+C01576,51,1,26.88,4,1,1,New / Promising
+C00035,51,1,32.69,4,1,1,New / Promising
+C04896,51,1,52.51,4,1,1,New / Promising
+C05988,51,1,83.81,4,2,2,New / Promising
+C03453,51,1,310.75,4,3,4,Loyal
+C00572,51,2,81.92,4,3,2,Loyal
+C04814,51,2,854.43,4,5,5,Champions
+C04087,51,3,150.49,4,5,3,Champions
+C00645,51,3,288.12,4,5,4,Champions
+C02409,51,3,1422.32,4,5,5,Champions
+C02405,50,1,6.72,4,1,1,New / Promising
+C05482,50,1,16.06,4,1,1,New / Promising
+C00814,50,1,42.46,4,1,1,New / Promising
+C00781,50,1,84.24,4,2,2,New / Promising
+C02785,50,1,527.26,4,3,5,Loyal
+C03891,50,2,22.17,4,3,1,Loyal
+C04544,50,2,149.08,4,4,3,Champions
+C00142,50,2,189.34,5,4,3,Champions
+C04498,50,2,216.08,5,4,3,Champions
+C02449,50,3,864.3,5,5,5,Champions
+C05509,50,3,1419.71,5,5,5,Champions
+C03004,50,4,191.56,5,5,3,Champions
+C05734,49,1,6.69,5,1,1,New / Promising
+C02354,49,1,14.45,5,1,1,New / Promising
+C01380,49,1,29.54,5,1,1,New / Promising
+C01119,49,1,38.91,5,1,1,New / Promising
+C00116,49,1,39.32,5,1,1,New / Promising
+C04551,49,1,42.15,5,1,1,New / Promising
+C01709,49,1,55.48,5,1,1,New / Promising
+C02660,49,1,65.21,5,2,2,New / Promising
+C03484,49,1,67.77,5,2,2,New / Promising
+C01438,49,1,72.05,5,2,2,New / Promising
+C01102,49,1,74.46,5,2,2,New / Promising
+C00100,49,1,126.84,5,2,2,New / Promising
+C00568,49,1,146.54,5,2,3,New / Promising
+C03131,49,1,157.93,5,2,3,New / Promising
+C05639,49,1,176.49,5,2,3,New / Promising
+C01036,49,1,260.8,5,3,4,Loyal
+C03138,49,1,333.63,5,3,4,Loyal
+C05560,49,2,50.64,5,3,1,Loyal
+C00169,49,2,106.82,5,3,2,Loyal
+C04038,49,2,244.75,5,4,4,Champions
+C01161,49,2,463.35,5,4,5,Champions
+C01864,49,3,139.04,5,5,3,Champions
+C04807,49,3,190.9,5,5,3,Champions
+C03155,48,1,5.99,5,1,1,New / Promising
+C00231,48,1,8.93,5,1,1,New / Promising
+C03421,48,1,25.39,5,1,1,New / Promising
+C04153,48,1,25.9,5,1,1,New / Promising
+C01088,48,1,69.02,5,2,2,New / Promising
+C01389,48,1,73.61,5,2,2,New / Promising
+C04982,48,1,128.65,5,2,2,New / Promising
+C05436,48,1,204.75,5,2,3,New / Promising
+C04845,48,1,244.65,5,3,4,Loyal
+C00622,48,1,335.5,5,3,4,Loyal
+C02331,48,1,374.61,5,3,4,Loyal
+C05450,48,2,54.75,5,3,1,Loyal
+C00870,48,2,93.66,5,3,2,Loyal
+C01305,48,2,162.86,5,4,3,Champions
+C04102,48,2,181.35,5,4,3,Champions
+C05294,48,2,301.03,5,4,4,Champions
+C03276,48,2,1462.28,5,5,5,Champions
+C03693,48,3,450.2,5,5,5,Champions
+C05202,48,3,491.71,5,5,5,Champions
+C00740,48,3,998.87,5,5,5,Champions
+C04018,48,4,284.72,5,5,4,Champions
+C01208,48,4,973.81,5,5,5,Champions
+C05808,48,4,985.47,5,5,5,Champions
+C02467,47,1,11.19,5,1,1,New / Promising
+C05494,47,1,51.62,5,1,1,New / Promising
+C05497,47,1,95.37,5,2,2,New / Promising
+C05361,47,1,102.87,5,2,2,New / Promising
+C01445,47,1,169.73,5,2,3,New / Promising
+C04966,47,1,543.2,5,3,5,Loyal
+C04462,47,2,41.19,5,3,1,Loyal
+C02991,47,2,83.21,5,3,2,Loyal
+C05431,47,2,107.77,5,3,2,Loyal
+C04658,47,2,128.95,5,3,2,Loyal
+C02214,47,2,159.44,5,4,3,Champions
+C05147,47,2,202.73,5,4,3,Champions
+C03738,47,2,299.01,5,4,4,Champions
+C00532,47,2,311.24,5,4,4,Champions
+C00067,47,2,329.42,5,4,4,Champions
+C01377,47,2,1178.52,5,5,5,Champions
+C01203,47,3,279.35,5,5,4,Champions
+C03343,47,4,793.98,5,5,5,Champions
+C00969,47,5,1361.16,5,5,5,Champions
+C03048,46,1,6.69,5,1,1,New / Promising
+C00372,46,1,10.62,5,1,1,New / Promising
+C05195,46,1,17.13,5,1,1,New / Promising
+C05075,46,1,18.48,5,1,1,New / Promising
+C04379,46,1,21.04,5,1,1,New / Promising
+C02522,46,1,47.99,5,1,1,New / Promising
+C02074,46,1,62.22,5,1,2,New / Promising
+C02801,46,1,73.52,5,2,2,New / Promising
+C00162,46,1,115.43,5,2,2,New / Promising
+C00527,46,1,160.41,5,2,3,New / Promising
+C03253,46,1,509.96,5,3,5,Loyal
+C05057,46,1,581.93,5,3,5,Loyal
+C00571,46,2,118.64,5,3,2,Loyal
+C01272,46,2,152.0,5,4,3,Champions
+C02732,46,2,250.81,5,4,4,Champions
+C02415,46,2,337.46,5,4,4,Champions
+C01750,46,2,350.51,5,4,4,Champions
+C02858,46,2,409.28,5,4,4,Champions
+C04904,46,3,207.46,5,5,3,Champions
+C04471,46,3,336.09,5,5,4,Champions
+C04055,46,3,483.59,5,5,5,Champions
+C05948,46,3,792.59,5,5,5,Champions
+C04104,46,3,1391.21,5,5,5,Champions
+C04300,45,1,21.62,5,1,1,New / Promising
+C00586,45,1,30.06,5,1,1,New / Promising
+C03337,45,1,137.53,5,2,3,New / Promising
+C02321,45,1,151.69,5,2,3,New / Promising
+C05003,45,1,180.5,5,2,3,New / Promising
+C01946,45,1,332.42,5,3,4,Loyal
+C00556,45,1,370.4,5,3,4,Loyal
+C05290,45,1,730.26,5,3,5,Loyal
+C00513,45,1,1070.23,5,3,5,Loyal
+C00276,45,2,107.29,5,3,2,Loyal
+C01527,45,2,125.75,5,3,2,Loyal
+C02437,45,2,143.12,5,3,3,Loyal
+C00417,45,2,151.79,5,4,3,Champions
+C02594,45,2,197.79,5,4,3,Champions
+C00097,45,2,304.58,5,4,4,Champions
+C05721,45,2,343.39,5,4,4,Champions
+C04616,45,2,410.25,5,4,4,Champions
+C00796,45,2,534.71,5,4,5,Champions
+C02698,45,2,643.51,5,4,5,Champions
+C04596,45,2,739.19,5,4,5,Champions
+C01211,45,3,1092.25,5,5,5,Champions
+C03955,44,1,14.18,5,1,1,New / Promising
+C00259,44,1,38.59,5,1,1,New / Promising
+C01447,44,1,39.32,5,1,1,New / Promising
+C05400,44,1,53.2,5,1,1,New / Promising
+C01875,44,1,94.1,5,2,2,New / Promising
+C00652,44,1,95.54,5,2,2,New / Promising
+C03972,44,1,140.72,5,2,3,New / Promising
+C04634,44,1,148.18,5,2,3,New / Promising
+C00539,44,1,278.47,5,3,4,Loyal
+C05442,44,1,299.03,5,3,4,Loyal
+C00731,44,1,357.91,5,3,4,Loyal
+C01163,44,1,457.19,5,3,5,Loyal
+C01749,44,2,33.78,5,3,1,Loyal
+C02432,44,2,66.89,5,3,2,Loyal
+C03565,44,2,150.58,5,4,3,Champions
+C03492,44,2,169.02,5,4,3,Champions
+C00128,44,2,186.12,5,4,3,Champions
+C03382,44,2,242.21,5,4,3,Champions
+C01335,44,3,834.25,5,5,5,Champions
+C05875,43,1,42.66,5,1,1,New / Promising
+C00606,43,1,59.41,5,1,2,New / Promising
+C02302,43,1,61.64,5,1,2,New / Promising
+C04684,43,1,105.48,5,2,2,New / Promising
+C01463,43,1,143.82,5,2,3,New / Promising
+C04390,43,1,153.58,5,2,3,New / Promising
+C05544,43,1,197.43,5,2,3,New / Promising
+C01877,43,1,209.32,5,2,3,New / Promising
+C01233,43,1,1240.38,5,3,5,Loyal
+C03567,43,2,71.52,5,3,2,Loyal
+C03150,43,2,222.28,5,4,3,Champions
+C04289,43,3,443.07,5,5,4,Champions
+C04901,43,4,555.31,5,5,5,Champions
+C02205,42,1,20.61,5,1,1,New / Promising
+C01291,42,1,60.43,5,1,2,New / Promising
+C04747,42,1,111.77,5,2,2,New / Promising
+C01322,42,1,112.62,5,2,2,New / Promising
+C00959,42,1,152.79,5,2,3,New / Promising
+C01295,42,1,192.28,5,2,3,New / Promising
+C04609,42,1,208.9,5,2,3,New / Promising
+C00362,42,1,223.74,5,2,3,New / Promising
+C01199,42,1,296.63,5,3,4,Loyal
+C05434,42,1,410.07,5,3,4,Loyal
+C05454,42,1,717.67,5,3,5,Loyal
+C05826,42,2,157.68,5,4,3,Champions
+C04328,42,3,1041.2,5,5,5,Champions
+C00026,42,5,134.37,5,5,3,Champions
+C04859,41,1,31.43,5,1,1,New / Promising
+C03324,41,1,61.25,5,1,2,New / Promising
+C00124,41,1,75.9,5,2,2,New / Promising
+C00649,41,1,157.85,5,2,3,New / Promising
+C05033,41,1,191.4,5,2,3,New / Promising
+C06000,41,1,383.27,5,3,4,Loyal
+C05556,41,1,430.84,5,3,4,Loyal
+C02951,41,1,627.96,5,3,5,Loyal
+C03176,41,2,276.61,5,4,4,Champions
+C01372,41,3,257.19,5,5,4,Champions
+C00070,41,4,116.93,5,5,2,Champions
+C04282,40,1,14.28,5,1,1,New / Promising
+C04367,40,1,19.03,5,1,1,New / Promising
+C02114,40,1,32.08,5,1,1,New / Promising
+C05313,40,1,78.85,5,2,2,New / Promising
+C01484,40,1,85.16,5,2,2,New / Promising
+C01935,40,1,220.08,5,2,3,New / Promising
+C01207,40,2,68.58,5,3,2,Loyal
+C03166,40,2,289.94,5,4,4,Champions
+C00509,40,2,370.4,5,4,4,Champions
+C01773,40,2,370.74,5,4,4,Champions
+C02716,40,3,218.0,5,5,3,Champions
+C00121,40,4,363.99,5,5,4,Champions
+C01469,39,1,38.58,5,1,1,New / Promising
+C05378,39,1,127.01,5,2,2,New / Promising
+C02842,39,1,175.18,5,2,3,New / Promising
+C03890,39,1,181.91,5,2,3,New / Promising
+C04142,39,1,192.7,5,2,3,New / Promising
+C03230,39,2,56.64,5,3,2,Loyal
+C03435,39,2,72.74,5,3,2,Loyal
+C01980,39,2,110.77,5,3,2,Loyal
+C04266,39,2,135.31,5,3,3,Loyal
+C00385,39,2,219.65,5,4,3,Champions
+C05363,39,3,269.2,5,5,4,Champions
+C05417,38,1,20.46,5,1,1,New / Promising
+C04617,38,1,36.37,5,1,1,New / Promising
+C05386,38,1,42.8,5,1,1,New / Promising
+C00933,38,1,44.21,5,1,1,New / Promising
+C05704,38,1,47.96,5,1,1,New / Promising
+C05616,38,1,175.75,5,2,3,New / Promising
+C04424,38,1,188.73,5,2,3,New / Promising
+C00424,38,1,306.47,5,3,4,Loyal
+C03984,38,1,352.89,5,3,4,Loyal
+C01455,38,2,108.69,5,3,2,Loyal
+C03530,38,2,180.48,5,4,3,Champions
+C04303,38,2,181.89,5,4,3,Champions
+C00951,38,2,1243.69,5,5,5,Champions
+C02784,38,3,262.37,5,5,4,Champions
+C01526,38,3,300.25,5,5,4,Champions
+C02546,38,3,605.58,5,5,5,Champions
+C03679,38,3,796.25,5,5,5,Champions
+C01429,38,4,995.02,5,5,5,Champions
+C01580,37,1,27.63,5,1,1,New / Promising
+C03000,37,1,29.13,5,1,1,New / Promising
+C00006,37,1,87.6,5,2,2,New / Promising
+C03372,37,1,281.07,5,3,4,Loyal
+C03995,37,1,363.13,5,3,4,Loyal
+C02238,37,1,675.2,5,3,5,Loyal
+C00744,37,1,728.3,5,3,5,Loyal
+C02177,37,2,68.53,5,3,2,Loyal
+C05473,37,2,115.94,5,3,2,Loyal
+C04293,37,2,246.78,5,4,4,Champions
+C04106,37,3,64.95,5,5,2,Champions
+C05575,37,3,716.49,5,5,5,Champions
+C01266,37,3,796.47,5,5,5,Champions
+C04371,37,4,203.17,5,5,3,Champions
+C00872,37,4,230.1,5,5,3,Champions
+C01821,37,4,247.71,5,5,4,Champions
+C01306,37,4,251.4,5,5,4,Champions
+C02815,37,4,680.46,5,5,5,Champions
+C03114,36,1,12.43,5,1,1,New / Promising
+C03810,36,1,32.36,5,1,1,New / Promising
+C04857,36,1,91.02,5,2,2,New / Promising
+C04334,36,1,118.51,5,2,2,New / Promising
+C05065,36,1,123.22,5,2,2,New / Promising
+C05508,36,1,208.67,5,2,3,New / Promising
+C02377,36,1,531.71,5,3,5,Loyal
+C03033,36,2,87.66,5,3,2,Loyal
+C03770,36,2,177.58,5,4,3,Champions
+C03823,36,2,220.19,5,4,3,Champions
+C03045,36,2,248.42,5,4,4,Champions
+C03436,36,2,309.66,5,4,4,Champions
+C00429,36,3,442.32,5,5,4,Champions
+C04539,36,3,778.65,5,5,5,Champions
+C03505,36,3,1029.07,5,5,5,Champions
+C05449,35,1,15.99,5,1,1,New / Promising
+C05367,35,1,19.65,5,1,1,New / Promising
+C05439,35,1,34.61,5,1,1,New / Promising
+C02237,35,1,49.72,5,1,1,New / Promising
+C02869,35,1,76.06,5,2,2,New / Promising
+C01099,35,1,76.33,5,2,2,New / Promising
+C04942,35,1,293.57,5,3,4,Loyal
+C00767,35,1,310.12,5,3,4,Loyal
+C01997,35,1,377.45,5,3,4,Loyal
+C03439,35,2,125.39,5,3,2,Loyal
+C01062,35,2,240.46,5,4,3,Champions
+C04170,35,2,267.51,5,4,4,Champions
+C03174,35,2,897.36,5,5,5,Champions
+C05629,35,2,927.57,5,5,5,Champions
+C00790,35,3,230.13,5,5,3,Champions
+C02351,35,3,291.55,5,5,4,Champions
+C05200,35,3,325.29,5,5,4,Champions
+C01355,35,3,503.6,5,5,5,Champions
+C05873,35,3,544.28,5,5,5,Champions
+C04429,35,3,598.49,5,5,5,Champions
+C04506,35,3,806.91,5,5,5,Champions
+C02472,34,1,7.52,5,1,1,New / Promising
+C03081,34,1,30.94,5,1,1,New / Promising
+C01157,34,1,31.16,5,1,1,New / Promising
+C04442,34,1,38.93,5,1,1,New / Promising
+C04181,34,1,53.46,5,1,1,New / Promising
+C00492,34,1,61.25,5,1,2,New / Promising
+C04372,34,1,96.1,5,2,2,New / Promising
+C01368,34,2,98.22,5,3,2,Loyal
+C05299,34,2,103.97,5,3,2,Loyal
+C02282,34,2,199.83,5,4,3,Champions
+C01716,34,2,552.63,5,4,5,Champions
+C03950,34,2,620.66,5,4,5,Champions
+C02076,34,3,99.9,5,5,2,Champions
+C05676,34,3,210.61,5,5,3,Champions
+C05820,34,4,590.88,5,5,5,Champions
+C04216,34,5,334.44,5,5,4,Champions
+C00475,33,1,4.65,5,1,1,New / Promising
+C01539,33,1,7.13,5,1,1,New / Promising
+C05352,33,1,15.99,5,1,1,New / Promising
+C01562,33,1,30.73,5,1,1,New / Promising
+C01805,33,1,33.48,5,1,1,New / Promising
+C03840,33,1,59.71,5,1,2,New / Promising
+C05965,33,1,72.05,5,2,2,New / Promising
+C00402,33,1,79.48,5,2,2,New / Promising
+C02913,33,1,95.3,5,2,2,New / Promising
+C02030,33,1,155.48,5,2,3,New / Promising
+C02722,33,1,240.18,5,3,3,Loyal
+C00936,33,1,246.09,5,3,4,Loyal
+C01424,33,1,392.24,5,3,4,Loyal
+C03295,33,1,392.96,5,3,4,Loyal
+C05053,33,2,248.31,5,4,4,Champions
+C05898,33,2,334.11,5,4,4,Champions
+C02145,33,3,212.71,5,5,3,Champions
+C05059,33,3,238.85,5,5,3,Champions
+C04000,33,3,427.55,5,5,4,Champions
+C01977,33,3,725.57,5,5,5,Champions
+C02883,33,3,909.02,5,5,5,Champions
+C04247,33,4,379.47,5,5,4,Champions
+C05781,32,1,8.24,5,1,1,New / Promising
+C04614,32,1,10.0,5,1,1,New / Promising
+C02800,32,1,15.97,5,1,1,New / Promising
+C02664,32,1,18.54,5,1,1,New / Promising
+C00705,32,1,22.1,5,1,1,New / Promising
+C02417,32,1,27.02,5,1,1,New / Promising
+C05236,32,1,29.45,5,1,1,New / Promising
+C00080,32,1,38.82,5,1,1,New / Promising
+C03442,32,1,66.25,5,2,2,New / Promising
+C00684,32,1,86.15,5,2,2,New / Promising
+C03754,32,1,128.65,5,2,2,New / Promising
+C03895,32,1,223.53,5,2,3,New / Promising
+C01781,32,1,458.17,5,3,5,Loyal
+C05843,32,2,47.39,5,3,1,Loyal
+C05154,32,2,128.42,5,3,2,Loyal
+C03737,32,2,271.95,5,4,4,Champions
+C03974,32,2,356.59,5,4,4,Champions
+C02368,32,2,425.79,5,4,4,Champions
+C01514,32,2,562.29,5,4,5,Champions
+C05624,32,2,572.13,5,4,5,Champions
+C03289,32,2,777.03,5,5,5,Champions
+C00944,32,2,890.68,5,5,5,Champions
+C00487,32,3,222.43,5,5,3,Champions
+C01004,32,3,560.1,5,5,5,Champions
+C01729,32,5,423.17,5,5,4,Champions
+C02912,31,1,15.68,5,1,1,New / Promising
+C01665,31,1,30.81,5,1,1,New / Promising
+C02530,31,1,50.0,5,1,1,New / Promising
+C04979,31,1,59.41,5,1,2,New / Promising
+C03640,31,1,75.51,5,2,2,New / Promising
+C04312,31,1,80.0,5,2,2,New / Promising
+C04905,31,1,330.41,5,3,4,Loyal
+C02563,31,2,65.13,5,3,2,Loyal
+C03287,31,2,207.08,5,4,3,Champions
+C05405,31,2,301.81,5,4,4,Champions
+C00044,31,2,363.11,5,4,4,Champions
+C03231,31,3,164.05,5,5,3,Champions
+C02839,31,3,166.72,5,5,3,Champions
+C05859,30,1,11.8,5,1,1,New / Promising
+C01656,30,1,40.53,5,1,1,New / Promising
+C03867,30,1,105.18,5,2,2,New / Promising
+C00301,30,1,111.08,5,2,2,New / Promising
+C01311,30,1,173.41,5,2,3,New / Promising
+C03106,30,1,351.77,5,3,4,Loyal
+C03139,30,1,508.33,5,3,5,Loyal
+C03083,30,2,163.17,5,4,3,Champions
+C01737,30,2,203.24,5,4,3,Champions
+C01897,30,2,353.81,5,4,4,Champions
+C03936,30,2,441.18,5,4,4,Champions
+C03746,30,2,640.63,5,4,5,Champions
+C04750,30,2,882.02,5,5,5,Champions
+C00700,30,3,459.93,5,5,5,Champions
+C01924,30,4,407.07,5,5,4,Champions
+C03819,29,1,15.88,5,1,1,New / Promising
+C02915,29,1,20.88,5,1,1,New / Promising
+C05472,29,1,34.39,5,1,1,New / Promising
+C02334,29,1,50.06,5,1,1,New / Promising
+C05066,29,1,52.63,5,1,1,New / Promising
+C01660,29,1,174.61,5,2,3,New / Promising
+C03273,29,1,201.41,5,2,3,New / Promising
+C04691,29,1,213.43,5,2,3,New / Promising
+C03469,29,1,287.32,5,3,4,Loyal
+C00341,29,1,288.51,5,3,4,Loyal
+C05100,29,1,460.69,5,3,5,Loyal
+C05870,29,1,498.09,5,3,5,Loyal
+C01402,29,1,540.77,5,3,5,Loyal
+C01249,29,2,72.0,5,3,2,Loyal
+C05650,29,2,227.2,5,4,3,Champions
+C03218,29,2,659.42,5,4,5,Champions
+C04241,29,2,680.46,5,4,5,Champions
+C05541,29,3,194.62,5,5,3,Champions
+C00011,29,3,792.83,5,5,5,Champions
+C00533,29,5,612.42,5,5,5,Champions
+C05275,28,1,15.88,5,1,1,New / Promising
+C01577,28,1,20.78,5,1,1,New / Promising
+C02612,28,1,21.23,5,1,1,New / Promising
+C04918,28,1,26.51,5,1,1,New / Promising
+C01531,28,1,124.19,5,2,2,New / Promising
+C02959,28,1,251.91,5,3,4,Loyal
+C05474,28,1,257.3,5,3,4,Loyal
+C00031,28,1,300.94,5,3,4,Loyal
+C00960,28,1,372.68,5,3,4,Loyal
+C01084,28,2,24.52,5,3,1,Loyal
+C05814,28,2,95.69,5,3,2,Loyal
+C04533,28,2,150.21,5,4,3,Champions
+C03210,28,2,175.72,5,4,3,Champions
+C04769,28,2,219.78,5,4,3,Champions
+C01482,28,2,223.29,5,4,3,Champions
+C03052,28,2,344.51,5,4,4,Champions
+C05499,28,2,387.92,5,4,4,Champions
+C00218,28,2,997.56,5,5,5,Champions
+C01628,28,3,381.14,5,5,4,Champions
+C05567,28,3,1568.54,5,5,5,Champions
+C05942,28,4,687.11,5,5,5,Champions
+C01516,28,4,1477.39,5,5,5,Champions
+C01022,27,1,12.25,5,1,1,New / Promising
+C04826,27,1,18.42,5,1,1,New / Promising
+C00003,27,1,33.86,5,1,1,New / Promising
+C05135,27,1,39.95,5,1,1,New / Promising
+C03592,27,1,91.9,5,2,2,New / Promising
+C02684,27,1,280.85,5,3,4,Loyal
+C00213,27,1,296.23,5,3,4,Loyal
+C03634,27,1,417.49,5,3,4,Loyal
+C02204,27,1,471.4,5,3,5,Loyal
+C03268,27,1,615.43,5,3,5,Loyal
+C02120,27,1,867.77,5,3,5,Loyal
+C00621,27,2,59.89,5,3,2,Loyal
+C01393,27,2,82.13,5,3,2,Loyal
+C02824,27,2,219.05,5,4,3,Champions
+C03531,27,2,226.23,5,4,3,Champions
+C04223,27,2,233.82,5,4,3,Champions
+C03748,27,2,300.4,5,4,4,Champions
+C04439,27,2,440.47,5,4,4,Champions
+C00578,27,2,483.56,5,4,5,Champions
+C05380,27,3,553.33,5,5,5,Champions
+C02820,26,1,10.3,5,1,1,New / Promising
+C04828,26,1,12.76,5,1,1,New / Promising
+C00144,26,1,24.5,5,1,1,New / Promising
+C00295,26,1,30.48,5,1,1,New / Promising
+C00996,26,1,48.22,5,1,1,New / Promising
+C03167,26,1,58.36,5,1,2,New / Promising
+C03496,26,1,66.86,5,2,2,New / Promising
+C01658,26,1,124.12,5,2,2,New / Promising
+C02366,26,1,142.34,5,2,3,New / Promising
+C01296,26,1,223.44,5,2,3,New / Promising
+C04350,26,1,233.3,5,2,3,New / Promising
+C05165,26,1,271.66,5,3,4,Loyal
+C04629,26,1,470.37,5,3,5,Loyal
+C02196,26,2,53.38,5,3,1,Loyal
+C04713,26,2,109.16,5,3,2,Loyal
+C01923,26,2,162.06,5,4,3,Champions
+C03656,26,2,392.73,5,4,4,Champions
+C03222,26,3,331.99,5,5,4,Champions
+C00411,26,3,648.07,5,5,5,Champions
+C03448,26,3,658.66,5,5,5,Champions
+C05986,26,3,959.66,5,5,5,Champions
+C05122,25,1,15.74,5,1,1,New / Promising
+C03015,25,1,17.09,5,1,1,New / Promising
+C00696,25,1,21.62,5,1,1,New / Promising
+C04667,25,1,31.48,5,1,1,New / Promising
+C05271,25,1,32.82,5,1,1,New / Promising
+C05957,25,1,45.33,5,1,1,New / Promising
+C03740,25,1,47.99,5,1,1,New / Promising
+C02579,25,1,74.35,5,2,2,New / Promising
+C00717,25,1,115.67,5,2,2,New / Promising
+C02598,25,1,142.53,5,2,3,New / Promising
+C00593,25,1,153.3,5,2,3,New / Promising
+C03519,25,1,207.53,5,2,3,New / Promising
+C00087,25,1,216.9,5,2,3,New / Promising
+C04470,25,1,234.13,5,2,3,New / Promising
+C01101,25,1,671.7,5,3,5,Loyal
+C01663,25,2,52.09,5,3,1,Loyal
+C01274,25,2,110.91,5,3,2,Loyal
+C00852,25,2,225.88,5,4,3,Champions
+C04584,25,2,237.68,5,4,3,Champions
+C04404,25,2,734.61,5,4,5,Champions
+C04662,25,3,657.05,5,5,5,Champions
+C02394,25,5,637.47,5,5,5,Champions
+C00092,24,1,24.24,5,1,1,New / Promising
+C05139,24,1,48.53,5,1,1,New / Promising
+C03723,24,1,51.34,5,1,1,New / Promising
+C01928,24,1,54.16,5,1,1,New / Promising
+C01688,24,1,183.12,5,2,3,New / Promising
+C05739,24,1,196.11,5,2,3,New / Promising
+C00995,24,1,419.38,5,3,4,Loyal
+C00399,24,2,72.68,5,3,2,Loyal
+C02306,24,2,344.56,5,4,4,Champions
+C02483,24,2,470.47,5,4,5,Champions
+C04065,23,1,15.73,5,1,1,New / Promising
+C00468,23,1,53.51,5,1,1,New / Promising
+C01267,23,1,62.86,5,2,2,New / Promising
+C03663,23,1,66.62,5,2,2,New / Promising
+C02566,23,1,77.05,5,2,2,New / Promising
+C02163,23,1,77.81,5,2,2,New / Promising
+C01747,23,1,98.83,5,2,2,New / Promising
+C02774,23,1,137.19,5,2,3,New / Promising
+C01365,23,1,187.95,5,2,3,New / Promising
+C04357,23,1,258.13,5,3,4,Loyal
+C02217,23,1,435.54,5,3,4,Loyal
+C04983,23,2,108.01,5,3,2,Loyal
+C04722,23,2,152.75,5,4,3,Champions
+C01273,23,2,259.97,5,4,4,Champions
+C02140,23,2,287.0,5,4,4,Champions
+C03828,23,2,451.57,5,4,5,Champions
+C04703,23,2,1192.4,5,5,5,Champions
+C02542,23,3,174.89,5,5,3,Champions
+C01498,23,3,350.19,5,5,4,Champions
+C03536,23,3,514.13,5,5,5,Champions
+C01159,23,4,317.33,5,5,4,Champions
+C02798,23,5,1112.71,5,5,5,Champions
+C01912,22,1,14.14,5,1,1,New / Promising
+C03041,22,1,21.83,5,1,1,New / Promising
+C01971,22,1,29.36,5,1,1,New / Promising
+C01251,22,1,40.42,5,1,1,New / Promising
+C01696,22,1,46.23,5,1,1,New / Promising
+C02087,22,1,110.77,5,2,2,New / Promising
+C00737,22,1,122.54,5,2,2,New / Promising
+C02401,22,1,167.16,5,2,3,New / Promising
+C04465,22,1,1042.82,5,3,5,Loyal
+C04583,22,2,14.67,5,3,1,Loyal
+C00140,22,2,72.24,5,3,2,Loyal
+C03735,22,2,126.1,5,3,2,Loyal
+C04031,22,2,144.34,5,4,3,Champions
+C01382,22,2,166.3,5,4,3,Champions
+C01485,22,2,201.09,5,4,3,Champions
+C00199,22,2,394.11,5,4,4,Champions
+C03261,22,2,440.03,5,4,4,Champions
+C05628,22,2,633.03,5,4,5,Champions
+C03192,22,3,207.22,5,5,3,Champions
+C05687,22,4,756.53,5,5,5,Champions
+C00057,21,1,35.05,5,1,1,New / Promising
+C03736,21,1,53.04,5,1,1,New / Promising
+C01826,21,1,69.97,5,2,2,New / Promising
+C01016,21,1,105.05,5,2,2,New / Promising
+C01164,21,1,171.43,5,2,3,New / Promising
+C05137,21,1,179.31,5,2,3,New / Promising
+C02047,21,1,284.87,5,3,4,Loyal
+C03021,21,1,434.81,5,3,4,Loyal
+C02859,21,2,199.93,5,4,3,Champions
+C03140,21,2,232.53,5,4,3,Champions
+C01224,21,2,255.46,5,4,4,Champions
+C05119,21,2,400.19,5,4,4,Champions
+C04775,21,2,589.21,5,4,5,Champions
+C03621,21,2,1122.55,5,5,5,Champions
+C04321,21,3,284.71,5,5,4,Champions
+C00657,21,3,772.82,5,5,5,Champions
+C03573,21,3,1086.91,5,5,5,Champions
+C02727,20,1,51.47,5,1,1,New / Promising
+C03768,20,1,55.71,5,1,1,New / Promising
+C04042,20,1,87.84,5,2,2,New / Promising
+C05557,20,1,131.34,5,2,3,New / Promising
+C03761,20,1,167.04,5,2,3,New / Promising
+C01630,20,1,233.83,5,2,3,New / Promising
+C04117,20,1,299.37,5,3,4,Loyal
+C01929,20,1,409.94,5,3,4,Loyal
+C04019,20,1,706.18,5,3,5,Loyal
+C01854,20,2,152.6,5,4,3,Champions
+C00830,20,2,190.09,5,4,3,Champions
+C05785,20,2,293.19,5,4,4,Champions
+C03980,20,2,613.07,5,4,5,Champions
+C01510,20,2,1026.89,5,5,5,Champions
+C05441,20,3,101.5,5,5,2,Champions
+C04520,20,3,278.09,5,5,4,Champions
+C00211,20,3,461.75,5,5,5,Champions
+C00376,20,3,508.85,5,5,5,Champions
+C00497,20,3,694.67,5,5,5,Champions
+C03186,20,4,437.19,5,5,4,Champions
+C04566,19,1,24.92,5,1,1,New / Promising
+C05458,19,1,39.39,5,1,1,New / Promising
+C05699,19,1,59.79,5,1,2,New / Promising
+C00430,19,1,68.08,5,2,2,New / Promising
+C00626,19,1,117.68,5,2,2,New / Promising
+C01713,19,1,177.21,5,2,3,New / Promising
+C05076,19,1,177.92,5,2,3,New / Promising
+C01661,19,1,188.01,5,2,3,New / Promising
+C00098,19,1,309.56,5,3,4,Loyal
+C01149,19,1,369.66,5,3,4,Loyal
+C01891,19,2,115.03,5,3,2,Loyal
+C05453,19,2,134.23,5,3,3,Loyal
+C03927,19,2,172.85,5,4,3,Champions
+C04298,19,2,175.08,5,4,3,Champions
+C00288,19,2,278.87,5,4,4,Champions
+C03420,19,2,433.86,5,4,4,Champions
+C00118,19,2,517.9,5,4,5,Champions
+C05266,19,2,1163.6,5,5,5,Champions
+C00175,19,3,87.16,5,5,2,Champions
+C01504,19,3,623.91,5,5,5,Champions
+C01020,18,1,37.0,5,1,1,New / Promising
+C05446,18,1,50.5,5,1,1,New / Promising
+C01441,18,1,82.71,5,2,2,New / Promising
+C02979,18,1,94.23,5,2,2,New / Promising
+C01228,18,1,105.26,5,2,2,New / Promising
+C04932,18,1,156.21,5,2,3,New / Promising
+C02670,18,1,225.62,5,2,3,New / Promising
+C00974,18,1,374.32,5,3,4,Loyal
+C03398,18,1,480.12,5,3,5,Loyal
+C05847,18,1,1001.56,5,3,5,Loyal
+C02219,18,2,34.52,5,3,1,Loyal
+C01342,18,2,47.72,5,3,1,Loyal
+C02855,18,2,81.13,5,3,2,Loyal
+C01585,18,2,144.9,5,4,3,Champions
+C05106,18,2,182.61,5,4,3,Champions
+C00860,18,2,185.99,5,4,3,Champions
+C03225,18,2,224.18,5,4,3,Champions
+C02328,18,2,305.96,5,4,4,Champions
+C02454,18,2,320.18,5,4,4,Champions
+C00666,18,2,357.53,5,4,4,Champions
+C03885,18,2,358.66,5,4,4,Champions
+C04572,18,2,495.25,5,4,5,Champions
+C02220,18,2,561.34,5,4,5,Champions
+C01560,18,2,733.0,5,4,5,Champions
+C03456,18,3,696.52,5,5,5,Champions
+C01282,18,4,812.08,5,5,5,Champions
+C01409,17,1,52.63,5,1,1,New / Promising
+C02534,17,1,52.63,5,1,1,New / Promising
+C03668,17,1,64.74,5,2,2,New / Promising
+C00858,17,1,165.01,5,2,3,New / Promising
+C03662,17,1,426.17,5,3,4,Loyal
+C03957,17,1,573.13,5,3,5,Loyal
+C02910,17,1,808.83,5,3,5,Loyal
+C03734,17,2,146.75,5,4,3,Champions
+C04154,17,2,220.31,5,4,3,Champions
+C04421,17,2,393.46,5,4,4,Champions
+C02833,17,3,145.03,5,5,3,Champions
+C04680,17,3,336.91,5,5,4,Champions
+C04524,16,1,7.47,5,1,1,New / Promising
+C03011,16,1,11.95,5,1,1,New / Promising
+C03036,16,1,42.69,5,1,1,New / Promising
+C00560,16,1,46.16,5,1,1,New / Promising
+C01542,16,1,79.62,5,2,2,New / Promising
+C04332,16,1,82.71,5,2,2,New / Promising
+C00862,16,1,170.25,5,2,3,New / Promising
+C05594,16,1,225.09,5,2,3,New / Promising
+C02209,16,2,123.39,5,3,2,Loyal
+C03539,16,2,482.86,5,4,5,Champions
+C04984,16,2,754.11,5,4,5,Champions
+C03373,16,2,1207.38,5,5,5,Champions
+C02813,15,1,20.78,5,1,1,New / Promising
+C03386,15,1,24.24,5,1,1,New / Promising
+C01303,15,1,53.33,5,1,1,New / Promising
+C03309,15,1,56.44,5,1,2,New / Promising
+C01913,15,1,66.09,5,2,2,New / Promising
+C01095,15,1,78.12,5,2,2,New / Promising
+C00178,15,1,93.22,5,2,2,New / Promising
+C01044,15,1,159.49,5,2,3,New / Promising
+C00315,15,1,234.57,5,2,3,New / Promising
+C05155,15,1,253.17,5,3,4,Loyal
+C05128,15,1,261.25,5,3,4,Loyal
+C00264,15,1,578.94,5,3,5,Loyal
+C05196,15,2,71.02,5,3,2,Loyal
+C03988,15,2,280.26,5,4,4,Champions
+C03175,15,2,559.81,5,4,5,Champions
+C04670,15,2,700.24,5,4,5,Champions
+C05399,15,2,900.08,5,5,5,Champions
+C02769,15,3,127.47,5,5,2,Champions
+C04990,15,3,956.35,5,5,5,Champions
+C01359,14,1,14.14,5,1,1,New / Promising
+C04495,14,1,15.09,5,1,1,New / Promising
+C02659,14,1,16.93,5,1,1,New / Promising
+C02332,14,1,33.66,5,1,1,New / Promising
+C05601,14,1,57.36,5,1,2,New / Promising
+C02309,14,1,78.9,5,2,2,New / Promising
+C00237,14,1,82.5,5,2,2,New / Promising
+C05207,14,1,85.57,5,2,2,New / Promising
+C03969,14,1,142.05,5,2,3,New / Promising
+C00602,14,1,195.85,5,2,3,New / Promising
+C03441,14,1,247.45,5,3,4,Loyal
+C00677,14,1,413.46,5,3,4,Loyal
+C05232,14,2,57.44,5,3,2,Loyal
+C02135,14,2,63.84,5,3,2,Loyal
+C04543,14,2,80.78,5,3,2,Loyal
+C03429,14,2,106.36,5,3,2,Loyal
+C04445,14,2,113.82,5,3,2,Loyal
+C04237,14,2,141.46,5,3,3,Loyal
+C03481,14,2,167.51,5,4,3,Champions
+C02407,14,2,227.7,5,4,3,Champions
+C01169,14,2,352.17,5,4,4,Champions
+C02847,14,2,354.19,5,4,4,Champions
+C05411,14,2,474.65,5,4,5,Champions
+C01691,14,2,675.53,5,4,5,Champions
+C01430,14,2,804.68,5,5,5,Champions
+C02462,14,2,840.31,5,5,5,Champions
+C01592,14,3,297.36,5,5,4,Champions
+C00661,14,3,369.87,5,5,4,Champions
+C05736,14,3,408.18,5,5,4,Champions
+C05911,14,3,421.59,5,5,4,Champions
+C05816,13,1,8.87,5,1,1,New / Promising
+C03180,13,1,44.3,5,1,1,New / Promising
+C01892,13,1,55.71,5,1,1,New / Promising
+C01117,13,1,58.5,5,1,2,New / Promising
+C04190,13,1,63.14,5,2,2,New / Promising
+C01890,13,1,66.37,5,2,2,New / Promising
+C03971,13,1,249.15,5,3,4,Loyal
+C05460,13,1,269.61,5,3,4,Loyal
+C01454,13,1,574.34,5,3,5,Loyal
+C00564,13,2,91.28,5,3,2,Loyal
+C05746,13,2,108.63,5,3,2,Loyal
+C02312,13,2,168.44,5,4,3,Champions
+C05937,13,2,184.77,5,4,3,Champions
+C03022,13,2,237.25,5,4,3,Champions
+C05547,13,2,291.08,5,4,4,Champions
+C00356,13,2,474.46,5,4,5,Champions
+C05502,13,3,383.55,5,5,4,Champions
+C04790,13,3,747.99,5,5,5,Champions
+C04185,13,3,854.23,5,5,5,Champions
+C05649,12,1,12.25,5,1,1,New / Promising
+C02257,12,1,12.82,5,1,1,New / Promising
+C03490,12,1,21.02,5,1,1,New / Promising
+C02872,12,1,21.83,5,1,1,New / Promising
+C03098,12,1,30.29,5,1,1,New / Promising
+C03342,12,1,40.12,5,1,1,New / Promising
+C05685,12,1,81.05,5,2,2,New / Promising
+C02201,12,1,195.28,5,2,3,New / Promising
+C02644,12,1,237.61,5,2,3,New / Promising
+C05604,12,2,129.58,5,3,2,Loyal
+C01464,12,2,144.47,5,4,3,Champions
+C04493,12,2,244.83,5,4,4,Champions
+C04824,12,2,290.11,5,4,4,Champions
+C01385,12,2,475.42,5,4,5,Champions
+C05654,12,2,521.51,5,4,5,Champions
+C01602,12,3,281.47,5,5,4,Champions
+C00835,12,3,1234.57,5,5,5,Champions
+C04950,12,4,340.72,5,5,4,Champions
+C03638,12,4,354.49,5,5,4,Champions
+C04454,12,5,1306.61,5,5,5,Champions
+C02804,11,1,15.6,5,1,1,New / Promising
+C03555,11,1,16.94,5,1,1,New / Promising
+C03224,11,1,22.73,5,1,1,New / Promising
+C00647,11,1,29.45,5,1,1,New / Promising
+C05621,11,1,31.47,5,1,1,New / Promising
+C03275,11,1,37.2,5,1,1,New / Promising
+C04923,11,1,84.45,5,2,2,New / Promising
+C04320,11,1,91.14,5,2,2,New / Promising
+C01085,11,1,118.17,5,2,2,New / Promising
+C00675,11,1,124.19,5,2,2,New / Promising
+C05257,11,1,143.07,5,2,3,New / Promising
+C03446,11,1,185.33,5,2,3,New / Promising
+C03520,11,2,43.75,5,3,1,Loyal
+C03659,11,2,89.82,5,3,2,Loyal
+C05028,11,2,191.42,5,4,3,Champions
+C05245,11,2,282.26,5,4,4,Champions
+C03893,11,2,523.91,5,4,5,Champions
+C05116,11,2,639.6,5,4,5,Champions
+C03915,11,3,331.66,5,5,4,Champions
+C04852,11,3,517.18,5,5,5,Champions
+C04941,11,3,552.09,5,5,5,Champions
+C03281,11,4,1076.48,5,5,5,Champions
+C03251,10,1,34.4,5,1,1,New / Promising
+C03006,10,1,48.53,5,1,1,New / Promising
+C00981,10,1,58.64,5,1,2,New / Promising
+C01130,10,1,126.47,5,2,2,New / Promising
+C01965,10,1,283.01,5,3,4,Loyal
+C05251,10,1,359.15,5,3,4,Loyal
+C02932,10,2,22.06,5,3,1,Loyal
+C03636,10,2,81.07,5,3,2,Loyal
+C03493,10,2,125.8,5,3,2,Loyal
+C02130,10,2,177.76,5,4,3,Champions
+C01288,10,2,179.46,5,4,3,Champions
+C00289,10,2,234.19,5,4,3,Champions
+C00052,10,2,297.46,5,4,4,Champions
+C01121,10,2,441.19,5,4,4,Champions
+C01565,10,2,586.16,5,4,5,Champions
+C04598,10,3,116.77,5,5,2,Champions
+C03795,10,3,203.32,5,5,3,Champions
+C02456,10,3,439.53,5,5,4,Champions
+C04475,10,4,304.61,5,5,4,Champions
+C05916,10,4,543.62,5,5,5,Champions
+C04315,10,4,761.19,5,5,5,Champions
+C05958,9,1,15.84,5,1,1,New / Promising
+C02396,9,1,21.1,5,1,1,New / Promising
+C02245,9,1,48.62,5,1,1,New / Promising
+C00434,9,1,56.63,5,1,2,New / Promising
+C00776,9,1,74.09,5,2,2,New / Promising
+C04162,9,1,160.0,5,2,3,New / Promising
+C01124,9,1,185.8,5,2,3,New / Promising
+C01767,9,1,280.94,5,3,4,Loyal
+C03330,9,1,289.37,5,3,4,Loyal
+C01082,9,1,392.34,5,3,4,Loyal
+C05606,9,2,124.09,5,3,2,Loyal
+C00482,9,2,126.72,5,3,2,Loyal
+C02288,9,2,217.56,5,4,3,Champions
+C04854,9,2,312.96,5,4,4,Champions
+C01925,9,2,521.36,5,4,5,Champions
+C05314,9,2,592.47,5,4,5,Champions
+C04978,9,2,1281.73,5,5,5,Champions
+C05961,9,3,828.9,5,5,5,Champions
+C04074,8,1,16.04,5,1,1,New / Promising
+C00167,8,1,32.37,5,1,1,New / Promising
+C00583,8,1,41.18,5,1,1,New / Promising
+C01055,8,1,45.81,5,1,1,New / Promising
+C05703,8,1,92.06,5,2,2,New / Promising
+C03595,8,1,120.44,5,2,2,New / Promising
+C03881,8,1,130.27,5,2,3,New / Promising
+C04411,8,1,152.11,5,2,3,New / Promising
+C04306,8,1,173.94,5,2,3,New / Promising
+C02756,8,1,201.66,5,2,3,New / Promising
+C00157,8,1,224.25,5,2,3,New / Promising
+C05459,8,1,408.58,5,3,4,Loyal
+C05103,8,1,483.35,5,3,5,Loyal
+C00824,8,1,571.77,5,3,5,Loyal
+C01052,8,2,33.47,5,3,1,Loyal
+C02741,8,2,65.23,5,3,2,Loyal
+C01386,8,2,87.27,5,3,2,Loyal
+C02752,8,2,100.57,5,3,2,Loyal
+C05967,8,2,101.78,5,3,2,Loyal
+C05753,8,2,121.71,5,3,2,Loyal
+C00766,8,2,167.99,5,4,3,Champions
+C01348,8,2,174.17,5,4,3,Champions
+C00326,8,2,415.06,5,4,4,Champions
+C03500,8,2,526.62,5,4,5,Champions
+C00112,8,2,1406.53,5,5,5,Champions
+C01962,8,3,260.31,5,5,4,Champions
+C05037,8,4,245.66,5,5,4,Champions
+C01113,7,1,6.83,5,1,1,New / Promising
+C03433,7,1,15.09,5,1,1,New / Promising
+C03575,7,1,37.66,5,1,1,New / Promising
+C02607,7,1,38.93,5,1,1,New / Promising
+C04294,7,1,46.23,5,1,1,New / Promising
+C05731,7,1,48.2,5,1,1,New / Promising
+C00007,7,1,64.06,5,2,2,New / Promising
+C00624,7,1,89.66,5,2,2,New / Promising
+C01197,7,1,94.45,5,2,2,New / Promising
+C02709,7,1,117.82,5,2,2,New / Promising
+C00904,7,1,419.38,5,3,4,Loyal
+C03489,7,2,53.58,5,3,1,Loyal
+C05092,7,2,107.77,5,3,2,Loyal
+C03766,7,2,109.5,5,3,2,Loyal
+C02290,7,2,267.02,5,4,4,Champions
+C04233,7,2,450.02,5,4,5,Champions
+C01620,7,2,576.47,5,4,5,Champions
+C04509,7,2,642.57,5,4,5,Champions
+C03088,7,2,785.8,5,5,5,Champions
+C03034,7,3,195.04,5,5,3,Champions
+C00126,7,3,588.86,5,5,5,Champions
+C01248,7,4,731.99,5,5,5,Champions
+C02036,6,1,8.21,5,1,1,New / Promising
+C02884,6,1,16.86,5,1,1,New / Promising
+C04991,6,1,25.81,5,1,1,New / Promising
+C00825,6,1,80.85,5,2,2,New / Promising
+C02672,6,1,136.55,5,2,3,New / Promising
+C05287,6,1,159.49,5,2,3,New / Promising
+C02605,6,1,160.58,5,2,3,New / Promising
+C01317,6,1,179.77,5,2,3,New / Promising
+C04174,6,1,468.82,5,3,5,Loyal
+C05708,6,1,536.28,5,3,5,Loyal
+C00324,6,1,785.57,5,3,5,Loyal
+C00793,6,2,59.16,5,3,2,Loyal
+C02981,6,2,201.41,5,4,3,Champions
+C00387,6,2,220.19,5,4,3,Champions
+C03620,6,2,259.87,5,4,4,Champions
+C03939,6,2,280.96,5,4,4,Champions
+C05329,6,2,838.61,5,5,5,Champions
+C03078,6,3,247.35,5,5,4,Champions
+C00548,5,1,7.92,5,1,1,New / Promising
+C01778,5,1,16.19,5,1,1,New / Promising
+C02499,5,1,20.06,5,1,1,New / Promising
+C02146,5,1,21.83,5,1,1,New / Promising
+C01412,5,1,22.32,5,1,1,New / Promising
+C04799,5,1,32.41,5,1,1,New / Promising
+C04993,5,1,48.41,5,1,1,New / Promising
+C02881,5,1,79.31,5,2,2,New / Promising
+C05805,5,1,95.84,5,2,2,New / Promising
+C00309,5,1,141.01,5,2,3,New / Promising
+C02745,5,1,210.47,5,2,3,New / Promising
+C00173,5,1,225.66,5,2,3,New / Promising
+C03929,5,1,225.95,5,2,3,New / Promising
+C03103,5,1,247.17,5,3,4,Loyal
+C00795,5,1,266.25,5,3,4,Loyal
+C05423,5,1,369.87,5,3,4,Loyal
+C04262,5,1,546.86,5,3,5,Loyal
+C02602,5,1,606.87,5,3,5,Loyal
+C03793,5,2,369.94,5,4,4,Champions
+C02296,5,2,548.34,5,4,5,Champions
+C05599,5,3,174.1,5,5,3,Champions
+C03926,5,3,392.35,5,5,4,Champions
+C02342,5,3,510.45,5,5,5,Champions
+C04394,5,3,519.25,5,5,5,Champions
+C05293,5,4,663.32,5,5,5,Champions
+C04468,4,1,19.11,5,1,1,New / Promising
+C02480,4,1,45.32,5,1,1,New / Promising
+C01150,4,1,77.05,5,2,2,New / Promising
+C00495,4,1,92.05,5,2,2,New / Promising
+C02310,4,1,93.35,5,2,2,New / Promising
+C02069,4,1,129.78,5,2,2,New / Promising
+C02106,4,1,162.75,5,2,3,New / Promising
+C02651,4,1,179.98,5,2,3,New / Promising
+C01225,4,1,198.59,5,2,3,New / Promising
+C01843,4,1,260.18,5,3,4,Loyal
+C04840,4,1,266.31,5,3,4,Loyal
+C05881,4,1,749.84,5,3,5,Loyal
+C01893,4,2,124.83,5,3,2,Loyal
+C02329,4,2,263.21,5,4,4,Champions
+C02356,4,2,293.7,5,4,4,Champions
+C05770,4,2,311.81,5,4,4,Champions
+C02150,4,2,408.97,5,4,4,Champions
+C03627,4,2,482.78,5,4,5,Champions
+C02466,4,3,225.17,5,5,3,Champions
+C04718,4,3,442.97,5,5,4,Champions
+C04974,4,3,573.38,5,5,5,Champions
+C05222,4,3,882.06,5,5,5,Champions
+C00242,4,4,519.63,5,5,5,Champions
+C01533,4,4,540.29,5,5,5,Champions
+C03626,4,4,910.06,5,5,5,Champions
+C01329,3,1,15.84,5,1,1,New / Promising
+C02871,3,1,24.4,5,1,1,New / Promising
+C04654,3,1,26.81,5,1,1,New / Promising
+C02021,3,1,39.09,5,1,1,New / Promising
+C04785,3,1,42.69,5,1,1,New / Promising
+C01423,3,1,48.53,5,1,1,New / Promising
+C02535,3,1,63.29,5,2,2,New / Promising
+C01573,3,1,65.26,5,2,2,New / Promising
+C02947,3,1,233.16,5,2,3,New / Promising
+C00251,3,1,279.22,5,3,4,Loyal
+C03223,3,1,500.8,5,3,5,Loyal
+C02786,3,2,103.78,5,3,2,Loyal
+C05070,3,2,115.67,5,3,2,Loyal
+C04039,3,2,231.6,5,4,3,Champions
+C04681,3,2,254.71,5,4,4,Champions
+C05720,3,2,431.09,5,4,4,Champions
+C05183,3,2,477.49,5,4,5,Champions
+C05258,3,2,742.0,5,4,5,Champions
+C03750,3,3,750.04,5,5,5,Champions
+C01858,2,1,22.73,5,1,1,New / Promising
+C05491,2,1,32.38,5,1,1,New / Promising
+C05641,2,1,39.66,5,1,1,New / Promising
+C05817,2,1,97.9,5,2,2,New / Promising
+C03883,2,1,103.93,5,2,2,New / Promising
+C01699,2,1,146.96,5,2,3,New / Promising
+C05428,2,1,155.19,5,2,3,New / Promising
+C01554,2,1,159.25,5,2,3,New / Promising
+C00520,2,1,166.68,5,2,3,New / Promising
+C01572,2,1,179.77,5,2,3,New / Promising
+C00709,2,1,187.64,5,2,3,New / Promising
+C04742,2,2,161.61,5,4,3,Champions
+C02783,2,2,275.07,5,4,4,Champions
+C03411,2,2,412.7,5,4,4,Champions
+C00348,2,3,494.72,5,5,5,Champions
+C05138,2,3,1237.09,5,5,5,Champions
+C01131,2,4,262.03,5,5,4,Champions
+C03699,1,1,16.08,5,1,1,New / Promising
+C01666,1,1,37.42,5,1,1,New / Promising
+C02614,1,1,58.36,5,1,2,New / Promising
+C03888,1,1,71.55,5,2,2,New / Promising
+C02853,1,1,85.38,5,2,2,New / Promising
+C03258,1,1,159.25,5,2,3,New / Promising
+C03999,1,1,187.64,5,2,3,New / Promising
+C04756,1,1,187.88,5,2,3,New / Promising
+C04760,1,1,197.0,5,2,3,New / Promising
+C00335,1,1,203.24,5,2,3,New / Promising
+C03817,1,1,259.76,5,3,4,Loyal
+C00238,1,1,284.08,5,3,4,Loyal
+C04179,1,1,285.34,5,3,4,Loyal
+C00333,1,1,293.33,5,3,4,Loyal
+C05082,1,1,509.11,5,3,5,Loyal
+C03588,1,2,66.82,5,3,2,Loyal
+C01866,1,2,147.03,5,4,3,Champions
+C05971,1,2,190.84,5,4,3,Champions
+C00090,1,2,269.56,5,4,4,Champions
+C05177,1,2,542.4,5,4,5,Champions
+C01470,1,2,1095.72,5,5,5,Champions
+C00342,1,2,1355.49,5,5,5,Champions
+C03344,1,3,169.31,5,5,3,Champions
+C00857,1,4,642.1,5,5,5,Champions

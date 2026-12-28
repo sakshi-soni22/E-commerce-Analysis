@@ -1,0 +1,40 @@
+{
+  "kpi": {
+    "total_orders": 10024.0,
+    "completed_orders": 8211.0,
+    "net_revenue": 1311750.59,
+    "gross_profit": 398471.33,
+    "gross_margin_pct": 30.4,
+    "avg_order_value": 159.76,
+    "return_rate_pct": 15.7,
+    "cancel_rate_pct": 2.8,
+    "buying_customers": 4739.0,
+    "repeat_customer_pct": 49.3
+  },
+  "revenue_2024": 483455.8,
+  "revenue_2025": 828294.79,
+  "yoy_growth_pct": 71.32792491061231,
+  "peak_month": "2025-12",
+  "peak_month_revenue": 110219.89,
+  "products_for_80pct_revenue": 58,
+  "catalogue_size": 145,
+  "avg_month1_retention_pct": 15.947826086956523,
+  "tests": {
+    "discount_vs_return": {
+      "rate_a": 0.1825829922692133,
+      "rate_b": 0.13622754491017963,
+      "n_a": 4398,
+      "n_b": 5344,
+      "chi2": 39.138133491558534,
+      "p_value": 3.9485588771277577e-10
+    },
+    "email_vs_social_repeat": {
+      "rate_a": 0.6244979919678715,
+      "rate_b": 0.38395061728395063,
+      "n_a": 498,
+      "n_b": 810,
+      "chi2": 71.54986983892812,
+      "p_value": 2.7033841006417638e-17
+    }
+  }
+}

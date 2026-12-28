@@ -1,0 +1,146 @@
+product_id,product_name,category,unit_price,unit_cost
+P0001,Electronics Item 1,Electronics,234.13,186.52
+P0002,Electronics Item 2,Electronics,88.89,67.91
+P0003,Electronics Item 3,Electronics,299.03,243.63
+P0004,Electronics Item 4,Electronics,187.64,150.39
+P0005,Electronics Item 5,Electronics,32.82,24.22
+P0006,Electronics Item 6,Electronics,419.38,306.41
+P0007,Electronics Item 7,Electronics,225.62,158.81
+P0008,Electronics Item 8,Electronics,242.47,189.35
+P0009,Electronics Item 9,Electronics,36.2,28.07
+P0010,Electronics Item 10,Electronics,91.9,70.18
+P0011,Electronics Item 11,Electronics,73.01,58.21
+P0012,Electronics Item 12,Electronics,364.15,292.93
+P0013,Electronics Item 13,Electronics,160.76,122.65
+P0014,Electronics Item 14,Electronics,269.61,213.74
+P0015,Electronics Item 15,Electronics,90.06,66.61
+P0016,Electronics Item 16,Electronics,48.22,37.01
+P0017,Electronics Item 17,Electronics,124.19,89.43
+P0018,Electronics Item 18,Electronics,30.06,22.12
+P0019,Electronics Item 19,Electronics,273.43,213.96
+P0020,Electronics Item 20,Electronics,155.19,111.76
+P0021,Electronics Item 21,Electronics,223.64,161.79
+P0022,Electronics Item 22,Electronics,69.66,53.88
+P0023,Electronics Item 23,Electronics,413.46,324.73
+P0024,Electronics Item 24,Electronics,330.41,243.88
+P0025,Electronics Item 25,Electronics,237.15,190.49
+P0026,Apparel Item 26,Apparel,22.73,12.15
+P0027,Apparel Item 27,Apparel,15.23,6.51
+P0028,Apparel Item 28,Apparel,77.05,36.33
+P0029,Apparel Item 29,Apparel,59.77,31.23
+P0030,Apparel Item 30,Apparel,65.0,30.21
+P0031,Apparel Item 31,Apparel,76.06,39.86
+P0032,Apparel Item 32,Apparel,38.95,16.81
+P0033,Apparel Item 33,Apparel,48.95,23.21
+P0034,Apparel Item 34,Apparel,20.06,9.73
+P0035,Apparel Item 35,Apparel,19.03,9.49
+P0036,Apparel Item 36,Apparel,60.22,26.67
+P0037,Apparel Item 37,Apparel,39.95,19.52
+P0038,Apparel Item 38,Apparel,48.59,26.0
+P0039,Apparel Item 39,Apparel,73.61,39.01
+P0040,Apparel Item 40,Apparel,56.14,21.7
+P0041,Apparel Item 41,Apparel,47.43,18.76
+P0042,Apparel Item 42,Apparel,47.99,20.69
+P0043,Apparel Item 43,Apparel,28.22,14.25
+P0044,Apparel Item 44,Apparel,15.99,6.16
+P0045,Apparel Item 45,Apparel,37.2,15.54
+P0046,Apparel Item 46,Apparel,23.44,10.04
+P0047,Apparel Item 47,Apparel,35.08,16.61
+P0048,Apparel Item 48,Apparel,88.47,44.56
+P0049,Apparel Item 49,Apparel,24.4,13.02
+P0050,Apparel Item 50,Apparel,16.93,6.71
+P0051,Apparel Item 51,Apparel,26.93,12.72
+P0052,Apparel Item 52,Apparel,27.62,14.24
+P0053,Apparel Item 53,Apparel,59.41,29.59
+P0054,Apparel Item 54,Apparel,47.77,21.57
+P0055,Apparel Item 55,Apparel,76.56,39.81
+P0056,Apparel Item 56,Apparel,59.71,24.15
+P0057,Apparel Item 57,Apparel,34.92,14.7
+P0058,Apparel Item 58,Apparel,81.51,34.86
+P0059,Apparel Item 59,Apparel,21.23,10.12
+P0060,Apparel Item 60,Apparel,15.73,6.97
+P0061,Home Item 61,Home & Kitchen,58.36,30.7
+P0062,Home Item 62,Home & Kitchen,69.74,35.96
+P0063,Home Item 63,Home & Kitchen,15.08,9.48
+P0064,Home Item 64,Home & Kitchen,37.0,20.98
+P0065,Home Item 65,Home & Kitchen,13.43,8.51
+P0066,Home Item 66,Home & Kitchen,45.73,25.11
+P0067,Home Item 67,Home & Kitchen,29.32,17.82
+P0068,Home Item 68,Home & Kitchen,17.75,9.78
+P0069,Home Item 69,Home & Kitchen,15.88,8.59
+P0070,Home Item 70,Home & Kitchen,58.93,31.51
+P0071,Home Item 71,Home & Kitchen,19.05,12.07
+P0072,Home Item 72,Home & Kitchen,146.96,75.33
+P0073,Home Item 73,Home & Kitchen,57.88,35.62
+P0074,Home Item 74,Home & Kitchen,30.7,19.78
+P0075,Home Item 75,Home & Kitchen,59.45,33.69
+P0076,Home Item 76,Home & Kitchen,12.76,7.58
+P0077,Home Item 77,Home & Kitchen,160.89,84.55
+P0078,Home Item 78,Home & Kitchen,44.3,23.42
+P0079,Home Item 79,Home & Kitchen,99.94,60.21
+P0080,Home Item 80,Home & Kitchen,15.01,7.61
+P0081,Home Item 81,Home & Kitchen,44.83,27.18
+P0082,Home Item 82,Home & Kitchen,45.32,25.96
+P0083,Home Item 83,Home & Kitchen,152.11,93.03
+P0084,Home Item 84,Home & Kitchen,56.44,28.76
+P0085,Home Item 85,Home & Kitchen,43.26,27.05
+P0086,Home Item 86,Home & Kitchen,24.73,15.91
+P0087,Home Item 87,Home & Kitchen,29.45,17.22
+P0088,Home Item 88,Home & Kitchen,49.15,24.63
+P0089,Home Item 89,Home & Kitchen,39.39,20.34
+P0090,Home Item 90,Home & Kitchen,12.72,6.84
+P0091,Beauty Item 91,Beauty,55.24,18.42
+P0092,Beauty Item 92,Beauty,55.56,16.9
+P0093,Beauty Item 93,Beauty,24.65,9.24
+P0094,Beauty Item 94,Beauty,15.87,6.8
+P0095,Beauty Item 95,Beauty,42.69,19.12
+P0096,Beauty Item 96,Beauty,33.6,13.96
+P0097,Beauty Item 97,Beauty,17.99,7.74
+P0098,Beauty Item 98,Beauty,9.82,3.42
+P0099,Beauty Item 99,Beauty,40.42,17.45
+P0100,Beauty Item 100,Beauty,14.14,5.29
+P0101,Beauty Item 101,Beauty,61.03,21.11
+P0102,Beauty Item 102,Beauty,13.49,4.89
+P0103,Beauty Item 103,Beauty,10.44,4.39
+P0104,Beauty Item 104,Beauty,48.53,15.98
+P0105,Beauty Item 105,Beauty,11.16,3.82
+P0106,Beauty Item 106,Beauty,11.8,4.0
+P0107,Beauty Item 107,Beauty,29.36,12.63
+P0108,Beauty Item 108,Beauty,53.33,23.01
+P0109,Beauty Item 109,Beauty,12.25,3.81
+P0110,Beauty Item 110,Beauty,15.68,6.12
+P0111,Sports Item 111,Sports & Outdoors,33.66,19.37
+P0112,Sports Item 112,Sports & Outdoors,55.71,32.34
+P0113,Sports Item 113,Sports & Outdoors,88.96,59.17
+P0114,Sports Item 114,Sports & Outdoors,195.28,121.15
+P0115,Sports Item 115,Sports & Outdoors,32.37,19.72
+P0116,Sports Item 116,Sports & Outdoors,179.77,102.44
+P0117,Sports Item 117,Sports & Outdoors,16.04,9.78
+P0118,Sports Item 118,Sports & Outdoors,66.62,42.51
+P0119,Sports Item 119,Sports & Outdoors,82.32,53.0
+P0120,Sports Item 120,Sports & Outdoors,19.93,12.68
+P0121,Sports Item 121,Sports & Outdoors,21.87,13.17
+P0122,Sports Item 122,Sports & Outdoors,46.23,26.35
+P0123,Sports Item 123,Sports & Outdoors,200.93,126.97
+P0124,Sports Item 124,Sports & Outdoors,74.35,49.28
+P0125,Sports Item 125,Sports & Outdoors,183.78,122.12
+P0126,Sports Item 126,Sports & Outdoors,130.09,76.51
+P0127,Sports Item 127,Sports & Outdoors,52.63,30.39
+P0128,Sports Item 128,Sports & Outdoors,123.42,84.44
+P0129,Sports Item 129,Sports & Outdoors,15.74,10.86
+P0130,Sports Item 130,Sports & Outdoors,20.11,12.28
+P0131,Books Item 131,Books & Media,7.92,5.33
+P0132,Books Item 132,Books & Media,28.68,19.56
+P0133,Books Item 133,Books & Media,10.81,7.13
+P0134,Books Item 134,Books & Media,7.88,4.85
+P0135,Books Item 135,Books & Media,34.43,21.27
+P0136,Books Item 136,Books & Media,8.21,5.87
+P0137,Books Item 137,Books & Media,10.3,7.19
+P0138,Books Item 138,Books & Media,8.03,5.55
+P0139,Books Item 139,Books & Media,7.47,5.15
+P0140,Books Item 140,Books & Media,6.25,4.07
+P0141,Books Item 141,Books & Media,6.66,4.46
+P0142,Books Item 142,Books & Media,8.36,5.97
+P0143,Books Item 143,Books & Media,6.64,4.48
+P0144,Books Item 144,Books & Media,18.42,12.1
+P0145,Books Item 145,Books & Media,21.83,15.45

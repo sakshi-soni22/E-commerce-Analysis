@@ -1,0 +1,18 @@
+table,issue,action,rows_affected
+customers,Exact duplicate rows,Dropped duplicates,25
+customers,Inconsistent region casing / whitespace,Stripped whitespace and title-cased,583
+customers,Region not in valid list,Set to 'Unknown',0
+customers,Missing acquisition_channel,Filled with 'Unknown',150
+customers,Missing age_group,Filled with 'Unknown',60
+orders,Exact duplicate rows,Dropped duplicates,50
+orders,Duplicate order_id after exact-dup removal,Kept first,0
+orders,Mixed date formats (dd-Mon-YYYY),Parsed to datetime,300
+orders,Unparseable order_date,Dropped rows,0
+orders,Inconsistent status casing,Title-cased,200
+orders,Invalid status,Dropped rows,0
+orders,Missing payment_method,Filled with 'Unknown',150
+orders,customer_id not in customers (orphan),Dropped rows,0
+order_items,Zero / negative quantity,Dropped rows,11
+order_items,Unit price > 3x catalogue price (outlier),Replaced with catalogue price,1
+order_items,order_id not in cleaned orders (orphan),Dropped rows,0
+orders,Order with no valid line items,Dropped rows,7

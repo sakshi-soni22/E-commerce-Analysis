@@ -1,0 +1,11 @@
+region,segment,completed_orders,net_revenue,avg_order_value
+Central,Consumer,789,123576.0,156.62
+Central,Small Business,273,41676.0,152.66
+East,Consumer,1248,200222.0,160.43
+East,Small Business,401,68196.0,170.07
+North,Consumer,1344,219587.0,163.38
+North,Small Business,438,74441.0,169.96
+South,Consumer,1629,267702.0,164.34
+South,Small Business,516,81320.0,157.6
+West,Consumer,1185,182179.0,153.74
+West,Small Business,388,52851.0,136.21
