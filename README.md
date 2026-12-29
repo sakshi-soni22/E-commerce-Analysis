@@ -139,7 +139,7 @@ The data is generated with a fixed seed, so results are reproducible. Change it 
 
 ---
 
-## Suggested résumé bullets
+## Suggested resume bullets
 
 - Built an end-to-end analytics project on 10k orders / 6k customers: cleaned 7 classes of data-quality issues, modelled a SQLite star schema and wrote 9 analytical SQL queries (CTEs, window functions) covering KPIs, cohorts, RFM and Pareto analysis.
 - Identified that 21–30% discounts yield a 3.7% gross margin and that Social Media returns 1.7x CAC vs 13x for Email; recommended a 20% discount cap and budget reallocation, supported by χ² tests (p < 0.001).
