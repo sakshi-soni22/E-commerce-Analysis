@@ -35,7 +35,7 @@ The business **grew net revenue 71% year over year** ($483k → $828k) at a heal
 - Monthly revenue grew roughly 10x from the first month ($11k) to the last ($110k), with a strong **Q4 peak** (Dec 2025: **$110k**, the best month on record).
 - Average monthly revenue in Dec is roughly **3x January** — staffing, inventory and ad budgets should be planned around this curve.
 - Jan 2025 shows +348% YoY only because Jan 2024 was the launch month; use Feb-onwards YoY (+31% to +53% in Q4 2025) as the better growth signal.
-- **Watch November:** revenue was $94.5k but gross profit was only $18.4k (19.4% margin) versus 33.0% in October and 32.3% in December. Black Friday is buying revenue, not profit (see §5).
+- **Watch November:** revenue was $94.5k but gross profit was only $18.4k (19.4% margin) versus 33.0% in October and 32.3% in December. Black Friday is buying revenue, not profit.
 
 ---
 
